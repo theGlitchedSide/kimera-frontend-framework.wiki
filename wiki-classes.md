@@ -1,7 +1,7 @@
 
 ***
 
-## .MAIN-CANVAS
+### .MAIN-CANVAS
 > Create a primary structure to encapsulate the interface
 
 ```
@@ -16,7 +16,7 @@
     </body>
 ```
 
-## .OFF-CANVAS-SIDE
+### .OFF-CANVAS-SIDE
 > Create a side slide box
 
 ```
@@ -41,7 +41,7 @@
     </body>
 ```
 
-## .OFF-CANVAS-OVERLAY
+### .OFF-CANVAS-OVERLAY
 > Create a dynamic pop-up structure
 
 ```
@@ -62,7 +62,7 @@
 
 ***
 
-## DIV
+### DIV
 > create a full width box. Stops the inheritance of the previous box.
 
 ```
@@ -77,7 +77,7 @@
 
     <aside/><main/><article/>
 ```
-## SPAN & .FOLLOW
+### SPAN & .FOLLOW
 > create a partial width box. Stops the inheritance of the previous box.
 
 ```
@@ -93,7 +93,7 @@
 
 ***
 
-## .LIMITER-
+### .LIMITER-
 > Limits the interface via media-query 
 
 ```
@@ -138,19 +138,18 @@
 
 ***
 
-## .SPACE-
+### .SPACE-
 > Create a basically space via media-query (only number 1 to 100).
 
 ```
     <div class="space-xx-xx-xx">
         ...
     </div>
-
 ```
 
 ***
 
-## .ONLEFT .ONRIGHT .CLEARFIX
+### .ONLEFT .ONRIGHT .CLEARFIX
 > Create a basically space via media-query (only number 01 to 100).
 
 ```
@@ -167,7 +166,7 @@
 
 ***
 
-## .SCROLL-
+### .SCROLL-
 > Create a scrollable elements.
 
 ```
@@ -182,7 +181,7 @@
 
 ***
 
-## .POSITION-
+### .POSITION-
 > Absolute position element.
 
 ```
@@ -205,7 +204,7 @@
 
 ***
 
-## .FIT-
+### .FIT-
 > fit-up : overlaps an elemente to the previous one.
 
 ```
@@ -222,7 +221,7 @@
 
 ***
 
-## .TEXT
+### .TEXT
 > Create a period or text group. all sub-elements will follow text formatting.
 > image-cropping : cage of autocrop.
 > crop-probe : dynamically captures the size of the crop at the resize.
@@ -252,7 +251,7 @@
     </article>
 ```
 
-## .ALIGN-
+### .ALIGN-
 > dynamically align via media-query.
 > options : dynamically alignment of .text elements.
 
@@ -266,7 +265,7 @@
     </div>
 ```
 
-## .ELLIPSIS-
+### .ELLIPSIS-
 > simple truncator of sentences.
 > options : use ellipsis-child for sub box.
 
@@ -287,7 +286,7 @@
 
 ***
 
-## IMG & .AUTOCROP
+### IMG & .AUTOCROP
 > Create a scrollable elements.
 > image-cropping : cage of autocrop.
 > crop-probe : dynamically captures the size of the crop at the resize.
@@ -303,7 +302,8 @@
     </div>
 ```
 
-## PICTURE & OPTIONS-RESOLUTION
+### PICTURE & OPTIONS-RESOLUTION
+> hide/show image elements.
 ```
     <picture>
         <img class="max-resolution" src="url" alt="" />
@@ -314,15 +314,7 @@
 
 ***
 
-## .SHOW .HIDE
-> Hide or show an element.
-
-```
-    <div class="hide"> ... </div>
-    <div class="show"> ... </div>
-```
-
-## .ON-
+### .ON-
 > Hide or show an element via media-query.
 
 ```
@@ -338,19 +330,25 @@
 
 ***
 
-## .DISABLE .__ .\_ACTIVE\_
-> classes dedicated to the change of state of an element.
+### .SHOW .HIDE .DISABLE .__ .\_ACTIVE\_ 
+> classes dedicated to the change of state hide/show/disabled/active of an element.
 
 ```
+    hide/show elements:
+    <div class="hide"> ... </div>
+    <div class="show"> ... </div>
+
+    disabled elements:
     <div class="disabled" disabled> disabled element </div>
 
+    standby/active elements:
     <div class="__"> wait element </div>
     <div class="_ACTIVE_"> active element </div>
 ```
 
 ***
 
-## VIDEO
+### VIDEO
 > classes dedicated to video type.
 > You can use: local video; youtube video; vimeo video;
 
@@ -382,7 +380,7 @@
     </video>
 ```
 
-## AUDIO
+### AUDIO
 > standard (wide) audio player.
 
 ```
@@ -397,7 +395,7 @@
 
 ***
 
-## .GRID-
+### .GRID-
 > grid-linear : Create a linear grid.
 > use "gap-XX" class for create a space for sub box elements.
 > use numbers concatenation for create a media-query cut for sub box elements | (only number to 01 to 100) (small-medium-large resolution).
@@ -464,7 +462,7 @@
 
 ***
 
-## .TEXT
+### .TEXT
 > Create a period or text group. all sub-elements will follow text formatting.
 > image-cropping : cage of autocrop.
 > crop-probe : dynamically captures the size of the crop at the resize.
@@ -496,7 +494,7 @@
 
 ***
 
-## TABS-
+### TABS-
 > dynamic tabbed elements.
 > tabs-linear: create a linear tabs;
 
@@ -565,7 +563,7 @@
 
 ***
 
-## card
+### .CARD
 > dynamic clickable div.
 
 ```
@@ -586,7 +584,7 @@
 
 ***
 
-## ANCHOR, TARGET="_TOP" & .PEACK
+### ANCHOR, TARGET="_TOP" & .PEACK
 > all anchor scrolls are animated automatically-
 
 ```
@@ -620,9 +618,359 @@
 
 ***
 
-## ANCHOR, TARGET="_TOP" & .PEACK
-> all anchor scrolls are animated automatically-
+### NAV.WIDE
+> Create a linear wide top menu asset.
+
+```
+    <nav class="wide">
+
+        <ul style="float:left">
+
+            <li>
+                <a href="...">LOGO</a>
+            </li>
+
+        </ul>
+
+        <ul style="float:right">
+
+            <li>
+                <a href="...">HOME</a>
+            </li>
+
+            <li class="fx-hover-fade">
+
+                <p>HOVER ME!</p>
+
+                <span class="box-fx">
+
+                    <div> 
+                         ...
+                    </div> 
+
+                </span>
+
+            </li>
+
+            <li class="fx-click-fade" data-sets="boxblock">
+
+                <p>CLICK ME!</p>
+
+                <div class="box-fx">
+
+                    <div> 
+                         ...
+                    </div> 
+
+                </div>
+
+            </li>
+        </ul>
+
+        ...
+
+
+        <div class="clear-fix"></div>
+
+    </nav>
+```
+
+### NAV.SIDE-
+> Create a linear wide top menu asset.
+
+```
+    <nav class="side-left"> (or side-right)
+        <ul>
+            
+            ....
+
+            <li class="fx-hover-fade">
+
+                <p>HOVER</p>
+
+                <span class="box-fx">
+
+                    <div> 
+                         ...
+                    </div> 
+
+                </span>
+
+            </li>
+
+            <li class="fx-click-fade">
+
+                <p>CLICK</p>
+
+                <div class="box-fx">
+
+                    <div> 
+                        ...
+                    </div> 
+
+                </div>
+
+            </li>
+
+            ....
+
+        </ul>
+
+    </nav>
+```
+
+***
+### FX-
+> Create a custom fx on a dv or dynamic asset.
+> the standard fx of kimera is "fade".
+Exemple type: 
+
+```
+    CONSTRUCION ROLE:
+    fx + type + NAME OF CSS ANITION + DELAY(optional)
+
+    <div class="fx-load-fade-250"> 
+
+        on page loaded, after 200ms, animate!
+
+    </div>
+
+
+    <div class="fx-scroll-fade-250"> 
+
+        on scroll and see, after 250ms, animate!
+
+    </div>
+
+
+    <div class="fx-hover-fade"> 
+
+        on hover animate the first div.fx or span
+
+        <span class="box-fx">
+            EHI! I AM ANIMATED SPAN!
+        </span>
+
+    </div>
+
+
+    <div class="fx-click-fade"> 
+
+        on hover animate the first div.fx or span
+
+        <div class="box-fx">
+            EHI! I AM ANIMATED DIV!
+        </div>
+
+    </div>
+
+
+    // remember: div is wide box, span is partial box.
+```
+
+***
+### BUTTON-
+> All type of Ui.
 
 ```
 
+    DIV, SPAN, ELEMENTS
+
+        <div class="button"> ... </div>
+        <span class="button"> ... </span>
+        <p class="button"> ... </p>
+
+
+    LINK BUTTON
+
+        <a class="button"> ... </a>
+
+    LABEL (automatized)
+
+        <label> ... </label>
+
+    INPUT (automatized)
+
+        <input type="text" value="..." />
+        <input type="submit" value="..." />
+        <input type="reset" value="..." />
+
+    BUTTON (automatized)
+
+        <button> ... </button>
+
+
+    BUTTON NUMBER:
+
+        <span class="button-number">
+            <a>-</a>
+            <p>0</p>
+            <input type="text" value="0" readonly />
+            <input type="number" min="-5" max="5" readonly />
+            <a>+</a>
+        </span>
+
+
+    BUTTON DATE:
+
+        <span class="button-date fx-click-fade">
+            <p>Select a date</p>
+            <input type="text" value="Select a date" />
+        </span>
+
+
+    BUTTON RANGE:
+
+        <span class="button-range">
+            <input type="range" class="range_slider" name="rangeInput" min="-100" max="100" value="0" />
+            <input class="range_value" name="amount" />
+        </span>
+
+
+    BUTTON FILE:
+
+        <span class="button-file">
+            <input type="file" />
+            <p data-sets="ellipsis">Upload File</p>
+        </span>
+
+
+    BUTTON SELECT:
+
+        <span class="button-select fx-click-fade"> 
+            <p>select an option...</p>
+            <input type="text" value="select an option..." readonly nowrap /> 
+            <div style="background: white; padding:10px;">
+                <ul> 
+                    <li> SELECTED-AAA </li> 
+                    <li> SELECTED-BBB </li> 
+                    <li> SELECTED-CCC </li> 
+                    <li> SELECTED-DDD </li> 
+                </ul>
+            </div>
+        </span>
+
+
+
+    BUTTON OPTION (= select, change this for create a custom dropdown):
+
+        <span class="button-option fx-click-fade"> 
+            <p>option list...</p>
+            <input type="text" value="option list..." readonly nowrap /> 
+            <div style="background: white; padding:10px;">
+                <ul> 
+                    <li> OPTION 1 </li> 
+                    <li> OPTION 2 </li> 
+                    <li> OPTION 3 </li> 
+                    <li> OPTION 4 </li> 
+                </ul>
+            </div>
+        </span>
+
+
+    TEXTAREA:
+
+        <textarea> ... </textarea>
+
+
+    CHECKBOX & RADIO "boxed":
+
+        <span class="button-checkbox">
+            <input type="checkbox" name="NAME_OF_CHECK" />
+            <div><!--dot--></div>
+        </span>
+
+        <span class="button-radio">
+            <input type="radio"" name="NAME_OF_RADIO" />
+            <div><!--dot--></div>
+        </span>
+
+
+   //remember: div is wide button, span is partial button.
 ```
+
+### BUTTON-GROUP
+> group of Ui buttons.
+
+```
+    BUTTON GROUP
+
+       <span class="button-group">
+
+            <label>Color:</label>
+
+            <span class="button-select fx-click-fade"> 
+
+                <p>what's your preferite color?</p>
+
+                <input value="what's your preferite color?" type="text"  readonly nowrap />
+
+                <div class="space-10" style="backgroud:#fff;">
+                    <ul> 
+                        <li>Blue</li> 
+                        <li>Red</li> 
+                        <li>Yellow</li> 
+                        <li>Green</li> 
+                    </ul>
+                </div>
+
+            </span>
+
+            <label>buy more! mooore!</label>
+
+            <span class="button-number">
+                <a>-</a>
+                <p>00</p>
+                <input type="text" value="" readonly />
+                <input type="number" min="-100" max="100" readonly />
+                <a>+</a>
+            </span>
+
+            <input type="submit" value="SAVE" />
+
+        </span>
+
+        <span class="button-group">
+
+            <label><img src="./user.svg" alt="user name:"/></label>
+
+            <input type="text" value="Username" />
+
+            <label><img src="./password.svg" alt="password:"/></label>
+
+            <input type="text" value="password" />
+
+            <input type="submit" value="SIGN-IN" />
+
+        </span>
+
+
+   //remember: div is wide button, span is partial button.
+```
+
+### .CLEARIZED .NOBRODER .NOBKG
+> Little Mod Ui asset for clear design.
+> Exemple type: 
+
+```
+    <label class="button clearized"> 
+
+        this label not have a clear design
+
+    </label>
+
+
+    <label class="button noborder"> 
+
+        this label not have a border
+
+    </label>
+
+
+    <label class="button nobkg"> 
+
+        this label not have a background
+
+    </label>
+```
+
