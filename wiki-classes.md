@@ -1,3 +1,9 @@
+***
+
+(Crtl+F and find)
+
+**Quick question? Quick Wiki ...**
+**Find here the fastest help on the class you have doubts about.**
 
 ***
 
