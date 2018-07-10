@@ -145,7 +145,7 @@ Limits the interface via media-query.
 ***
 
 ### .SPACE-
-Create a basically space via media-query (only number 1 to 100).
+Create a basically space via media-query (only number 01 to 100).
 
 ```
     <div class="space-xx-xx-xx">
@@ -156,7 +156,7 @@ Create a basically space via media-query (only number 1 to 100).
 ***
 
 ### .ONLEFT .ONRIGHT .CLEARFIX
-Basicaly floating element.
+Basically floating element.
 
 ```
     <div class="onleft">
