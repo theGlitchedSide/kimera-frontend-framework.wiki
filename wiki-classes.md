@@ -8,7 +8,7 @@
 ***
 
 ### .MAIN-CANVAS
-> Create a primary structure to encapsulate the interface
+Create a primary structure to encapsulate the interface
 
 ```
     <body>
@@ -23,7 +23,7 @@
 ```
 
 ### .OFF-CANVAS-SIDE
-> Create a side slide box
+Create a side slide box
 
 ```
     <body>
@@ -48,7 +48,7 @@
 ```
 
 ### .OFF-CANVAS-OVERLAY
-> Create a dynamic pop-up structure
+Create a dynamic pop-up structure
 
 ```
     <body>
@@ -69,7 +69,7 @@
 ***
 
 ### DIV
-> create a full width box. Stops the inheritance of the previous box.
+Create a full width box. Stops the inheritance of the previous box.
 
 ```
     <div>
@@ -84,7 +84,7 @@
     <aside/><main/><article/>
 ```
 ### SPAN & .FOLLOW
-> create a partial width box. Stops the inheritance of the previous box.
+Create a partial width box. Stops the inheritance of the previous box.
 
 ```
     <span>
@@ -100,7 +100,7 @@
 ***
 
 ### .LIMITER-
-> Limits the interface via media-query 
+Limits the interface via media-query.
 
 ```
     <body>
@@ -145,7 +145,7 @@
 ***
 
 ### .SPACE-
-> Create a basically space via media-query (only number 1 to 100).
+Create a basically space via media-query (only number 1 to 100).
 
 ```
     <div class="space-xx-xx-xx">
@@ -156,7 +156,7 @@
 ***
 
 ### .ONLEFT .ONRIGHT .CLEARFIX
-> Create a basically space via media-query (only number 01 to 100).
+Basicaly floating element.
 
 ```
     <div class="onleft">
@@ -173,7 +173,7 @@
 ***
 
 ### .SCROLL-
-> Create a scrollable elements.
+Create a scrollable elements.
 
 ```
     <div class="scroll-vertical">
@@ -188,7 +188,7 @@
 ***
 
 ### .POSITION-
-> Absolute position element.
+Absolute position element.
 
 ```
     <div>
@@ -211,14 +211,14 @@
 ***
 
 ### .FIT-
-> fit-up : overlaps an elemente to the previous one.
+fit-up : overlaps an elemente to the previous one.
 
 ```
     <div> main element </div>
     <div class="fit-up"> active element </div>
 ```
 
-> fit-height : overlaps an elemente with respect to his father.
+fit-height : overlaps an elemente with respect to his father.
 
 ```
     <div> main element </div>
@@ -228,9 +228,7 @@
 ***
 
 ### .TEXT
-> Create a period or text group. all sub-elements will follow text formatting.
-> image-cropping : cage of autocrop.
-> crop-probe : dynamically captures the size of the crop at the resize.
+Create a period or text group. all sub-elements will follow text formatting.
 
 ```
     <article class="text">
@@ -258,8 +256,7 @@
 ```
 
 ### .ALIGN-
-> dynamically align via media-query.
-> options : dynamically alignment of .text elements.
+dynamically align via media-query.
 
 ```
     <div class="text align-left-center-justify">
@@ -272,19 +269,19 @@
 ```
 
 ### .ELLIPSIS-
-> simple truncator of sentences.
-> options : use ellipsis-child for sub box.
+Simple truncator of sentences.
+use ellipsis-child for sub box.
 
 ```
     <p class="ellipsis">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sagittis lacus at vestibulum auctor.
+        Lorem ipsum dolor sit amet, consectetur adipis...
     <p>
 
 
     <div class="text ellipsis-child align-left-center-justify">
 
         <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sagittis lacus at vestibulum auctor.
+            Lorem ipsum dolor sit amet, consectetur adipis...
         <p>
 
     </div>
@@ -293,9 +290,10 @@
 ***
 
 ### IMG & .AUTOCROP
-> Create a scrollable elements.
-> image-cropping : cage of autocrop.
-> crop-probe : dynamically captures the size of the crop at the resize.
+Create a centered image croped into box.
+Have 2 (automatic) sub structure:
+  - image-cropping : cage of autocrop.
+  - crop-probe : dynamically captures the size of the crop at the resize.
 
 ```
     <div>
@@ -309,7 +307,8 @@
 ```
 
 ### PICTURE & OPTIONS-RESOLUTION
-> hide/show image elements.
+hide/show image elements.
+
 ```
     <picture>
         <img class="max-resolution" src="url" alt="" />
@@ -321,7 +320,7 @@
 ***
 
 ### .ON-
-> Hide or show an element via media-query.
+Hide or show an element via media-query.
 
 ```
     <div class="on-mobile-show"> ... </div>
@@ -337,7 +336,7 @@
 ***
 
 ### .SHOW .HIDE .DISABLE .__ .\_ACTIVE\_ 
-> classes dedicated to the change of state hide/show/disabled/active of an element.
+Classes dedicated to the change of state hide/show/disabled/active of an element.
 
 ```
     hide/show elements:
@@ -355,8 +354,13 @@
 ***
 
 ### VIDEO
-> classes dedicated to video type.
-> You can use: local video; youtube video; vimeo video;
+Classes dedicated to video type.
+Note: You can use: local video; youtube video; vimeo video;
+Note: ratio-x change ratio of video in different standard format.
+
+player -> simple standard player
+background -> create a videobackground of div
+backscreen -> create a fullscreen page video
 
 ```
     <video  class="player ratio-16:9"
@@ -387,7 +391,7 @@
 ```
 
 ### AUDIO
-> standard (wide) audio player.
+Standard (wide) audio player.
 
 ```
     <audio controls>
@@ -402,9 +406,13 @@
 ***
 
 ### .GRID-
-> grid-linear : Create a linear grid.
-> use "gap-XX" class for create a space for sub box elements.
-> use numbers concatenation for create a media-query cut for sub box elements | (only number to 01 to 100) (small-medium-large resolution).
+grid-linear : Create a linear grid.
+
+note: use "gap-XX" class for create a space for sub box elements.
+note: use numbers concatenation for create a media-query cut for sub box elements
+
+role: only number to 01 to 100
+role: small-medium-large resolution
 
 ```
     <div class="grid-linear gap-10">
@@ -443,8 +451,7 @@
     </div>
 ```
 
-> grid-vertical : Create a vertical clumns. use this in combination with grid-linear for create a similar pinterest layout.
-> use numbers concatenation for create a media-query cut for sub box elements | (only number to 01 to 100) (small-medium-large resolution).
+grid-vertical : Create a vertical clumns. use this in combination with grid-linear for create a similar basically pinterest layout.
 
 ```
     <div class="grid-linear gap-10">
@@ -469,9 +476,8 @@
 ***
 
 ### .TEXT
-> Create a period or text group. all sub-elements will follow text formatting.
-> image-cropping : cage of autocrop.
-> crop-probe : dynamically captures the size of the crop at the resize.
+Create a period or text group. all sub-elements will follow text formatting.
+Note: text tries to interpret its contents as "inline text roles".
 
 ```
     <article class="text">
@@ -501,8 +507,8 @@
 ***
 
 ### TABS-
-> dynamic tabbed elements.
-> tabs-linear: create a linear tabs;
+Dynamic tabbed elements.
+tabs-linear: create a linear tabs;
 
 ```
    <div class="tabs-linear">
@@ -538,7 +544,7 @@
     </div>
 ```
 
-> tabs-vertical: create a vertical tabs;
+tabs-vertical: create a vertical tabs;
 
 ```
    <div class="tabs-vertical">
@@ -570,7 +576,7 @@
 ***
 
 ### .CARD
-> dynamic clickable div.
+Dynamic clickable div.
 
 ```
    <div class="card">
@@ -591,7 +597,7 @@
 ***
 
 ### ANCHOR, TARGET="_TOP" & .PEACK
-> all anchor scrolls are animated automatically-
+All anchor scrolls are animated automatically-
 
 ```
     <div>
@@ -625,7 +631,7 @@
 ***
 
 ### NAV.WIDE
-> Create a linear wide top menu asset.
+Create a linear wide top menu asset.
 
 ```
     <nav class="wide">
@@ -658,7 +664,7 @@
 
             </li>
 
-            <li class="fx-click-fade" data-sets="boxblock">
+            <li class="fx-click-fade">
 
                 <p>CLICK ME!</p>
 
@@ -682,7 +688,7 @@
 ```
 
 ### NAV.SIDE-
-> Create a linear wide top menu asset.
+Create a sided (left or right) menu asset.
 
 ```
     <nav class="side-left"> (or side-right)
@@ -727,8 +733,9 @@
 
 ***
 ### FX-
-> Create a custom fx on a dv or dynamic asset.
-> the standard fx of kimera is "fade".
+Create a custom fx on a dv or dynamic asset.
+Note:The standard fx of kimera is "fade" (see other in /kimera/libs/fxpack.css).
+
 Exemple type: 
 
 ```
@@ -776,7 +783,7 @@ Exemple type:
 
 ***
 ### BUTTON-
-> All type of Ui.
+All type of Ui.
 
 ```
 
@@ -955,8 +962,8 @@ Exemple type:
 ```
 
 ### .CLEARIZED .NOBRODER .NOBKG
-> Little Mod Ui asset for clear design.
-> Exemple type: 
+Little Mod Ui asset for clear design.
+Exemple type: 
 
 ```
     <label class="button clearized"> 
