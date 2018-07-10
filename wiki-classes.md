@@ -228,7 +228,8 @@ fit-height : overlaps an elemente with respect to his father.
 ***
 
 ### .TEXT
-Create a period or text group. all sub-elements will follow text formatting.
+Create a period or text group.
+Note: all sub-elements will follow text formatting.
 
 ```
     <article class="text">
@@ -471,37 +472,6 @@ grid-vertical : Create a vertical clumns. use this in combination with grid-line
         ...otherbox...
 
     </div>
-```
-
-***
-
-### .TEXT
-Create a period or text group. all sub-elements will follow text formatting.
-Note: text tries to interpret its contents as "inline text roles".
-
-```
-    <article class="text">
-
-        <header>
-            <h1>LOREM</h1>
-        </header>
-
-        <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sagittis lacus at vestibulum auctor.
-        <p>
-        <p>
-            Etiam sit amet faucibus massa. Sed eleifend eget nunc lobortis ullamcorper.
-            <br />
-            Mauris ut ullamcorper arcu. Curabitur imperdiet varius lectus, quis sodales massa fermentum et. Integer laoreet bibendum turpis eu ultricies. Nam at eros sed metus finibus finibus. Proin commodo sem sit amet nisl fermentum, id semper mi blandit.
-        </p>
-
-        <img src="url" alt="" />
-
-        <p>
-            In vitae imperdiet magna, vel consequat ipsum. Pellentesque dignissim est in suscipit lobortis. Aenean nisl turpis, tempus ut ante vitae, placerat faucibus nunc. Cras viverra libero id purus rhoncus placerat.
-        </p>
-
-    </article>
 ```
 
 ***
