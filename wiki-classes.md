@@ -7,8 +7,59 @@
 
 ***
 
-### .MAIN-CANVAS
+### PAGE STRUCTURE
 Create a primary structure to encapsulate the interface
+
+```
+    <!doctype html>
+    <html lang="en">
+
+        <head>
+
+            <title> PAGE TITLE </title>
+
+            <!-- METATAG -->
+            <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+            <!-- MOBILE META -->
+            <meta name="viewport" content="width=device-width, initial-scale=0.8, minimum-scale=0.8, maximum-scale=1.5, user-scalable=yes, minimal-ui">
+            <meta name="HandheldFriendly" content="true">
+            <meta name="theme-color" content="#000">
+            <meta name="apple-mobile-web-app-status-bar-style" content="#000">
+            <meta name="apple-mobile-web-app-capable" content="yes">
+            <meta name="mobile-web-app-capable" content="yes">
+
+            <!-- load kimera 2.0 -->
+            <link rel="stylesheet"          href="./kimera/core/core.min.css">
+            <link rel="stylesheet"          href="./kimera/libs/cssfx/fx.pack.css">
+            <link rel="stylesheet/less"     href="./kimera/theme/theme.less">
+
+            <script type="text/javascript"  src="./kimera/libs/less/less.js"></script>
+            <script type="text/javascript"  src="./kimera/libs/jquery/jquery.js"></script>
+            <script type="text/javascript"  src="./kimera/core/core.min.js"></script>
+
+        </head>
+
+        <body>
+
+            <div class="main-canvas">
+
+
+                .... all components
+
+            </div>
+
+        </body>
+
+    </html>
+
+```
+
+
+***
+
+### .MAIN-CANVAS
+Main structure for the interface
 
 ```
     <body>
@@ -23,7 +74,7 @@ Create a primary structure to encapsulate the interface
 ```
 
 ### .OFF-CANVAS-SIDE
-Create a side slide box
+Create a side slide box (menu, info, etc...)
 
 ```
     <body>
@@ -47,8 +98,8 @@ Create a side slide box
     </body>
 ```
 
-### .OFF-CANVAS-OVERLAY
-Create a dynamic pop-up structure
+### .OFF-CANVAS-OVERLAY 
+Create a dynamic pop-up structure (modal)
 
 ```
     <body>
@@ -144,11 +195,11 @@ Limits the interface via media-query.
 
 ***
 
-### .SPACE-
+### .SPACE[xx-xx-xx]
 Create a basically space via media-query (only number 01 to 100).
 
 ```
-    <div class="space-xx-xx-xx">
+    <div class="space[xx-xx-xx]">
         ...
     </div>
 ```
@@ -256,11 +307,11 @@ Note: all sub-elements will follow text formatting.
     </article>
 ```
 
-### .ALIGN-
+### .ALIGN[x-x-x]
 dynamically align via media-query.
 
 ```
-    <div class="text align-left-center-justify">
+    <div class="text align[left-center-justify]">
 
         <p>
             Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sagittis lacus at vestibulum auctor.
@@ -279,7 +330,7 @@ use ellipsis-child for sub box.
     <p>
 
 
-    <div class="text ellipsis-child align-left-center-justify">
+    <div class="text ellipsis-child align[left-center-justify]">
 
         <p>
             Lorem ipsum dolor sit amet, consectetur adipis...
@@ -360,8 +411,6 @@ Note: You can use: local video; youtube video; vimeo video;
 Note: ratio-x change ratio of video in different standard format.
 
 player -> simple standard player
-background -> create a videobackground of div
-backscreen -> create a fullscreen page video
 
 ```
     <video  class="player ratio-16:9"
@@ -374,6 +423,13 @@ backscreen -> create a fullscreen page video
 
     </video>
 
+```
+
+background -> create a videobackground of div
+
+
+```
+
     <video  class="background"
             src="url"
             poster="url">
@@ -381,6 +437,13 @@ backscreen -> create a fullscreen page video
         <img src="url" alt="url of stati background image" />
 
     </video>
+
+```
+
+backscreen -> create a fullscreen page video
+
+
+```
 
     <video  class="backscreen"
             src="url"
@@ -418,15 +481,15 @@ role: small-medium-large resolution
 ```
     <div class="grid-linear gap-10">
 
-        <div class="box 33-50-100">
+        <div class="box[33-50-100]">
             ...
         </div>
 
-        <div class="box auto-50-100">
+        <div class="box[auto-50-100]">
             ...
         </div>
 
-        <div class="box 33-00-00">
+        <div class="box[33-00-00]">
             ...
         </div>
 
@@ -437,15 +500,15 @@ role: small-medium-large resolution
 
     <div class="grid-linear gap-10">
 
-        <aside class="box 33-50-100">
+        <aside class="box[33-50-100]">
             ...
         </aside>
 
-        <main class="box auto-50-100">
+        <main class="box[auto-50-100]">
             ...
         </main>
 
-        <footer class="box 100-100-100">
+        <footer class="box[100-100-100]">
             ...
         </footer>
 
@@ -456,14 +519,14 @@ grid-vertical : Create a vertical clumns. use this in combination with grid-line
 
 ```
     <div class="grid-linear gap-10">
-        <div class="box 33-50-100">
+        <div class="box[33-50-100]">
 
 
                 <div class="grid-vertical">
 
-                    <div class="box 50-50-100"> ...  </div>
-                    <div class="box 50-50-100"> ...  </div>
-                    <div class="box 50-50-100"> ...  </div>
+                    <div class="box[33]"> ...  </div>
+                    <div class="box[50]"> ...  </div>
+                    <div class="box[auto]"> ...  </div>
 
                 </div>
 
@@ -555,7 +618,7 @@ Dynamic clickable div.
             <img class="autocrop" alt="" src="backgroundurl.jpg" alt="" />
         </div>
 
-        <span class="position-center align-center">
+        <span class="position-center align[center]">
             <img src="iconurl.svg" height="80" width="80" alt="" />
         </span>
 
@@ -606,18 +669,14 @@ Create a linear wide top menu asset.
 ```
     <nav class="wide">
 
-        <ul style="float:left">
+        <ul>
 
             <li>
-                <a href="...">LOGO</a>
+                <a href="#">LOGO</a>
             </li>
 
-        </ul>
-
-        <ul style="float:right">
-
             <li>
-                <a href="...">HOME</a>
+                <a href="#">MYPAGE</a>
             </li>
 
             <li class="fx-hover-fade">
@@ -626,33 +685,53 @@ Create a linear wide top menu asset.
 
                 <span class="box-fx">
 
-                    <div> 
-                         ...
+                    <div class="demostyle"> 
+                        <p> 
+                            Customize this box with your preferite contents!
+                        </p>
                     </div> 
 
                 </span>
 
             </li>
 
-            <li class="fx-click-fade">
+            <li class="fx-click-fade" data-sets="boxblock">
 
                 <p>CLICK ME!</p>
 
                 <div class="box-fx">
 
-                    <div> 
-                         ...
+                    <div class="demostyle"> 
+                        <p> 
+                            Customize this box with your preferite contents!
+                        </p> 
                     </div> 
 
                 </div>
 
             </li>
+
+            <li>
+                <a href="#">...</a>
+            </li>
+
         </ul>
 
-        ...
+        <ul class="position-center-right">
 
+            <li>
+                <a>Fb</a>
+            </li>
 
-        <div class="clear-fix"></div>
+            <li>
+                <a>In</a>
+            </li>
+
+            <li>
+                <a>Yt</a>
+            </li>
+
+        </ul>
 
     </nav>
 ```
@@ -661,40 +740,46 @@ Create a linear wide top menu asset.
 Create a sided (left or right) menu asset.
 
 ```
-    <nav class="side-left"> (or side-right)
+   <nav class="side-left align[left]">
         <ul>
             
-            ....
+            <li>
+                <a href="#">
+                    ....
+                </a>
+            </li>
 
             <li class="fx-hover-fade">
-
-                <p>HOVER</p>
+                <p>HOVER + span relative</p>
 
                 <span class="box-fx">
-
-                    <div> 
-                         ...
+                    <div class="demostyle space-20"> 
+                        <p> 
+                             Customize this box with your preferite contents!
+                        </p> 
                     </div> 
-
                 </span>
 
             </li>
 
             <li class="fx-click-fade">
-
-                <p>CLICK</p>
+                <p>CLICK + div 100%</p>
 
                 <div class="box-fx">
-
-                    <div> 
-                        ...
+                    <div class="demostyle space-20"> 
+                        <p> 
+                            Customize this box with your preferite contents!
+                        </p> 
                     </div> 
-
                 </div>
 
             </li>
 
-            ....
+            <li>
+                <a href="#">
+                    ....
+                </a>
+            </li>
 
         </ul>
 
@@ -757,119 +842,178 @@ All type of Ui.
 
 ```
 
-    DIV, SPAN, ELEMENTS
-
-        <div class="button"> ... </div>
-        <span class="button"> ... </span>
-        <p class="button"> ... </p>
+    GENERAL BUTTON:
 
 
-    LINK BUTTON
-
-        <a class="button"> ... </a>
-
-    LABEL (automatized)
-
-        <label> ... </label>
-
-    INPUT (automatized)
-
-        <input type="text" value="..." />
-        <input type="submit" value="..." />
-        <input type="reset" value="..." />
-
-    BUTTON (automatized)
-
-        <button> ... </button>
+    <a class="button-action" target="_blank" href="#"> LINK </a>
 
 
-    BUTTON NUMBER:
-
-        <span class="button-number">
-            <a>-</a>
-            <p>0</p>
-            <input type="text" value="0" readonly />
-            <input type="number" min="-5" max="5" readonly />
-            <a>+</a>
-        </span>
+    <input class="button-action" type="submit" value="SUBMIT" />
 
 
-    BUTTON DATE:
-
-        <span class="button-date fx-click-fade">
-            <p>Select a date</p>
-            <input type="text" value="Select a date" />
-        </span>
+    <input class="button-action" type="reset" value="RESET" />
 
 
-    BUTTON RANGE:
-
-        <span class="button-range">
-            <input type="range" class="range_slider" name="rangeInput" min="-100" max="100" value="0" />
-            <input class="range_value" name="amount" />
-        </span>
+    <button class="button-action">BUTTON</button>
 
 
-    BUTTON FILE:
+    <button class="button-action">
+        <img src="imgurl" class="before">
+        <img src="imgurl">
+        <img src="imgurl" class="after">
+    </button>
 
-        <span class="button-file">
-            <input type="file" />
-            <p data-sets="ellipsis">Upload File</p>
-        </span>
+
+    <select class="button-action after" value="option...">
+        <option value="XXX">xxx</option>
+        <option value="yyy">yyy</option>
+        <option value="zzz">zzz</option>
+    </select> 
 
 
-    BUTTON SELECT:
+    <label class="button-text">LABEL</label>
 
-        <span class="button-select fx-click-fade"> 
-            <p>select an option...</p>
-            <input type="text" value="select an option..." readonly nowrap /> 
-            <div style="background: white; padding:10px;">
-                <ul> 
-                    <li> SELECTED-AAA </li> 
-                    <li> SELECTED-BBB </li> 
-                    <li> SELECTED-CCC </li> 
-                    <li> SELECTED-DDD </li> 
-                </ul>
-            </div>
-        </span>
+
+    <input class="button-text" type="text" placeholder="your text" />
+
+
+    <input class="button-text" type="email" placeholder="your@email.com">
+
+
+    <input class="button-text" type="search" placeholder="search now">
+
+
+    <input class="button-text" type="url" placeholder="www.yoursite.com">
+
+
+    <input class="button-text" type="tel" placeholder="+39 000 00 00 0000" pattern="[0-9]{10}">
+
+
+    <input class="button-text" type="number" placeholder="1234" min="-10" max="10">
+
+
+    <input class="button-text" type="time" placeholder="select a time">
+
+
+    <input class="button-text" type="date" placeholder="select a date">
+
+
+    <textarea class="button-text">Exemple...</textarea>
 
 
 
-    BUTTON OPTION (= select, change this for create a custom dropdown):
-
-        <span class="button-option fx-click-fade"> 
-            <p>option list...</p>
-            <input type="text" value="option list..." readonly nowrap /> 
-            <div style="background: white; padding:10px;">
-                <ul> 
-                    <li> OPTION 1 </li> 
-                    <li> OPTION 2 </li> 
-                    <li> OPTION 3 </li> 
-                    <li> OPTION 4 </li> 
-                </ul>
-            </div>
-        </span>
+    BUTTON ATERNATIVE:
 
 
-    TEXTAREA:
+    /// SELECT:
 
-        <textarea> ... </textarea>
-
-
-    CHECKBOX & RADIO "boxed":
-
-        <span class="button-checkbox">
-            <input type="checkbox" name="NAME_OF_CHECK" />
-            <div><!--dot--></div>
-        </span>
-
-        <span class="button-radio">
-            <input type="radio"" name="NAME_OF_RADIO" />
-            <div><!--dot--></div>
-        </span>
+    <div class="button-select fx-click-fade"> 
+        <p>select an option...</p>
+        <input type="text" value="select an option..." readonly nowrap /> 
+        <div class="demostyle">
+            <ul> 
+                <li>→ AAA</li> 
+                <li>→ BBB</li> 
+                <li>→ CCC</li> 
+                <li>→ DDD</li> 
+            </ul>
+        </div>
+    </div>
 
 
-   //remember: div is wide button, span is partial button.
+
+    /// OPTIONS:
+
+    <div class="button-dropdown fx-click-fade"> 
+        <p>option list...</p>
+        <input type="text" value="select an option..." readonly nowrap /> 
+        <div class="demostyle" style="width: 350px;">
+            <ul> 
+                <li>OPTION 1</li> 
+                <li>OPTION 2</li> 
+                <li>OPTION 3</li> 
+                <li>OPTION 4</li> 
+            </ul>
+        </div>
+    </div>
+
+
+
+    /// NUMBER:
+
+    <div class="button-number">
+        <a>-</a>
+        <p>0</p>
+        <input type="text" value="0" readonly />
+        <input type="number" min="-5" max="5" readonly />
+        <a>+</a>
+    </div>
+
+
+
+    /// DATE
+
+    <div class="button-date fx-click-fade">
+        <p>Select a date</p>
+        <input type="text" value="Select a date" />
+    </div>
+
+
+
+    /// SLIDER
+
+    <div class="button-range">
+        <input type="range" class="range_slider" name="rangeInput" min="-100" max="100" value="0" />
+        <input type="text" class="range_value" name="amount" readonly/>
+    </div>
+
+
+
+    /// FILE
+
+    <div class="button-file">
+        <input type="file" />
+        <p class="ellipsis">Upload File</p>
+    </div>
+
+
+
+    /// CHECKBOX
+
+    <span class="button-checkbox">
+        <input type="checkbox" name="testB" />
+        <div><!--dot--></div>
+    </span>
+
+    <span class="button-checkbox">
+        <p class="before"> before text&nbsp;&nbsp;</p>
+        <input type="checkbox" name="testC" />
+        <div><!--dot--></div>
+    </span>
+
+    <span class="button-checkbox">
+        <input type="checkbox" name="test0" />
+        <div><!--dot--></div>
+        <p class="after"> &nbsp;&nbsp; after text</p>
+    </span>
+
+
+    /// RADIO
+
+    <span class="button-radio">
+        <input type="radio"" name="test2" />
+        <div><!--dot--></div>
+    </span>
+    <span class="button-radio">
+        <input type="radio"" name="test2" />
+        <div><!--dot--></div>
+    </span>
+    <span class="button-radio">
+        <input type="radio"" name="test2" />
+        <div><!--dot--></div>
+    </span>
+
+
 ```
 
 ### BUTTON-GROUP
@@ -880,50 +1024,7 @@ All type of Ui.
 
        <span class="button-group">
 
-            <label>Color:</label>
-
-            <span class="button-select fx-click-fade"> 
-
-                <p>what's your preferite color?</p>
-
-                <input value="what's your preferite color?" type="text"  readonly nowrap />
-
-                <div class="space-10" style="backgroud:#fff;">
-                    <ul> 
-                        <li>Blue</li> 
-                        <li>Red</li> 
-                        <li>Yellow</li> 
-                        <li>Green</li> 
-                    </ul>
-                </div>
-
-            </span>
-
-            <label>buy more! mooore!</label>
-
-            <span class="button-number">
-                <a>-</a>
-                <p>00</p>
-                <input type="text" value="" readonly />
-                <input type="number" min="-100" max="100" readonly />
-                <a>+</a>
-            </span>
-
-            <input type="submit" value="SAVE" />
-
-        </span>
-
-        <span class="button-group">
-
-            <label><img src="./user.svg" alt="user name:"/></label>
-
-            <input type="text" value="Username" />
-
-            <label><img src="./password.svg" alt="password:"/></label>
-
-            <input type="text" value="password" />
-
-            <input type="submit" value="SIGN-IN" />
+            ... your buttons assets
 
         </span>
 
@@ -936,21 +1037,21 @@ Little Mod Ui asset for clear design.
 Exemple type: 
 
 ```
-    <label class="button clearized"> 
+    <label class="button-text clearized"> 
 
         this label not have a clear design
 
     </label>
 
 
-    <label class="button noborder"> 
+    <label class="button-text noborder"> 
 
         this label not have a border
 
     </label>
 
 
-    <label class="button nobkg"> 
+    <label class="button-text nobkg"> 
 
         this label not have a background
 
