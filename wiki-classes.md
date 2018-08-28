@@ -206,19 +206,19 @@ Create a basically space via media-query (only number 01 to 100).
 
 ***
 
-### .ONLEFT .ONRIGHT .CLEARFIX
+### .FLOAT-LEFT .FLOAT-RIGHT .CLEAR-FIX
 Basically floating element.
 
 ```
-    <div class="onleft">
+    <div class="float-left">
         ...
     </div>
 
-    <div class="onright">
+    <div class="float-right">
         ...
     </div>
 
-    <div class="clearfix">&nbsp;</div>
+    <div class="clear-fix">&nbsp;</div>
 ```
 
 ***
