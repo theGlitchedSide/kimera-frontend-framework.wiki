@@ -5,6 +5,9 @@
 Kimera 2.x is a simple and alternative front-end web design framework.
 
 
+![](https://scontent-mxp1-1.xx.fbcdn.net/v/t1.0-9/36825349_2069181723323623_5071070102590324736_n.jpg?_nc_cat=100&_nc_ht=scontent-mxp1-1.xx&oh=daf4018e7e24f6c9452bf510ded55c24&oe=5C732808)
+
+
 > [Quick Wiki Class](https://github.com/ShapeGroup/Kimera-css-framework-2.X/wiki/wiki-classes "Quick Wiki Class")
 > [Facebook Fanpage](https://www.facebook.com/KimeraFramework/ "fanpage")
 > [Official Site - under costruction](xxx "Official Website")
