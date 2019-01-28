@@ -1,9 +1,15 @@
+# **Wiki is under update!!! please wait a few days**# 
+
 ***
 
-(Crtl+F and find)
+![](https://i.imgur.com/GGxEqwr.jpg)
+
+&nbsp;
 
 **Quick question? Quick Wiki ...**
-**Find here the fastest help on the class you have doubts about.**
+# Welcome to the kimera classes wiki
+
+**(Crtl/cmd+F and find)** // **Find here the fastest help on the class you have doubts about.**
 
 ***
 
