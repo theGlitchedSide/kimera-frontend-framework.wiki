@@ -2,14 +2,17 @@
 
 ***
 
+&nbsp;
+
 ![](https://i.imgur.com/GGxEqwr.jpg)
 
 &nbsp;
 
-**Quick question? Quick Wiki ...**
 # Welcome to the kimera classes wiki
 
 **(Crtl/cmd+F and find)** // **Find here the fastest help on the class you have doubts about.**
+
+&nbsp;
 
 ***
 
