@@ -385,7 +385,39 @@ Standard way to targetting a active (or not active) status of animation or eleme
 
 ```
 
+&nbsp;
 
+___
+
+&nbsp;
+
+### ░░ .card
+Simple clickable box.
+
+```
+<div class="card">
+
+    your content
+
+   <a class="hide" target="_top" href="linkurl"> go to product? </a>
+</div>
+
+or more complete:
+
+<div class="card">
+
+      <div class="autocrop" style="height:300px;">
+         <img src="imageonbackground.jpg" alt="" />
+      </div>
+
+      <span class="absolute-center align-center">
+         <img src="open.svg" height="100" width="100" alt="" />
+      </span>
+
+      <a class="hide" target="_self" href="linkurl"> go to ? </a>
+
+</div>
+```
 
 
 ```
