@@ -133,7 +133,51 @@ Let's see the current elements together:
 
 ░░ **WEB PAGE LAYOUT EXEMPLE**<br />
 
+'''
+<!DOCTYPE html>
 
+<html lang="XX" xml:lang="XX" xmlns="http://www.w3.org/1999/xhtml" >
+
+    <head>
+
+      <title>K - APP VIEWPORT</title>
+
+      ....
+
+    </head>
+
+    <body>
+
+        <div class="loader active">
+            <span class="spinner-box">
+
+                <div class="yourspinner">
+                    // it is good practice to save your spinner in the theme folder
+                    // remember to synchronize the color of the loader with that of the page
+                </div>
+
+            </span>
+        </div>
+
+        <div class="viewport-web scroll-y"> // or-x
+
+            <a href="#mysection">A</a>
+            <div name="mysection">
+                // or... Your nav types, limiters, grids, contents...
+            </div>
+
+        </div>
+
+        <div class="top>
+           <a>top of page</a>
+        </div>
+
+        // other outbox and modal
+
+    </body>
+
+</html>
+'''
 
 
 ░░ **CORDOVA APP LAYOUT EXEMPLE**<br />
@@ -157,7 +201,7 @@ Let's see the current elements together:
             <span class="spinner-box">
 
                 <div class="yourspinner">
-                    // it is good practice to save your spinner in the theme folder
+                    // it's good practice to save your spinner in the theme folder
                     // remember to synchronize the color of the loader with that of the page
                 </div>
 
@@ -188,9 +232,9 @@ Let's see the current elements together:
 
         </div>
 
-        <!--other outbox and modal-->
+        // other outbox and modal
 
-        <!--other cordova libs & plugin-->
+        // other cordova libs & plugin
 
     <body>
 
