@@ -36,15 +36,87 @@ Install via NPM Package:<br />
 [ [⍌ Deployed web pack](...) ][ [⍌ Deployed app pack](...) ][ [⍌ Deployed desk pack](...) ]
 
 
+&nbsp;
+
 ***
 
 &nbsp;
 
-## CREATE A WEB PAGE<br />
-Knowing where to find the files is now to build a first basic layout by correctly setting up a document.
+## HEAD OF DOCUMENT<br />
+Knowing where to find the files is now to build a first basic layout by correctly setting up a document.<br />
+Ps.In these examples we have used the pack locally, but it is obvious that you can also use cdn or other sources.
 
-&nbsp;
+<br />
+
+first we set the meta-viewport:
+```
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no, minimal-ui">
+```
+
+<br/><br/>
+░░ **via php using less php for theme** - [[ download less php ]](leafo.net/lessphp/src/lessphp-0.4.0.tar.gz)
 
 ```
-```
+<head>
 
+  <?php
+	$lesspath = "/yourpath/lessc.inc.php";
+  	$inputFile =  "/kimera/theme/theme.less";
+  	$outputFile =  "/kimera/theme/theme.css";
+  	require_once $lesspath; $less = new lessc;
+  	$less->compileFile($inputFile,$outputFile);
+  ?>
+
+  <link rel="stylesheet" href="./kimera/theme/theme.css">
+  <link rel="stylesheet" href="./kimera/core/core.min.css"> <!-- or cdn -->
+  <script type="text/javascript" src="./kimera/core/core.min.js"></script> <!-- or cdn -->
+
+</head>
+```
+> Tips: _if you use worpress use get_parent_theme_file_path()."mypath"_
+
+
+<br/><br/>
+░░ **via html standard using less js for theme** (not raccomended*)
+
+```
+<head>
+
+  <link rel="stylesheet/less" href="./kimera/theme/theme.less">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/less.js/3.9.0/less.min.js"></script>
+
+  <link rel="stylesheet" href="./kimera/core/core.min.css">
+  <script type="text/javascript" src="./kimera/core/core.min.js"></script>
+
+</head>
+```
+> *note: _the client-side version determines a probable flicker and delay of the framework loader. Using such client-side resources is highly discouraged!_
+
+
+<br/><br/>
+░░ **via nodejs and less npm** - [[less official doc](http://lesscss.org/)]
+```
+<head>
+
+  <link rel="stylesheet" href="./kimera/theme/theme.css">
+  <link rel="stylesheet" href="./kimera/core/core.min.css">
+  <script type="text/javascript" src="./kimera/core/core.min.js"></script>
+
+</head>
+
+```
+> Tips-commandline: _npm install -g less_<br />
+> Tips-commandline: _lessc ./www/kimera/theme/theme.less ./www/kimera/theme/theme.css_
+
+or install k pack via npm (ops... coming soon on next version!)
+
+<br/><br/>
+░░ **via electron** Undertesting
+
+```
+<head>
+
+  Coming soooooooon!
+
+</head>
+```
