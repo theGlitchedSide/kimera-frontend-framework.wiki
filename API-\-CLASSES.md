@@ -116,7 +116,7 @@ ___
 
 &nbsp;
 
-### ░░ .float- & clear-fix
+### ░░ .float- & .clear-fix
 Basically floating manager.
 
 ```
@@ -161,7 +161,31 @@ Simple way for position of element respect his father.
 
     </div>
 ```
+&nbsp;
 
+___
+
+&nbsp;
+
+
+### ░░ .fit-
+fit-up : overlaps an elemente to the previous one.
+
+```
+    <div> ...main box </div>
+    <div class="fit-up"> overalyed to before box </div>
+```
+
+fit-height : overlaps an elemente with respect to his father.
+
+```
+    <div> 
+       ...main box
+      <div class="fit-height">
+          overalyed to father box
+       </div>
+    </div>
+```
 
 &nbsp;
 
