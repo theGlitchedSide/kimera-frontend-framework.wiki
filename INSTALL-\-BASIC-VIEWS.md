@@ -95,6 +95,7 @@ first we set the meta-viewport:
 
 <br/><br/>
 ░░ **via nodejs and less npm** - [[less official doc](http://lesscss.org/)]
+
 ```
 <head>
 
@@ -131,9 +132,9 @@ Let's see the current elements together:
 
 &nbsp;
 
-░░ **WEB PAGE LAYOUT EXEMPLE**<br />
+░░ **WEB PAGE VIEW EXEMPLE**<br />
 
-'''
+```
 <!DOCTYPE html>
 
 <html lang="XX" xml:lang="XX" xmlns="http://www.w3.org/1999/xhtml" >
@@ -177,10 +178,10 @@ Let's see the current elements together:
     </body>
 
 </html>
-'''
+```
 
 
-░░ **CORDOVA APP LAYOUT EXEMPLE**<br />
+░░ **CORDOVA APP VIEW EXEMPLE**<br />
 
 ```
 <!DOCTYPE html>
@@ -241,7 +242,7 @@ Let's see the current elements together:
 </html>
 ```
 
-░░ **ELECTOR LAYOUT EXEMPLE**<br />
+░░ **ELECTOR VIEW EXEMPLE**<br />
 
 ```
 <head>
