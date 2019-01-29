@@ -137,7 +137,6 @@ Classes dedicated to the change of state hide/show of an element.
     <div class="hidden"> it exists, but not rendered </div>
 ```
 
-
 &nbsp;
 
 ___
@@ -154,6 +153,29 @@ Make an element not usable.
 ```
 
 
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ .active & .off
+Standard way to targetting a active (or not active) status of animation or element.
+
+```
+    <div class="view active">
+       this element is in active status
+    </div>
+
+    <div class="view off">
+       this element is in off status
+    </div>
+
+    <div class="view">
+       this element have inherit or not status
+    </div>
+
+```
 
 
 
