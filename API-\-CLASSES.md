@@ -83,6 +83,39 @@ ___
 
 &nbsp;
 
+### ░░ .scroll- and hide-bar-
+Create a scrollable elements.
+
+```
+    <div class="scroll-y>
+        ...
+    </div>
+
+    <div class="scroll-x">
+        ...
+    </div>
+
+    or...
+
+    <div class="hide-bar-y">
+        <div class="scroll-y">
+            ...
+        </div>
+    </div>
+
+    <div class="hide-bar-x">
+        <div class="scroll-x">
+            ...
+        </div>
+    </div>
+```
+
+&nbsp;
+
+___
+
+&nbsp;
+
 ### ░░ .float- & clear-fix
 Basically floating manager.
 
