@@ -41,7 +41,12 @@ The reset provides that the divs, the headers, the sections and other native blo
 The **span**, on the other hand, is left as an element partial (classic inline-block whitout width).
 span that follow each other leave no margin between them that has not expressed itself through its css
 
-coming soon... okease wait a few days
+wide and partial alternate building a dynamic layout based on every need.
+
+In this example we can better understand their phrasing:  [✱ Wide&Parts](...) &nbsp;&nbsp;_{use ctrl/⌘+click}_
+
+
+coming soon... please wait a few days
 
 ```
 
