@@ -147,11 +147,7 @@ Let's see the current elements together:
 
       <title>K - APP VIEWPORT</title>
 
-      <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no, minimal-ui">
-
-      <link rel="stylesheet" href="./kimera/theme/theme.css">
-      <link rel="stylesheet" href="./kimera/core/core.min.css">
-      <script type="text/javascript" src="./kimera/core/core.min.js"></script>
+      ....
 
     </head>
 
