@@ -15,7 +15,7 @@ You can easily retrieve the files needed to run the framework through these thre
 
 &nbsp;
 
-░░ **Core system files**<br />
+░░ **Core system files** <br />
 
 Local file installation:<br />
 [ [⍌ Deployed min pack](...) ][ [⍌ Deployed dev pack](...) ]
@@ -28,11 +28,11 @@ Install via NPM Package:<br />
 [ [⍢ under costruction ](try later...) ]
 
 <br/><br/>
-░░ **basic theme download**<br />
+░░ **basic theme download** <br />
 [ [⍌ Deployed theme pack](...) ]
 
 <br/><br/>
-░░ **layout blueprint download**<br />
+░░ **layout blueprint download** <br />
 [ [⍌ Deployed web pack](...) ][ [⍌ Deployed app pack](...) ][ [⍌ Deployed desk pack](...) ]
 
 
@@ -132,7 +132,10 @@ Let's see the current elements together:
 
 
 <br/>
-░░ **WEB PAGE VIEW EXEMPLE**<br />
+
+░░ **WEB PAGE VIEW EXEMPLE**
+
+<br />
 
 ```
 <!DOCTYPE html>
@@ -181,7 +184,10 @@ Let's see the current elements together:
 ```
 
 <br/>
-░░ **CORDOVA APP VIEW EXEMPLE**<br />
+
+░░ **CORDOVA APP VIEW EXEMPLE**
+
+<br />
 
 ```
 <!DOCTYPE html>
@@ -241,9 +247,9 @@ Let's see the current elements together:
 
 </html>
 ```
-
 <br/>
-░░ **ELECTOR VIEW EXEMPLE**<br />
+
+░░ **ELECTOR VIEW EXEMPLE** <br />
 
 ```
 <head>
