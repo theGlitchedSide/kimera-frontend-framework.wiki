@@ -27,11 +27,12 @@ Via rawcdn:<br />
 Install via NPM Package:<br />
 [ [⍢ under costruction ](try later...) ]
 
-<br/><br/>
+<br/>
+
 ░░ **basic theme download** <br />
 [ [⍌ Deployed theme pack](...) ]
 
-<br/><br/>
+<br/>
 ░░ **layout blueprint download** <br />
 [ [⍌ Deployed web pack](...) ][ [⍌ Deployed app pack](...) ][ [⍌ Deployed desk pack](...) ]
 
