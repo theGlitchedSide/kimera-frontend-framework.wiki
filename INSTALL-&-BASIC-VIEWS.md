@@ -145,7 +145,7 @@ Let's see the current elements together:
 
     <head>
 
-      <title>K - APP VIEWPORT</title>
+      <title>K - WEB VIEWPORT</title>
 
       ....
 
