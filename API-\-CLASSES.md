@@ -43,8 +43,6 @@ In this example we can better understand their phrasing:  [✱ Wide&Parts](...) 
 
 &nbsp;
 
-&nbsp;
-
 ___
 
 &nbsp;
@@ -55,6 +53,51 @@ The viewports are the system with which the framework determines if the layout w
 
 The topic was discussed in this section: [[Viewport](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/INSTALL-&-BASIC-VIEWS#basic-views-type)]
 
+
+&nbsp;
+
+___
+
+&nbsp;
+
+
+### ░░ .space-
+Create a basically inner padding via media-query (only number 05,10,15... to 100).
+
+```
+    media-query call
+    <div class="space-[xx-xx-xx]">
+        ...
+    </div>
+
+    static
+    <div class="space-xx">
+        ...
+    </div>
+
+```
+
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ .float- & clear-fix
+Basically floating manager.
+
+```
+
+    <div class="float-left">
+        ...
+    </div>
+
+    <div class="float-right">
+        ...
+    </div>
+
+    <div class="clear-fix"></div>
+```
 
 &nbsp;
 
