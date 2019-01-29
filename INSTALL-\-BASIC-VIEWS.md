@@ -125,13 +125,13 @@ or install k pack via npm (ops... coming soon on next version!)
 
 &nbsp;
 
-## LAYOUT TYPE
+## BASIC VIEWS TYPE
 the framework, in the current version, has 2 types of viewport and 2 types of layouts. However, soon, those for electron will be added.
 
 Let's see the current elements together:
 
-&nbsp;
 
+<br/>
 ░░ **WEB PAGE VIEW EXEMPLE**<br />
 
 ```
@@ -180,7 +180,7 @@ Let's see the current elements together:
 </html>
 ```
 
-
+<br/>
 ░░ **CORDOVA APP VIEW EXEMPLE**<br />
 
 ```
@@ -242,6 +242,7 @@ Let's see the current elements together:
 </html>
 ```
 
+<br/>
 ░░ **ELECTOR VIEW EXEMPLE**<br />
 
 ```
