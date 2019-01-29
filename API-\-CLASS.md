@@ -2,7 +2,7 @@
 
 &nbsp;
 
-![](https://i.imgur.com/GGxEqwr.jpg)
+![](https://i.imgur.com/OB9jpB1.jpg)
 
 &nbsp;
 
