@@ -94,7 +94,7 @@ Exemple:
 Layout exemple for direct tag mode:
 
 ```
-<div class="grid-linear gap-10">
+<div class="grid-x gap-10">
 
     <aside class="box-[33-50-100]">
         ...
