@@ -64,7 +64,8 @@ ___
 grid-x: Create a linear grid, grid-y: Create a vertical grid.
 Use "gap-XX" class for create a space for sub "box-XX" elements for the size.
 
-_role of number: only number to 01 to 100 (is %) and the concat is "[motorandtv-desktopandtablet-smalldevice]"_
+_role of number: only number to 01 to 100 (is %) and the concat is:
+"boxsizedon-[monitorandtv-desktopandtablet-smalldevice]"_
 
 Exemple:
 
