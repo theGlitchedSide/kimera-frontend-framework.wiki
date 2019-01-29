@@ -12,15 +12,15 @@
 
 &nbsp;
 
-***
+___
 
 &nbsp;
 
-## SECTION UNDER COSTRUCTION!
+SECTION UNDER COSTRUCTION!
 
 &nbsp;
 
-***
+___
 
 &nbsp;
 
@@ -41,7 +41,124 @@ wide and partial alternate building a dynamic layout based on every need.
 
 In this example we can better understand their phrasing:  [✱ Wide&Parts](...) &nbsp;&nbsp;_{use ctrl/⌘+click}_
 
+&nbsp;
 
+&nbsp;
+
+___
+
+&nbsp;
+
+
+### ░░ .viewport -web & -app
+The viewports are the system with which the framework determines if the layout will be oriented to the app. software or the native web.
+
+The topic was discussed in this section: [[Viewport](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/INSTALL-&-BASIC-VIEWS#basic-views-type)]
+
+
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ .limiter-
+Limits the interface via media-query inside a viewport.
+
+```
+<div class="limiter-mobile">
+
+    Cut on mobile resolution
+
+</div>
+
+<div class="limiter-desktop">
+
+    Cut over 1366 desk resolution
+
+</div>
+
+<div class="limiter-bigscreen">
+
+    Cut for 21" resolution
+
+</div>
+
+<div class="limiter-over2k">
+
+    Cut over 2k resolution
+
+</div>
+
+<div class="limiter-all">
+
+    Cut for all resolution
+
+</div>
+```
+
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ .on-
+Hide or show an element via media-query.
+
+```
+    <div class="on-mobile-show"> ... </div>
+    <div class="on-mobile-hide"> ... </div>
+
+    <div class="on-desktop-show"> ... </div>
+    <div class="on-desktop-hide"> ... </div>
+
+    <div class="on-bigscreen-show"> ... </div>
+    <div class="on-bigscreen-hide"> ... </div>
+```
+
+
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ .hide .show \ .hidden .visible
+Classes dedicated to the change of state hide/show of an element.
+
+```
+    hide/show elements:
+    <div class="hide"> dsiplay:none; </div>
+    <div class="show"> rendered </div>
+
+    visible/hidden elements:
+    <div class="visible"> rendered  </div>
+    <div class="hidden"> it exists, but not rendered </div>
+```
+
+
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ .disabled \ disabled
+Make an element not usable.
+
+```
+    <div class="disabled" disabled>
+       opacity reduced. not cliccable or event
+    </div>
+```
+
+
+
+
+
+
+```
 coming soon... please wait a few days
 
 ```
