@@ -116,7 +116,93 @@ or install k pack via npm (ops... coming soon on next version!)
 ```
 <head>
 
-  Coming soooooooon!
+  Coming soon!
+
+</head>
+```
+
+
+&nbsp;
+
+## LAYOUT TYPE
+the framework, in the current version, has 2 types of viewport and 2 types of layouts. However, soon, those for electron will be added.
+
+Let's see the current elements together:
+
+&nbsp;
+
+░░ **WEB PAGE LAYOUT EXEMPLE**<br />
+
+
+
+
+░░ **CORDOVA APP LAYOUT EXEMPLE**<br />
+
+```
+<!DOCTYPE html>
+
+<html lang="XX" xml:lang="XX" xmlns="http://www.w3.org/1999/xhtml" >
+
+    <head>
+
+      <title>K - APP VIEWPORT</title>
+
+      <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no, minimal-ui">
+
+      <link rel="stylesheet" href="./kimera/theme/theme.css">
+      <link rel="stylesheet" href="./kimera/core/core.min.css">
+      <script type="text/javascript" src="./kimera/core/core.min.js"></script>
+
+    </head>
+
+    <body>
+
+        <div class="loader active">
+            <span class="spinner-box">
+
+                <div class="yourspinner">
+                    // it is good practice to save your spinner in the theme folder
+                    // remember to synchronize the color of the loader with that of the page
+                </div>
+
+            </span>
+        </div>
+
+        <div class="viewport-app">
+
+            <div class="view-controller">
+
+                <a class="prev-view">prev</a>
+
+                <a class="pointer">A</a>
+                <a class="pointer">B</a>
+                <a class="pointer">C</a>
+
+                <a class="next-view">next</a>
+
+            </div>
+
+            <div class="view-group">
+
+               <div class="view active">page contents...</div>
+               <div class="view">page contents...</div>
+               <div class="view">page contents...</div>
+
+            </div>
+
+        </div>
+
+    <body>
+
+</html>
+```
+
+░░ **ELECTOR LAYOUT EXEMPLE**<br />
+
+```
+<head>
+
+  Coming soon!
 
 </head>
 ```
