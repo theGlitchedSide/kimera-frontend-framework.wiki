@@ -24,15 +24,11 @@
 
 &nbsp;
 
-### ░░ RESET & LOGICAL TAG ELEMENTS
+### ░░  wide and partial elements
 
-the framework is structured in such a way as to eliminate any potential margin or padding entered by the native browser that hosts it in a "fill object" optic (similar to that of adobe indesign). Beyond this it is to be considered that the reset directly sets the elements for their final use.
+The framework is structured in such a way as to eliminate any potential margin or padding entered by the native browser that hosts it in a "fill object" optic (similar to that of adobe indesign). Beyond this it is to be considered that the reset directly sets the elements for their final use.
 
 All this means that each tag has its own specific layout property applied directly by the reset of the framework
-
-
-
-### ░░ wide and partial elements
 
 The reset provides that the divs, the headers, the sections and other native block structural elements are wide elements.
 
