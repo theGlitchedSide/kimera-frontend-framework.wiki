@@ -131,6 +131,37 @@ Basically floating manager.
 
     <div class="clear-fix"></div>
 ```
+&nbsp;
+
+___
+
+&nbsp;
+
+
+### ░░ .absolute-
+Simple way for position of element respect his father.
+
+```
+    <div //if it isn't relative, it becomes after a check via js>
+
+        <div class="absolute-left"> ... </div>
+        <div class="absolute-top"> ... </div>
+        <div class="absolute-center"> ... </div>
+        <div class="absolute-bottom"> ... </div>
+        <div class="absolute-right"> ... </div>
+
+         and relative combos...
+
+        <div class="absolute-top-left"> ... </div>
+        <div class="absolute-top-right"> ... </div>
+        <div class="absolute-center-left"> ... </div>
+        <div class="absolute-center-right"> ... </div>
+        <div class="absolute-bottom-left"> ... </div>
+        <div class="absolute-bottom-right"> ... </div>
+
+    </div>
+```
+
 
 &nbsp;
 
