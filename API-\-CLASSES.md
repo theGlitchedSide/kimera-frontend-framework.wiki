@@ -8,7 +8,7 @@
 
 # API - ALL CLASSES OF FRAMEWOR
 
-**(Crtl/cmd+F and find)** // **Find here the fastest help on the class you have doubts about.**
+**(ctrl/⌘+F and find)** // **Find here the fastest help on the class you have doubts about.**
 
 &nbsp;
 
