@@ -53,6 +53,83 @@ The viewports are the system with which the framework determines if the layout w
 
 The topic was discussed in this section: [[Viewport](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/INSTALL-&-BASIC-VIEWS#basic-views-type)]
 
+&nbsp;
+
+___
+
+&nbsp;
+
+
+### ░░ .grid- \ .gap- \ .box-
+grid-x: Create a linear grid, grid-y: Create a vertical grid.
+Use "gap-XX" class for create a space for sub "box-XX" elements for the size.
+
+_role of number: only number to 01 to 100 (is %) and the concat is "[motorandtv-desktopandtablet-smalldevice]"_
+
+Exemple:
+
+```
+    <div class="grid-x gap-10"> //grid linear whit 10px of gap on cell
+
+        <div class="box-[33-50-100]"> 
+            // 33% on monitors, 50% on 4:3, 100% on mobile
+        </div>
+
+        <div class="box-[auto-50-100]">
+            // auto size on monitors, 50% on 4:3, 100% on mobile
+        </div>
+
+        <div class="box-[33-00-00]">
+            // 33% on monitors, hide on 4:3 and mobile
+        </div>
+
+        <div class="box-100">
+            // always wide
+        </div>
+
+    </div>
+```
+
+Layout exemple for direct tag mode:
+
+```
+<div class="grid-linear gap-10">
+
+    <aside class="box-[33-50-100]">
+        ...
+    </aside>
+
+    <main class="box-[auto-50-100]">
+        ...
+    </main>
+
+    <footer class="box-100">
+        ...
+    </footer>
+
+</div>
+```
+
+Vertical us: _(note, grid-y not have media-query cut)_
+
+```
+<div class="grid-x gap-10">
+    <div class="box-[33-50-100]">
+
+            <div class="grid-y">
+
+                <div class="box-33"> ...  </div>
+                <div class="box-50"> ...  </div>
+                <div class="box-auto"> ...  </div>
+
+            </div>
+
+    </div>
+
+    ...otherbox...
+
+</div>
+```
 
 &nbsp;
 
