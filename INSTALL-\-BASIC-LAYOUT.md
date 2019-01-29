@@ -188,6 +188,10 @@ Let's see the current elements together:
 
         </div>
 
+        <!--other outbox and modal-->
+
+        <!--other cordova libs & plugin-->
+
     <body>
 
 </html>
