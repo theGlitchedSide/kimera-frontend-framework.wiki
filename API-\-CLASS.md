@@ -1,5 +1,3 @@
-# **Wiki is under update!!! please wait a few days**# 
-
 ***
 
 &nbsp;
