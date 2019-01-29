@@ -173,7 +173,7 @@ fit-up : overlaps an elemente to the previous one.
 
 ```
     <div> ...main box </div>
-    <div class="fit-up"> overalyed to before box </div>
+    <div class="fit-up"> overlapped on the previous box </div>
 ```
 
 fit-height : overlaps an elemente with respect to his father.
@@ -182,7 +182,7 @@ fit-height : overlaps an elemente with respect to his father.
     <div> 
        ...main box
       <div class="fit-height">
-          overalyed to father box
+          overlapped on the father box
        </div>
     </div>
 ```
