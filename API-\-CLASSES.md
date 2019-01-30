@@ -97,21 +97,21 @@ Layout exemple for direct tag mode:
 
 ```
 
-<div class="grid-x gap-10">
+    <div class="grid-x gap-10">
 
-    <aside class="box-[33-50-100]">
-        ...
-    </aside>
+        <aside class="box-[33-50-100]">
+            ...
+        </aside>
 
-    <main class="box-[auto-50-100]">
-        ...
-    </main>
+        <main class="box-[auto-50-100]">
+            ...
+        </main>
 
-    <footer class="box-100">
-        ...
-    </footer>
+        <footer class="box-100">
+            ...
+        </footer>
 
-</div>
+    </div>
 
 ```
 
@@ -119,22 +119,21 @@ Vertical us: _(note, grid-y not have media-query cut)_
 
 ```
 
-<div class="grid-x gap-10">
-    <div class="box-[33-50-100]">
+    <div class="grid-x gap-10">
+        <div class="box-[33-50-100]">
 
-            <div class="grid-y">
+                <div class="grid-y">
 
-                <div class="box-33"> ...  </div>
-                <div class="box-50"> ...  </div>
-                <div class="box-auto"> ...  </div>
+                    <div class="box-33"> ...  </div>
+                    <div class="box-50"> ...  </div>
+                    <div class="box-auto"> ...  </div>
 
-            </div>
+                </div>
 
+        </div>
+
+        ...otherbox...
     </div>
-
-    ...otherbox...
-
-</div>
 
 ```
 
@@ -720,6 +719,42 @@ Standard (wide) audio player.
     </audio> 
 
 ```
+
+
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ anchors type & .top
+All anchor scrolls are animated automatically-
+
+```
+
+    <a href="#my_section_name"></a> //anchor in a page
+    <div name="my_section_name"> //smooth scroll on target
+       ....
+    </div> 
+
+```
+
+"top" remains the anchor to go back to the top of the page automatically calculating how much time it will take based on what has already scrolled.
+
+```
+    <body>
+
+        .../viewport...
+
+        <div class="top">
+            <img src="icon" alt="on top now" />
+        <div>
+
+    </body>
+
+```
+
+
 
 ///////coming soon... please wait a few days
 
