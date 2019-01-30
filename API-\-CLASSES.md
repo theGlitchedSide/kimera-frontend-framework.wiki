@@ -120,6 +120,7 @@ Vertical us: _(note, grid-y not have media-query cut)_
 ```
 
     <div class="grid-x gap-10">
+
         <div class="box-[33-50-100]">
 
                 <div class="grid-y">
@@ -133,6 +134,7 @@ Vertical us: _(note, grid-y not have media-query cut)_
         </div>
 
         ...otherbox...
+
     </div>
 
 ```
@@ -754,6 +756,88 @@ All anchor scrolls are animated automatically-
 
 ```
 
+
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ nav.type- 
+The nav types are excellent systems to create "top menu" for the web, software or "tools & option menu" in style photoshop. It only depends on how you love to manage them via custom css
+
+all this thanks to the native formatting provided by the framework that automatically equalizes the "slots" (in the example the links) and the "flanges" that activate (if you have them)
+
+&nbsp;
+
+type-x = standard linear autospaced menu asset. 
+
+```
+    <nav class="type-x">
+
+      <ul>
+
+        <li><a> <img src="..." /></a></li>
+
+        <li>
+
+          <a><img src="..." /></a>
+
+          <div class="flange-bottom"> // wide flange
+              content...
+          </div>
+
+        </li>
+
+        <li>
+
+          <a> <img src="..." /> </a>
+
+          <span class="flange-bottom" style="width:xxxpx;">  // partial flange
+              Content...
+          </span>
+
+        </li>
+
+      </ul>
+
+    </nav>
+
+```
+
+type-y = standard vertical autospaced menu asset. 
+
+```
+
+    <nav class="type-y">
+      .... equal to previus exemple.
+    </nav>
+
+```
+
+
+
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ flange-
+Flange is a sub-member of the "nav type". It is used to generate a flying box that is positioned relative to the link that activates it.
+
+The types of flanges are:
+
+```
+     div = wide flange
+     span = partial flange
+
+     <XXX class="flange-top"> Content... </XXX>
+     <XXX class="flange-right"> Content... </XXX>
+     <XXX class="flange-bottom"> Content... </XXX>
+     <XXX class="flange-left"> Content... </XXX>
+
+```
 
 
 ///////coming soon... please wait a few days
