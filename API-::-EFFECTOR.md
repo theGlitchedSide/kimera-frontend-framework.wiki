@@ -57,11 +57,82 @@ _The system is very useful and light, however, although you can create custom ef
 
 ## FX CUSTOM
 
-### ░░ custom effects \\ .fx-[ ... ]
-asdasdsad
+### ░░ .fx-[ params ]
+
+The _custom effects_ are customizable constructs in many ways.<br />
+In its simplest use here is an example of a fadein css of an element activated to load the page:
 
 ```
 
-   code
+    <div class="fx-[on:load; in:myanimationclass;]">
+          //this content get animation on load of doc (and after loader)
+    </div>
 
 ```
+
+However, as mentioned, the effector can become useful for complex systems thanks to the amount of information it can assimilate:
+
+```
+
+    fx-[ 
+        on: typeofaction;
+        in: cssclass, animationtime, delay;
+        out: cssclass, animationtime, delay;
+        trigger: classname;
+        target: classname;
+        toggle: true/false;
+        reset: true/false;
+        hide: true/false;
+       ]
+
+```
+
+some small explanation:
+
+**in:** and **out:** are the two classes from which the css animations start.
+This means that starting the first you can connect all the parts connected to each other (also because, at the start of an animation, the object becomes .active, at the end .off).
+
+**animationtime** and **delay** are respectively "_how long must wait to go to the out, and how much to disable the whole_" or "_how much I have to wait in general before activating_ (delay)" and, in the simplest use there is often no need for use them.
+
+**toggle** makes the element reclickable; <br />
+**reset** stops and deletes the animation class at the end of its execution;<br />
+**hide** starts the element as invisible; <br />
+
+**target** and **trigger** must be combined with the appropriate attributes:
+
+```
+
+    <a class="fx-[on:click; toggle:true; in:fadeIn; out:fadeOut; target:MYNAME;]">
+     FOO
+    </a>
+
+    <div class="[target-MYNAME]">
+     BAR
+    </div>
+
+    or...
+
+    <div class="fx-[action:click; in:fadeIn; target:NAME1; trigger:NAME2;]"></div>
+
+    <a class="[trigger-NAME1]">
+      FOO
+    </a>
+
+    <div class="[target-NAME2]">
+      BAR
+    </div>
+
+```
+
+If the target or trigger are not declared, the system will refer to the element fx itself.
+
+on: is the type of event that triggers the effect and accepts different states of the document, including:
+
+- on:loadDoc;
+- on:changeDoc; (resize) [under costruction]
+- on:changeView; [under construction]
+- on:click;
+- on:pointermove; [under costruction]
+- on:devicemove; [under costruction]
+- on:hover;
+- on:scroll;
