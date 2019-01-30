@@ -323,6 +323,42 @@ ___
 
 &nbsp;
 
+### ░░ .checksize
+It is a simple js system that verifies if an element, in a lower resolution, bursts from the page.
+
+Very useful and designed for: "table, code, pre, output" creates a scrollable wrap that allows users to read content despite being pre-formatted.
+
+esemple:
+
+```
+
+    <table class="checksize">
+
+        ...contents...
+
+    </table>
+
+    <code class="checksize">
+
+        ...contents...
+
+    </code>
+
+    <pre class="checksize">
+
+        ...contents...
+
+    </pre>
+
+```
+
+
+&nbsp;
+
+___
+
+&nbsp;
+
 ### ░░ .limiter-
 Limits the interface via media-query inside a viewport.
 
