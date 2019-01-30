@@ -652,18 +652,17 @@ ___
 
 ### ░░ .text-group & .period _(a text periods or text elements group)_
 
-> In the html there is a <p> (paragraph) but there is no period or a text group.
-> Article and span are the only alternatives provided by the native code and, unfortunately, are extremely linked to layouts. What to do then? "let's create text groups!"
+> In the html there is a "p" (paragraph) but there is no "period" or a "group for text". Article and span are the only alternatives provided by the native code and, unfortunately, are extremely linked to layouts. What to do then? "let's create text groups!"
 
 Period and text-group are equivalent. 2 names to do the same thing (choose yourself). They create a space and all sub-elements will follow text formatting.
 
-_Be careful! To be clearer: "text is managed by text groups or periods. Put a <ul> in a group it means to create a bullet point, put it out it means a block list, it's a layout!"_
+_Be careful! To be clearer: text is managed by text groups or periods. Put a "ul" in a group it means to create a bullet point, put it out it means a block list, it's a layout!_
 
 ```
 
-    <article>
+    <article class="text-group>
 
-        <div class="text-group"> // now this is a text perdiod and him whit children have a margin e css text format...
+        <div class="period"> // now this is a text perdiod and him whit children have a margin e css text format...
 
            <header>
                <h1>LOREM</h1>
@@ -680,7 +679,7 @@ _Be careful! To be clearer: "text is managed by text groups or periods. Put a <u
 
         </div>
 
-        <div class="textgroup">
+        <div class="period">
 
            <img src="url" alt="" />
 
@@ -689,7 +688,8 @@ _Be careful! To be clearer: "text is managed by text groups or periods. Put a <u
            </p>
 
          </div>
-        ... and other tags
+
+        ... and other...
 
     </article>
 
