@@ -175,3 +175,23 @@ The beauty of this pre-built effect is that it is relative to where you apply it
 Just pay attention to this: that it doesn't know if it will be at the top or bottom of the page. For now It's centered relative of the page (it is waiting for updates in progress)
 
 _Note: inside parallax you do not necessarily need the autocrop to create background images_
+
+&nbsp;
+
+### ░░ .fx-lookat-[ params ]
+
+```
+
+   fx under costruction
+
+```
+
+&nbsp;
+
+### ░░ .fx-slopeat-[ params ]
+
+```
+
+   fx under costruction
+
+```
