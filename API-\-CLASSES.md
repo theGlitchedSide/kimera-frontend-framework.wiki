@@ -419,6 +419,66 @@ or more complete:
 
 </div>
 ```
+&nbsp;
+
+___
+
+&nbsp;
+
+
+### ░░ .tabs-
+Dynamic tabbed elements.
+
+tabs-x: create a linear tabs;
+
+```
+   <div class="tabs-x">
+
+        <nav class="align-right">
+
+           <p>TITLE</p>
+           <a> tab 1 </a>
+           <a> tab 2 </a>
+           <a> tab 3 </a>
+
+        </nav>
+
+        <div>
+          Content 1 ... 
+        </div>
+        <div>
+          Content 2 ...  
+        </div>
+        <div>
+          Content 3 ... 
+        </div>
+
+    </div>
+```
+
+tabs-y: create a vertical tabs;
+
+```
+<div class="tabs-y">
+
+     <div><a> tab 1 </a></div>
+     <div> Content 1 ... </div>
+
+     <div><a> tab 2 </a></div>
+     <div> Content 2 ... </div>
+
+     <div><a> tab 3 </a></div>
+     <div> Content 3 ... </div>
+
+  </div>
+```
+
+
+
+
+
+
+
 
 
 ```
