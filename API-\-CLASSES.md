@@ -305,6 +305,38 @@ ___
 
 &nbsp;
 
+### ░░ .snap-
+Another method for scrolling content is the snap.<br />
+Snap-x and -y uses the same system that you can see in the galleries of many apps. All drag of the first element shakes the second one by its side and so on ... creating a chain of self-centering boxes
+
+```
+    <div class="snap-x" style="height:xxxpx;"> // tips: overflow:visible; try the effect.
+        <div class="snapgroup">
+
+            <div class="demo_div">
+                ...contents...
+            </div>
+
+            <div class="demo_div">
+                ...contents...
+            </div>
+
+            <div class="demo_div">
+                ...contents...
+            </div>
+
+        </div>
+
+        <div class="dots"></div>
+
+    </div>
+
+```
+.dots is an additional element that creates user friendly reference dots.
+___
+
+&nbsp;
+
 ### ░░ .float- & .clear-fix
 Basically floating manager.
 
