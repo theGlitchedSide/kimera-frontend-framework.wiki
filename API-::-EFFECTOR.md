@@ -170,4 +170,8 @@ Understanding its parameters is very simple (we recommend leaving them like this
 
 fx-parallax-[_SCROLLSENSIBILITY_-_ZOOM_-_OVERFLOWTYPE_]
 
+The beauty of this pre-built effect is that it is relative to where you apply it. There is no need to use it as a carrier of a layout ... just apply it to any div within a viewport.
+
+Just pay attention to the fact that it does not know if it will be at the top or bottom of the page, its center (for now) is the center of the page itself (it is waiting for updates in progress)
+
 _Note: inside parallax you do not necessarily need the autocrop to create background images_
