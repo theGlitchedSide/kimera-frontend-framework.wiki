@@ -62,7 +62,7 @@ ___
 
 ### ░░ .loader, .spinner-box & ajaxstatus check
 The loader is a flow element of the page loading system.
-It activates a fadein on a specific color -> analyzes the link or action .> changes the page. When new page is ready the loader is the first element to activate the chosen color... Passed X seconds (decide you through the spinner) activates a loading icon. When the load is completed, it will fade out and show the viewports.
+It activates a fadein on a specific color -> analyzes the link or action -> changes the page. When new page is ready the loader is the first element to activate the chosen color... Passed X seconds (decide you through the spinner) activates a loading icon. When the load is completed, it will fade out and show the viewports.
 
 ```
 
