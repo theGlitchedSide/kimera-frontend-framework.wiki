@@ -516,27 +516,33 @@ All sub-elements will follow text formatting.
 
 ```
 
-    <article class="textgroup">
+    <article>
 
-        <header>
-            <h1>LOREM</h1>
-        </header>
+        <div class="textgroup"> // now this is a text perdiod and him whit children have a margin e css text format...
 
-        <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sagittis lacus at vestibulum auctor.
-        <p>
+           <header>
+               <h1>LOREM</h1>
+           </header>
 
-        <p>
-            Etiam sit amet faucibus massa. Sed eleifend eget nunc lobortis ullamcorper. <br />
-            Mauris ut ullamcorper arcu. Curabitur imperdiet varius lectus, quis sodales massa fermentum et. Integer laoreet bibendum turpis eu ultricies. Nam at eros sed metus finibus finibus. Proin commodo sem sit amet nisl fermentum, id semper mi blandit.
-        </p>
+           <p>
+               Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sagittis lacus at vestibulum auctor.
+           <p>
 
-        <img src="url" alt="" />
+           <p>
+               Etiam sit amet faucibus massa. Sed eleifend eget nunc lobortis ullamcorper. <br />
+               Mauris ut ullamcorper arcu. Curabitur imperdiet varius lectus, quis sodales massa fermentum et. Integer laoreet bibendum turpis eu ultricies. Nam at eros sed metus finibus finibus. Proin commodo sem sit amet nisl fermentum, id semper mi blandit.
+           </p>
+        </div>
 
-        <p>
-            In vitae imperdiet magna, vel consequat ipsum. Pellentesque dignissim est in suscipit lobortis. Aenean nisl turpis, tempus ut ante vitae, placerat faucibus nunc. Cras viverra libero id purus rhoncus placerat.
-        </p>
+        <div class="textgroup">
 
+           <img src="url" alt="" />
+
+           <p>
+               In vitae imperdiet magna, vel consequat ipsum. Pellentesque dignissim est in suscipit lobortis. Aenean nisl turpis, tempus ut ante vitae, placerat faucibus nunc. Cras viverra libero id purus rhoncus placerat.
+           </p>
+
+         </div>
         ... and other tags
 
     </article>
