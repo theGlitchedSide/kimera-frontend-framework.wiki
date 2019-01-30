@@ -681,6 +681,38 @@ tabs-y: create a vertical tabs;
 
 ```
 
+
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ .collapser
+Very similar to tabs, collapser does a toggle on an element.
+Useful for spoiler and faq.
+
+A little exemple:
+
+```
+
+  <div class="collapser">
+    <div>
+      <a class="toggle space-15">
+        &nbsp;&nbsp;my title.
+      </a>
+    </div>
+    <div>
+        <div class="text-group space-15">
+          <p> - by Alberto Marà - Shape Digital Group: Italy - Rome. All Rights Reserved.</p>
+          <p> All content and graphics on this web site are the property of EVERYONE! :D </p>
+          <p> i'm joke... fremework is open and released under the GNU license </p>
+        </div>
+    </div>
+  </div>
+
+```
+
 &nbsp;
 
 ___
