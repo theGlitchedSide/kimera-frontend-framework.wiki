@@ -162,7 +162,8 @@ ___
 
 
 ### ░░ .grid- \ .gap- \ .box-
-grid-x: Create a linear grid, grid-y: Create a vertical grid.
+grid-x: Create a linear grid;<br />
+grid-y: Create a vertical grid;<br />
 Use "gap-XX" class for create a space for sub "box-XX" elements for the size.
 
 _role of number: only number to 01 to 100 (is %) and the concat is:
