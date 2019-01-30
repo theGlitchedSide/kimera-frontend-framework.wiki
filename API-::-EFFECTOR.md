@@ -169,3 +169,5 @@ Here's how you activate and use:
 Understanding its parameters is very simple (we recommend leaving them like this)
 
 fx-parallax-[_SCROLLSENSIBILITY_-_ZOOM_-_OVERFLOWTYPE_]
+
+_Note: inside parallax you do not necessarily need the autocrop to create background images_
