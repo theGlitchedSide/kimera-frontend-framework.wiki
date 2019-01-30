@@ -168,7 +168,7 @@ ___
 
 &nbsp;
 
-### ░░ .scroll- and hide-bar-
+### ░░ .scroll- & hide-bar-
 Create a scrollable elements.
 
 ```
@@ -628,6 +628,13 @@ hide/show image elements via media-query.
         <img class="small-resolution" src="url" alt="" />
     </picture>
 
+    or...
+    <picture class="autocrop" style="heigth:XXXpx;">
+        <img class="max-resolution" src="url" alt="" />
+        <img class="medium-resolution" src="url" alt="" />
+        <img class="small-resolution" src="url" alt="" />
+    </picture>
+
 ```
 
 &nbsp;
@@ -636,7 +643,7 @@ ___
 
 &nbsp;
 
-### ░░ Video type \ .player \ .background \ .backscreen
+### ░░ video type \ .player \ .background \ .backscreen
 Classes dedicated to video type this css ratio options.
 
 Compatibility: local video; youtube video; vimeo video;
