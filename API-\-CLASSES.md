@@ -94,6 +94,72 @@ ___
 
 &nbsp;
 
+### ░░  outbox type
+the outboxes are pop-up panels, which can contain information, structures, menus and modal, applicable to the document.
+
+They are placed as last after the viewports and recalled via a link from the special target.
+
+```
+
+    ...everyware inside a viewport...
+
+       <a target="outbox#NAMEOFOUTBOX">
+
+    ...outside a viewport...
+       
+       <div class="outbox" id="NAMEOFOUTBOX">
+           <div class="side-center">
+               Contents...
+           </div>
+       </div>
+
+```
+
+as it is easy to notice, the autboxes have a direction:
+
+```
+
+       <div class="outbox" id="NAMEOFOUTBOX">
+           <div class="side-center">
+               Contents...
+           </div>
+       </div>
+
+       <div class="outbox" id="NAMEOFOUTBOX">
+           <div class="side-right">
+               Contents...
+           </div>
+       </div>
+
+       <div class="outbox" id="NAMEOFOUTBOX">
+           <div class="side-left">
+               Contents...
+           </div>
+       </div>
+
+       <div class="outbox" id="NAMEOFOUTBOX">
+           <div class="side-bottom">
+               Contents...
+           </div>
+       </div>
+
+       <div class="outbox" id="NAMEOFOUTBOX">
+           <div class="side-top">
+               Contents...
+           </div>
+       </div>
+
+```
+- "outbox" is basically the overlay panel;<br />
+- "side-" is the modal that appears;<br />
+- the contents (any) were placed inside.
+
+&nbsp;
+
+___
+
+&nbsp;
+
 
 ### ░░ .grid- \ .gap- \ .box-
 grid-x: Create a linear grid, grid-y: Create a vertical grid.
@@ -584,15 +650,20 @@ ___
 
 &nbsp;
 
-### ░░ .textgroup
-Create a period or space via textgroup.
-All sub-elements will follow text formatting.
+### ░░ .text-group & .period _(a text periods or text elements group)_
+
+> In the html there is a <p> (paragraph) but there is no period or a text group.
+> Article and span are the only alternatives provided by the native code and, unfortunately, are extremely linked to layouts. What to do then? "let's create text groups!"
+
+Period and text-group are equivalent. 2 names to do the same thing (choose yourself). They create a space and all sub-elements will follow text formatting.
+
+_Be careful! To be clearer: "text is managed by text groups or periods. Put a <ul> in a group it means to create a bullet point, put it out it means a block list, it's a layout!"_
 
 ```
 
     <article>
 
-        <div class="textgroup"> // now this is a text perdiod and him whit children have a margin e css text format...
+        <div class="text-group"> // now this is a text perdiod and him whit children have a margin e css text format...
 
            <header>
                <h1>LOREM</h1>
@@ -606,6 +677,7 @@ All sub-elements will follow text formatting.
                Etiam sit amet faucibus massa. Sed eleifend eget nunc lobortis ullamcorper. <br />
                Mauris ut ullamcorper arcu. Curabitur imperdiet varius lectus, quis sodales massa fermentum et. Integer laoreet bibendum turpis eu ultricies. Nam at eros sed metus finibus finibus. Proin commodo sem sit amet nisl fermentum, id semper mi blandit.
            </p>
+
         </div>
 
         <div class="textgroup">
