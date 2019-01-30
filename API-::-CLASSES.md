@@ -95,7 +95,7 @@ ___
 &nbsp;
 
 ### ░░  outbox type
-the outboxes are pop-up panels, which can contain information, structures, menus and modal, applicable to the document.
+The outboxes are pop-up panels, which can contain information, structures, menus and modal, applicable to the document.
 
 They are placed as last after the viewports and recalled via a link from the special target.
 
