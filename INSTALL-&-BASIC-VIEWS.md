@@ -156,16 +156,7 @@ Let's see the current elements together:
 
     <body>
 
-        <div class="loader active">
-            <span class="spinner-box">
-
-                <div class="yourspinner">
-                    // it is good practice to save your spinner in the theme folder
-                    // remember to synchronize the color of the loader with that of the page
-                </div>
-
-            </span>
-        </div>
+        // included loader
 
         <div class="viewport-web scroll-y"> // or-x
 
@@ -208,16 +199,7 @@ Let's see the current elements together:
 
     <body>
 
-        <div class="loader active">
-            <span class="spinner-box">
-
-                <div class="yourspinner">
-                    // it's good practice to save your spinner in the theme folder
-                    // remember to synchronize the color of the loader with that of the page
-                </div>
-
-            </span>
-        </div>
+        // included loader
 
         <div class="viewport-app">
 
