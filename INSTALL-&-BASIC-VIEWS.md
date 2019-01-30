@@ -167,7 +167,7 @@ Let's see the current elements together:
 
         </div>
 
-        <div class="top>
+        <div class="top">
            <a>top of page</a>
         </div>
 
