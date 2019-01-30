@@ -328,6 +328,8 @@ It is a simple js system that verifies if an element, in a lower resolution, bur
 
 Very useful and designed for: "table, code, pre, output" creates a scrollable wrap that allows users to read content despite being pre-formatted.
 
+_note: table, pre and code are already checksize_
+
 esemple:
 
 ```
