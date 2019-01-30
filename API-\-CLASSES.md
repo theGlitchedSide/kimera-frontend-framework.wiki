@@ -53,6 +53,41 @@ The viewports are the system with which the framework determines if the layout w
 
 The topic was discussed in this section: [[Viewport](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/INSTALL-&-BASIC-VIEWS#basic-views-type)]
 
+
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ .loader, .spinner-box & ajaxstatus check
+The loader is a flow element of the page loading system.
+It activates a fadein on a specific color -> analyzes the link or action .> changes the page. When new page is ready the loader is the first element to activate the chosen color... Passed X seconds (decide you through the spinner) activates a loading icon. When the load is completed, it will fade out and show the viewports.
+
+```
+
+    <body>
+
+        <div class="loader active">
+            <span class="spinner-box">
+
+                <div class="yourspinner">
+                    // it is good practice to save your spinner in the theme folder
+                    // remember to synchronize the color of the loader with that of the page
+                </div>
+
+            </span>
+        </div>
+
+        ...viewport & contents...
+
+    </body>
+```
+The framework can check if it has to wait for other elements included via ajax on the page before showing it.
+A simple check is performed via a global variable "ajaxstatus = false / true"
+
+When "false", the loader is deactivated.
+
 &nbsp;
 
 ___
