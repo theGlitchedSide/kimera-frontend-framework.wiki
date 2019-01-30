@@ -70,6 +70,7 @@ _role of number: only number to 01 to 100 (is %) and the concat is:
 Exemple:
 
 ```
+
     <div class="grid-x gap-10"> //grid linear whit 10px of gap on cell
 
         <div class="box-[33-50-100]"> 
@@ -89,11 +90,13 @@ Exemple:
         </div>
 
     </div>
+
 ```
 
 Layout exemple for direct tag mode:
 
 ```
+
 <div class="grid-x gap-10">
 
     <aside class="box-[33-50-100]">
@@ -109,11 +112,13 @@ Layout exemple for direct tag mode:
     </footer>
 
 </div>
+
 ```
 
 Vertical us: _(note, grid-y not have media-query cut)_
 
 ```
+
 <div class="grid-x gap-10">
     <div class="box-[33-50-100]">
 
@@ -130,6 +135,7 @@ Vertical us: _(note, grid-y not have media-query cut)_
     ...otherbox...
 
 </div>
+
 ```
 
 &nbsp;
@@ -143,6 +149,7 @@ ___
 Create a basically inner padding via media-query (only number 05,10,15... to 100).
 
 ```
+
     media-query call
     <div class="space-[xx-xx-xx]">
         ...
@@ -165,6 +172,7 @@ ___
 Create a scrollable elements.
 
 ```
+
     <div class="scroll-y>
         ...
     </div>
@@ -186,6 +194,7 @@ Create a scrollable elements.
             ...
         </div>
     </div>
+
 ```
 
 &nbsp;
@@ -208,6 +217,7 @@ Basically floating manager.
     </div>
 
     <div class="clear-fix"></div>
+
 ```
 &nbsp;
 
@@ -220,6 +230,7 @@ ___
 Simple way for position of element respect his father.
 
 ```
+
     <div //if it isn't relative, it becomes after a check via js>
 
         <div class="absolute-left"> ... </div>
@@ -238,6 +249,7 @@ Simple way for position of element respect his father.
         <div class="absolute-bottom-right"> ... </div>
 
     </div>
+
 ```
 &nbsp;
 
@@ -250,19 +262,23 @@ ___
 fit-up : overlaps an elemente to the previous one.
 
 ```
+
     <div> ...main box </div>
     <div class="fit-up"> overlapped on the previous box </div>
+
 ```
 
 fit-height : overlaps an elemente with respect to his father.
 
 ```
+
     <div> 
        ...main box
       <div class="fit-height">
           overlapped on the father box
        </div>
     </div>
+
 ```
 
 &nbsp;
@@ -275,35 +291,37 @@ ___
 Limits the interface via media-query inside a viewport.
 
 ```
-<div class="limiter-mobile">
 
-    Cut on mobile resolution
+    <div class="limiter-mobile">
 
-</div>
+        Cut on mobile resolution
 
-<div class="limiter-desktop">
+    </div>
 
-    Cut over 1366 desk resolution
+    <div class="limiter-desktop">
 
-</div>
+        Cut over 1366 desk resolution
 
-<div class="limiter-bigscreen">
+    </div>
 
-    Cut for 21" resolution
+    <div class="limiter-bigscreen">
 
-</div>
+        Cut for 21" resolution
 
-<div class="limiter-over2k">
+    </div>
 
-    Cut over 2k resolution
+    <div class="limiter-over2k">
 
-</div>
+        Cut over 2k resolution
 
-<div class="limiter-all">
+    </div>
 
-    Cut for all resolution
+    <div class="limiter-all">
 
-</div>
+        Cut for all resolution
+
+    </div>
+
 ```
 
 &nbsp;
@@ -316,6 +334,7 @@ ___
 Hide or show an element via media-query.
 
 ```
+
     <div class="on-mobile-show"> ... </div>
     <div class="on-mobile-hide"> ... </div>
 
@@ -324,6 +343,7 @@ Hide or show an element via media-query.
 
     <div class="on-bigscreen-show"> ... </div>
     <div class="on-bigscreen-hide"> ... </div>
+
 ```
 
 
@@ -337,6 +357,7 @@ ___
 Classes dedicated to the change of state hide/show of an element.
 
 ```
+
     hide/show elements:
     <div class="hide"> dsiplay:none; </div>
     <div class="show"> rendered </div>
@@ -344,6 +365,7 @@ Classes dedicated to the change of state hide/show of an element.
     visible/hidden elements:
     <div class="visible"> rendered  </div>
     <div class="hidden"> it exists, but not rendered </div>
+
 ```
 
 &nbsp;
@@ -356,9 +378,11 @@ ___
 Make an element not usable.
 
 ```
+
     <div class="disabled" disabled>
        opacity reduced. not cliccable or event
     </div>
+
 ```
 
 
@@ -372,6 +396,7 @@ ___
 Standard way to targetting a active (or not active) status of animation or element.
 
 ```
+
     <div class="view active">
        this element is in active status
     </div>
@@ -396,35 +421,37 @@ ___
 Simple clickable box.
 
 ```
-<div class="card">
 
-    your content
+    div class="card">
 
-   <a class="hide" target="_top" href="linkurl"> go to product? </a>
-</div>
+        your content
 
-or more complete:
+       <a class="hide" target="_top" href="linkurl"> go to product? </a>
+    </div>
 
-<div class="card">
+    or more complete:
 
-      <div class="autocrop" style="height:300px;">
-         <img src="imageonbackground.jpg" alt="" />
-      </div>
+    <div class="card">
 
-      <span class="absolute-center align-center">
-         <img src="open.svg" height="100" width="100" alt="" />
-      </span>
+          <div class="autocrop" style="height:300px;">
+             <img src="imageonbackground.jpg" alt="" />
+          </div>
 
-      <a class="hide" target="_self" href="linkurl"> go to ? </a>
+          <span class="absolute-center align-center">
+             <img src="open.svg" height="100" width="100" alt="" />
+          </span>
 
-</div>
+          <a class="hide" target="_self" href="linkurl"> go to ? </a>
+
+    </div>
+
 ```
+
 &nbsp;
 
 ___
 
 &nbsp;
-
 
 ### ░░ .tabs-
 Dynamic tabbed elements.
@@ -432,7 +459,8 @@ Dynamic tabbed elements.
 tabs-x: create a linear tabs;
 
 ```
-   <div class="tabs-x">
+
+    <div class="tabs-x">
 
         <nav class="align-right">
 
@@ -454,12 +482,14 @@ tabs-x: create a linear tabs;
         </div>
 
     </div>
+
 ```
 
 tabs-y: create a vertical tabs;
 
 ```
-<div class="tabs-y">
+
+  <div class="tabs-y">
 
      <div><a> tab 1 </a></div>
      <div> Content 1 ... </div>
@@ -471,18 +501,213 @@ tabs-y: create a vertical tabs;
      <div> Content 3 ... </div>
 
   </div>
-```
-
-
-
-
-
-
-
-
 
 ```
-coming soon... please wait a few days
+
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ .textgroup
+Create a period or space via textgroup.
+All sub-elements will follow text formatting.
 
 ```
+
+    <article class="textgroup">
+
+        <header>
+            <h1>LOREM</h1>
+        </header>
+
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sagittis lacus at vestibulum auctor.
+        <p>
+
+        <p>
+            Etiam sit amet faucibus massa. Sed eleifend eget nunc lobortis ullamcorper. <br />
+            Mauris ut ullamcorper arcu. Curabitur imperdiet varius lectus, quis sodales massa fermentum et. Integer laoreet bibendum turpis eu ultricies. Nam at eros sed metus finibus finibus. Proin commodo sem sit amet nisl fermentum, id semper mi blandit.
+        </p>
+
+        <img src="url" alt="" />
+
+        <p>
+            In vitae imperdiet magna, vel consequat ipsum. Pellentesque dignissim est in suscipit lobortis. Aenean nisl turpis, tempus ut ante vitae, placerat faucibus nunc. Cras viverra libero id purus rhoncus placerat.
+        </p>
+
+        ... and other tags
+
+    </article>
+
+```
+
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ .align-
+dynamically align via media-query.
+
+```
+
+    <div class="align-[left-center-justify]">
+
+        <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sagittis lacus at vestibulum auctor. </p>
+
+    </div>
+
+    or static:
+
+    <div class="align-center">
+
+        <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sagittis lacus at vestibulum auctor. </p>
+
+    </div>
+
+```
+
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ .ellipsis-
+Simple truncator of sentences.
+use ellipsis-child for sub box.
+
+```
+
+    <p class="ellipsis"> Lorem ipsum dolor sit amet ... <p>
+
+    <div class="ellipsis-child">
+        <p>Lorem ipsum dolor sit amet ...<p>
+    </div>
+
+```
+
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ .autocrop
+Cropped & autocentered image in a wrap  _(now is pure css / no sub structs)_
+```
+
+    <div class="autocrop" style="heigth:XXXpx;">
+        <img src="url" alt="" />
+    </div>
+
+    or better:
+    <picture class="autocrop" style="heigth:XXXpx;">
+        <img src="url" alt="" />
+    </picture >
+
+```
+
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ image & crop resolutions
+hide/show image elements via media-query.
+
+```
+
+    <picture>
+        <img class="max-resolution" src="url" alt="" />
+        <img class="medium-resolution" src="url" alt="" />
+        <img class="small-resolution" src="url" alt="" />
+    </picture>
+
+```
+
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ Video type \ .player \ .background \ .backscreen
+Classes dedicated to video type this css ratio options.
+
+Compatibility: local video; youtube video; vimeo video;
+
+standard player:
+```
+
+    <div class="ratio-wide">
+      <video  class="player"
+             autoplay loop muted
+             src="url" >
+
+         <a href="gotovideourl" target="_blank">
+             <img src="url" alt="update your browser!" />
+         </a>
+
+      </video>
+    </div>
+
+    ratio types:
+    -wide; -crt; -dsrl; -square;
+
+```
+
+background -> create a videobackground of div
+
+```
+
+    <video  class="background"
+            src="url"
+            poster="url">
+
+        <img src="url" alt="url of aternative background image" />
+
+    </video>
+
+```
+
+backscreen -> create a fullscreen page video
+
+```
+
+    <video  class="backscreen"
+            src="url"
+            poster="url">
+
+        <img src="url" alt="url of aternative background image" />
+
+    </video>
+
+```
+
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ .audio 
+Standard (wide) audio player.
+
+```
+
+    <audio controls>
+        <source src="url.ogg" type="audio/ogg">
+        <source src="url.mp3" type="audio/mpeg">
+        <p> Sorry, your browser doesn't support audio elements. </p>
+    </audio> 
+
+```
+
+///////coming soon... please wait a few days
+
 
