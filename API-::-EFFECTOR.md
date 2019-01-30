@@ -54,7 +54,6 @@ _The system is very useful and light, however, although you can create custom ef
 
 &nbsp;
 
-
 ## FX CUSTOM
 
 ### ░░ .fx-[ params ]
@@ -126,7 +125,7 @@ This means that starting the first you can connect all the parts connected to ea
 
 If the target or trigger are not declared, the system will refer to the element fx itself.
 
-on: is the type of event that triggers the effect and accepts different states of the document, including:
+**on:** is the type of event that triggers the effect and accepts different states of the document, including:
 
 - on:loadDoc;
 - on:changeDoc; (resize) [under costruction]
@@ -136,3 +135,37 @@ on: is the type of event that triggers the effect and accepts different states o
 - on:devicemove; [under costruction]
 - on:hover;
 - on:scroll;
+
+&nbsp;
+
+## FX BUILT-IN
+
+### ░░ .fx-parallax-[ params ]
+
+The parallax effect is now a standard of many graphical interfaces.
+
+In the framework, in fact, it is a pre-constructed effect.
+
+Here's how you activate and use:
+
+```
+
+    <div class="fx-parallax-[15-1.5-mask]"> // remember to give it a height (exemple="height:250px;")
+      <div>
+         Content...
+      </div>
+      <div>
+         Content...
+      </div>
+      <div>
+         Content...
+      </div>
+
+      ...
+
+    </div>
+
+```
+Understanding its parameters is very simple (we recommend leaving them like this)
+
+fx-parallax-[_SCROLLSENSIBILITY_-_ZOOM_-_OVERFLOWTYPE_]
