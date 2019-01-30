@@ -6,7 +6,7 @@
 
 &nbsp;
 
-# API - ALL CLASSES OF FRAMEWOR
+# API - ALL CLASSES OF FRAMEWORK
 
 **(ctrl/⌘+F and find)** // **Find here the fastest help on the class you have doubts about.**
 
