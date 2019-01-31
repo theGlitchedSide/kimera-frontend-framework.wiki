@@ -249,6 +249,18 @@ Vertical us: _(note, grid-y not have media-query cut)_
 
 ```
 
+Lastly it is worth mentioning a small **".autoheight"** class that makes it possible to make a grid box automatic in its height.
+
+```
+
+   <div class="grid-x/y autoheight">
+
+     ....
+
+   </div>
+
+```
+
 &nbsp;
 
 ___
