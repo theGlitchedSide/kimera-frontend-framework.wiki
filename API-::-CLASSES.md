@@ -60,7 +60,7 @@ ___
 
 &nbsp;
 
-### ░░ .loader, .spinner-box & ajaxstatus check
+### ░░ .loader, .spinner-box, _self & ajaxstatus check
 The loader is a flow element of the page loading system.
 It activates a fadein on a specific color -> analyzes the link or action -> changes the page. When new page is ready the loader is the first element to activate the chosen color... Passed X seconds (decide you through the spinner) activates a loading icon. When the load is completed, it will fade out and show the viewports.
 
@@ -82,11 +82,22 @@ It activates a fadein on a specific color -> analyzes the link or action -> chan
         ...viewport & contents...
 
     </body>
-```
-The framework can check if it has to wait for other elements included via ajax on the page before showing it.
-A simple check is performed via a global variable "ajaxstatus = false / true"
 
-When "false", the loader is deactivated.
+```
+
+The framework can check if it has to wait for other elements included via ajax on the page before showing it.
+A simple check is performed via a global variable "ajaxstatus = false / true". When "false", the loader is deactivated.
+
+Another important setting is the _"loader-out"_. It is possible to activate the page out at each link using the **target="_self"** attribute.
+
+```
+
+  <a target="_self" href="MyInnerPageUrl">MyInnerPage</a> 
+
+```
+
+At the click the loader will reappear without the spinner and after 150/250ms will pass to the new page (where the new loader will be ready)
+
 
 _A cordova\phonegap tips_
 Into config.xml : `<preference name="BackgroundColor" value="#YOURCOLORPAGE&LOADER" />`
