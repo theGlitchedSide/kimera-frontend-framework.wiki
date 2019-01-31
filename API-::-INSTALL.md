@@ -2,7 +2,7 @@
 
 &nbsp;
 
-![](https://i.imgur.com/FKX27cC.jpg)
+![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/storage/smallban.install.jpg)
 
 &nbsp;
 
