@@ -1,7 +1,7 @@
 ![Gapkit project beta](https://github.com/ShapeGroup/kimera-frontend-framework/projects)
 
 
-![](https://i.imgur.com/IwSA4lm.jpg)
+![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/storage/mainbanner.jpg)
 
 # WELCOME TO KIMERA V.2.5.X
 
@@ -14,7 +14,7 @@ We invite you to read the API for every detail on the classes and systems of the
 
 &nbsp;
 
-[ [DEPLOY]() | [INSTALL](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL) | [VIEWPORT](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWPORTS) | [CLASSES](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES) | [EFFECTOR](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-EFFECTOR) | [THEME DEV](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/GL-::-THEME) | [BLUEPRINT]() | [FANPAGE](https://www.facebook.com/KimeraFramework/) | ...]
+[ [DEPLOY](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed) | [INSTALL](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL) | [VIEWPORT](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWPORTS) | [CLASSES](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES) | [EFFECTOR](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-EFFECTOR) | [THEME DEV](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/GL-::-THEME) | [BLUEPRINT]() | [FANPAGE](https://www.facebook.com/KimeraFramework/) | ...]
 
 
 &nbsp;
@@ -45,7 +45,7 @@ We invite you to read the API for every detail on the classes and systems of the
 
 &nbsp;
 
-![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/STORAGE/mediaofmanual/generaltester.jpg)
+![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/storage/generaltester.jpg)
 
 ---
 
