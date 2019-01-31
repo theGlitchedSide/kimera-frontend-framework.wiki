@@ -89,7 +89,7 @@ Another important setting is the _"loader-out"_. It is possible to activate the 
 
 ```
 
-At the click the loader will reappear without the spinner and after 150/250ms will pass to the new page (where the new loader will be ready)
+At the click the loader will reappear without the spinner and after 270ms will pass to the new page (where the new loader will be ready)
 
 
 _A cordova\phonegap tips_
