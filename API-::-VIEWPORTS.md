@@ -26,6 +26,7 @@ Let's see the current elements together:
 <br />
 
 ```
+
 <!DOCTYPE html>
 
 <html lang="XX" xml:lang="XX" xmlns="http://www.w3.org/1999/xhtml" >
@@ -60,6 +61,7 @@ Let's see the current elements together:
     </body>
 
 </html>
+
 ```
 
 <br/>
@@ -69,6 +71,7 @@ Let's see the current elements together:
 <br />
 
 ```
+
 <!DOCTYPE html>
 
 <html lang="XX" xml:lang="XX" xmlns="http://www.w3.org/1999/xhtml" >
@@ -116,15 +119,36 @@ Let's see the current elements together:
     <body>
 
 </html>
+
 ```
+
+In cordova you need to set some additional things to make sure that the app runs properly. Within the project "config.xml" file you enter:
+```
+
+    <preference name="Fullscreen" value="true" />
+    <preference name="Orientation" value="portrait" />
+    <preference name="DisallowOverscroll" value="true" />
+    <preference name="WebViewBounce" value="false" />
+
+```
+...wanting to anticipate something you might already set a background color for the loader
+
+```
+
+    <preference name="BackgroundColor" value="#393447" />
+
+```
+
 <br/>
 
 ░░ **ELECTOR VIEW EXEMPLE** <br />
 
 ```
+
 <head>
 
   Coming soon!
 
 </head>
+
 ```
