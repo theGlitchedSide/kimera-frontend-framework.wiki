@@ -10,8 +10,7 @@
 
 **(ctrl/⌘+F and find)** // **Find here the fastest help on the class you have doubts about.**
 
-![](https://placehold.it/15/daa235/000000?text=+) `/!\ some links do not work because we are updating these pages, be patient...`<br/>
-![](https://placehold.it/15/cb581f/000000?text=+) `/!\ attention - this page has not been completed yet!`
+![](https://placehold.it/15/daa235/000000?text=+) `/!\ some links do not work because we are updating these pages, be patient...`
 
 
 
