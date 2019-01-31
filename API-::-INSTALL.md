@@ -113,7 +113,8 @@ install k pack via npm (coming soon !)
 
 ```
 > Tips-commandline: _npm install -g less_<br />
-> Tips-commandline: _lessc ./www/k-theme/theme.less ./www/k-theme/theme.css_
+> Tips-commandline: _lessc ./www/k-theme/--theme.less ./www/k-theme/theme.css
+_
 
 
 <br/><br/>
