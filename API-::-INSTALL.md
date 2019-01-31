@@ -64,16 +64,16 @@ first we set the meta-viewport:
 <head>
 
   <?php
-	$lesspath = "/yourpath/lessc.inc.php";
-  	$inputFile =  "/kimera/theme/theme.less";
-  	$outputFile =  "/kimera/theme/theme.css";
+	$lesspath = "/yourlibspath/lessc.inc.php";
+  	$inputFile =  "/k-theme/theme.less";
+  	$outputFile =  "/k-theme/theme.css";
   	require_once $lesspath; $less = new lessc;
   	$less->compileFile($inputFile,$outputFile);
   ?>
 
-  <link rel="stylesheet" href="./kimera/theme/theme.css">
-  <link rel="stylesheet" href="./kimera/core/core.min.css"> <!-- or cdn -->
-  <script type="text/javascript" src="./kimera/core/core.min.js"></script> <!-- or cdn -->
+  <link rel="stylesheet" href="./k-theme/theme.css">
+  <link rel="stylesheet" href="./k-core/core.min.css"> <!-- or cdn -->
+  <script type="text/javascript" src="./k-core/core.min.js"></script> <!-- or cdn -->
 
 </head>
 ```
@@ -86,11 +86,11 @@ first we set the meta-viewport:
 ```
 <head>
 
-  <link rel="stylesheet/less" href="./kimera/theme/theme.less">
+  <link rel="stylesheet/less" href="./k-theme/theme.less">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/less.js/3.9.0/less.min.js"></script>
 
-  <link rel="stylesheet" href="./kimera/core/core.min.css">
-  <script type="text/javascript" src="./kimera/core/core.min.js"></script>
+  <link rel="stylesheet" href="./k-core/core.min.css">
+  <script type="text/javascript" src="./k-core/core.min.js"></script>
 
 </head>
 ```
@@ -100,20 +100,21 @@ first we set the meta-viewport:
 <br/><br/>
 ░░ **via nodejs and less npm** - [[less official doc](http://lesscss.org/)]
 
+install k pack via npm (coming soon !)
+
 ```
 <head>
 
-  <link rel="stylesheet" href="./kimera/theme/theme.css">
-  <link rel="stylesheet" href="./kimera/core/core.min.css">
-  <script type="text/javascript" src="./kimera/core/core.min.js"></script>
+  <link rel="stylesheet" href="./k-theme/theme.css">
+  <link rel="stylesheet" href="./k-core/core.min.css">
+  <script type="text/javascript" src="./k-core/core.min.js"></script>
 
 </head>
 
 ```
 > Tips-commandline: _npm install -g less_<br />
-> Tips-commandline: _lessc ./www/kimera/theme/theme.less ./www/kimera/theme/theme.css_
+> Tips-commandline: _lessc ./www/k-theme/theme.less ./www/k-theme/theme.css_
 
-or install k pack via npm (ops... coming soon on next version!)
 
 <br/><br/>
 ░░ **via electron** Undertesting
