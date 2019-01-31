@@ -88,6 +88,10 @@ A simple check is performed via a global variable "ajaxstatus = false / true"
 
 When "false", the loader is deactivated.
 
+_A cordova\phonegap tips_
+Into config.xml : `<preference name="BackgroundColor" value="#YOURCOLORPAGE&LOADER" />`
+
+
 &nbsp;
 
 ___
