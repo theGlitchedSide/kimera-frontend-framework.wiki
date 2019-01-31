@@ -135,7 +135,7 @@ In cordova you need to set some additional things to make sure that the app runs
 
 ```
 
-    <preference name="BackgroundColor" value="#393447" />
+    <preference name="BackgroundColor" value="#YOURCOLORPAGE&LOADER" />
 
 ```
 
