@@ -134,5 +134,4 @@ or install k pack via npm (ops... coming soon on next version!)
 &nbsp;
 
 ## Next Step<br />
-Once installed the framework and set the head you will need to apply a viewport correct to your needs.<br />
-The topic is in this section: [[from head to viewports]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWPORTS)
+Once installed the framework and set the head you will need to apply a viewport correct to your needs. The topic: [[from head to viewports]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWPORTS)
