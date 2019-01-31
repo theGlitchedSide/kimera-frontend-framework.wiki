@@ -1,0 +1,130 @@
+***
+
+&nbsp;
+
+![](https://i.imgur.com/FKX27cC.jpg)
+
+&nbsp;
+
+***
+## SECTION UNDER COSTRUCTION....
+***
+
+
+&nbsp;
+
+## BASIC VIEWS TYPE
+the framework, in the current version, has 2 types of viewport and 2 types of layouts. However, soon, those for electron will be added.
+
+Let's see the current elements together:
+
+
+<br/>
+
+░░ **WEB PAGE VIEW EXEMPLE**
+
+<br />
+
+```
+<!DOCTYPE html>
+
+<html lang="XX" xml:lang="XX" xmlns="http://www.w3.org/1999/xhtml" >
+
+    <head>
+
+      <title>K - WEB VIEWPORT</title>
+
+      ....
+
+    </head>
+
+    <body>
+
+        // included loader
+
+        <div class="viewport-web scroll-y"> // or-x
+
+            <a href="#mysection">A</a>
+            <div name="mysection">
+                // or... Your nav types, limiters, grids, contents...
+            </div>
+
+        </div>
+
+        <div class="top">
+           <a>top of page</a>
+        </div>
+
+        // other outbox and modal
+
+    </body>
+
+</html>
+```
+
+<br/>
+
+░░ **CORDOVA APP VIEW EXEMPLE**
+
+<br />
+
+```
+<!DOCTYPE html>
+
+<html lang="XX" xml:lang="XX" xmlns="http://www.w3.org/1999/xhtml" >
+
+    <head>
+
+      <title>K - APP VIEWPORT</title>
+
+      ....
+
+    </head>
+
+    <body>
+
+        // included loader
+
+        <div class="viewport-app">
+
+            <div class="view-controller">
+
+                <a class="prev-view">prev</a>
+
+                <a class="pointer">A</a>
+                <a class="pointer">B</a>
+                <a class="pointer">C</a>
+
+                <a class="next-view">next</a>
+
+            </div>
+
+            <div class="view-group">
+
+               <div class="view active">page contents...</div>
+               <div class="view">page contents...</div>
+               <div class="view">page contents...</div>
+
+            </div>
+
+        </div>
+
+        // other outbox and modal
+
+        // other cordova libs & plugin
+
+    <body>
+
+</html>
+```
+<br/>
+
+░░ **ELECTOR VIEW EXEMPLE** <br />
+
+```
+<head>
+
+  Coming soon!
+
+</head>
+```
