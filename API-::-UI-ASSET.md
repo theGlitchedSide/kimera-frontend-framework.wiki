@@ -12,9 +12,9 @@
 
 
 ![](https://placehold.it/15/7f3fe7/000000?text=+) ` 
-WARNING: This section of the framework will be subject to strong updates in the next update...`<br/>
+/!\ This section of the framework will be subject to strong updates in the next update...`<br/>
 ![](https://placehold.it/15/daa235/000000?text=+) `
-WARNING: some links do not work because we are updating these pages, be patient...
+/!\ some links do not work because we are updating these pages, be patient...
 `
 
 &nbsp;
