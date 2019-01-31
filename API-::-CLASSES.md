@@ -8,7 +8,8 @@
 
 # API - ALL CLASSES OF FRAMEWORK
 
-**(ctrl/⌘+F and find)** // **Find here the fastest help on the class you have doubts about.**
+**(ctrl/⌘+F and find)** // **Find here the fastest help on the class you have doubts about.**<br />
+_WARNING: some links do not work because we are updating these pages, be patient..._
 
 &nbsp;
 
