@@ -16,14 +16,6 @@ ___
 
 &nbsp;
 
-SECTION UNDER COSTRUCTION!
-
-&nbsp;
-
-___
-
-&nbsp;
-
 ### ░░  wide and partial elements
 
 The framework is structured in such a way as to eliminate any potential margin or padding entered by the native browser that hosts it in a "fill object" optic (similar to that of adobe indesign). Beyond this it is to be considered that the reset directly sets the elements for their final use.
