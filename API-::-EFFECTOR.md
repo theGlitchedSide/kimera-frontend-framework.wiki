@@ -8,8 +8,11 @@
 
 # API - EFFECTOR MANUAL
 
-**Create a custom fx or active a built-in preset.**<br />
-_WARNING: some links do not work because we are updating these pages, be patient..._
+**Create a custom fx or active a built-in preset.**
+
+![](https://placehold.it/15/daa235/000000?text=+) `/!\ some links do not work because we are updating these pages, be patient...`<br/>
+
+
 
 &nbsp;
 
