@@ -8,15 +8,8 @@
 
 # API - EFFECTOR MANUAL
 
-**Create a custom fx or active a built-in preset.**
-
-&nbsp;
-
-___
-
-&nbsp;
-
-SECTION UNDER COSTRUCTION!
+**Create a custom fx or active a built-in preset.**<br />
+_WARNING: some links do not work because we are updating these pages, be patient..._
 
 &nbsp;
 
