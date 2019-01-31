@@ -8,8 +8,9 @@
 
 # API - ALL CLASSES OF FRAMEWORK
 
-**(ctrl/⌘+F and find)** // **Find here the fastest help on the class you have doubts about.**<br />
-_WARNING: some links do not work because we are updating these pages, be patient..._
+**(ctrl/⌘+F and find)** // **Find here the fastest help on the class you have doubts about.**
+
+![](https://placehold.it/15/daa235/000000?text=+) `/!\ some links do not work because we are updating these pages, be patient...`<br/>
 
 &nbsp;
 
