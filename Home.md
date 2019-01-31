@@ -45,7 +45,7 @@ We invite you to read the API for every detail on the classes and systems of the
 
 &nbsp;
 
-![](https://i.imgur.com/6zYNu2n.png)
+![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/STORAGE/mediaofmanual/generaltester.jpg)
 
 ---
 
