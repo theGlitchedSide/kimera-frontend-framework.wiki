@@ -51,7 +51,7 @@ ___
 ### ░░ .viewport -web & -app
 The viewports are the system with which the framework determines if the layout will be oriented to the app. software or the native web.
 
-The topic was discussed in this section: [[Viewport](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/INSTALL-&-BASIC-VIEWS#basic-views-type)]
+The topic was discussed in this section: [[Viewport](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWPORTS)]
 
 
 &nbsp;
