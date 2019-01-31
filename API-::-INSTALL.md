@@ -6,10 +6,12 @@
 
 &nbsp;
 
-***
-## SECTION UNDER COSTRUCTION....
-***
+# API - HOW INSTALL \ BASIC SETTINGS<br />
+_WARNING: some links do not work because we are updating these pages, be patient..._
 
+&nbsp;
+
+___
 
 &nbsp;
 
