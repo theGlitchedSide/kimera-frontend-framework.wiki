@@ -437,7 +437,7 @@ Very useful and designed for: "table, code, pre, output" creates a scrollable wr
 
 _note: table, pre and code are already checksize_
 
-esemple:
+exemple:
 
 ```
 
@@ -461,6 +461,22 @@ esemple:
 
 ```
 
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ .gpuboost
+Class used by the framework to set fps and type of standard animation forcing the use of the gpu.
+
+If you are going to use it, remember that it will necessarily be deactivated (deleted by the html) when the css animation is finished.
+
+```
+
+   <xxx class="gpuboost animationclassname"></xxx>
+
+```
 
 &nbsp;
 
@@ -814,6 +830,46 @@ use ellipsis-child for sub box.
     </div>
 
 ```
+
+
+&nbsp;
+
+___
+
+&nbsp;
+
+### ░░ List type
+In the framework, everything that is not inserted in a "text" context (text-group or period or p or native text elements) is layout. In fact the "ul" and "ol" can change appearance from a simple bullet-based list to different types of menus / lists.
+
+Exemple:
+
+```
+
+   // layout list - wide mobile blocks
+
+    <div>
+      <ul>
+        <li> CONTENT... </li>
+        <li> CONTENT... </li>
+        <li> CONTENT... </li>
+      </ul>
+    </div>
+
+   // layout list - top menu style
+
+    <span>
+      <ul>
+        <li> CONTENT... </li>
+        <li> CONTENT... </li>
+        <li> CONTENT... </li>
+      </ul>
+    </span>
+
+```
+
+Almost same code, completely different results.
+
+In the same way if placed in a _text-group_ or _period_ they would become classic dotted text lists.
 
 &nbsp;
 
