@@ -12,6 +12,7 @@
 
 
 ![](https://placehold.it/15/daa235/000000?text=+) `/!\ some links do not work because we are updating these pages, be patient...`<br/>
+![](https://placehold.it/15/cb581f/000000?text=+) `/!\ attention - this page has not been completed yet!`<br/>
 ![](https://placehold.it/15/7f3fe7/000000?text=+) `/!\ The ui could be subjected to a strong update in the next version...`
 
 
