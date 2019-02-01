@@ -24,15 +24,25 @@ ___
 
 
 
-### ░░ .COMING SOON... A FEW DAYS...
+### ░░ PREMISE
+
+In this section we can mean "ui" the stylized buttons and everything that goes around it. The native theme manages these elements with two classes: "button-action" (or even simply button) and "button-text".
+In practice the clickable version or via the keyboard.
+
+The extension of button-EXTENSION determines special structures that make the cross-browser UI, more usable, and certainly more interesting for the user. Most of these structures are just [pre-generated native framework outlets](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES#--outbox-type) and editable by theme.
+
+__NOTE: improvements and updates are already foreseen for this part of the framework__
+
+for all the ui and in most cases the framework returns the value chosen by the user on different formats: text value, value, p text.
+
+The following is the list of available button elements...
 
 &nbsp;
-
 ___
 
 &nbsp;
 
-### ░░ Generic .button \ .button-action
+### ░░ generic .button \ .button-action
 
 ```
 
@@ -45,6 +55,20 @@ ___
    <input class="button" type="reset" value="RESET" />
 
 ```
+
+### ░░ all .button-text
+
+```
+
+   <input class="button-text" type="text" placeholder="your text" />
+   <input class="button-text" type="email" placeholder="your@email.com" />
+   <input class="button-text" type="search" placeholder="search now" />
+   <input class="button-text" type="url" placeholder="www.yoursite.com" />
+   <input class="button-text" type="tel" placeholder="+39 000 00 00 0000" pattern="[0-9]{10}" />
+   <textarea class="button-text">Exemple...</textarea>
+
+```
+
 
 ### ░░ .button-file
 
@@ -85,8 +109,6 @@ ___
 
 ```
 
-
-
 ### ░░ .button-time (next version)
 
 ```
@@ -115,9 +137,9 @@ ___
    <div class="button-range">
       <div class="group">
          <span class="bullet"><p>0</p></span>
-         <input class="slider" type="range" value="20" min="1" max="200" />
+         <input class="slider" type="range" value="-100" min="1" max="200" />
          <input class="slider" type="range" value="100" min="1" max="200" />
-         <input class="slider" type="range" value="190" min="1" max="200" />
+         <input class="slider" type="range" value="200" min="1" max="200" />
       </div>
 
       <div class="monitor">
@@ -179,47 +201,31 @@ ___
 
 ```
 
-
-
-### ░░ Label Text
-
-```
-
-   <label class="button-text">
-      Label
-   </label>
-
-```
-
-### ░░ button-group \ go-mobile
+### ░░ button-group \ set-mobile
+Method to group the buttons.
+set-mobile makes monolith the first linear construct.
 
 ```
 
   <div class="button-group">
-     ....
+     //all button
+     //linear - overflow ellipsed
   </div>
 
-  <div class="button-group go-mobile">
-     ....
+  <div class="button-group set-mobile">
+     //all button
+     //under 920px is monolithic
   </div>
 
-```
-
-### ░░ all .button-text
-
-```
-
-   <input class="button-text" type="text" placeholder="your text" />
-   <input class="button-text" type="email" placeholder="your@email.com" />
-   <input class="button-text" type="search" placeholder="search now" />
-   <input class="button-text" type="url" placeholder="www.yoursite.com" />
-   <input class="button-text" type="tel" placeholder="+39 000 00 00 0000" pattern="[0-9]{10}" />
-   <textarea class="button-text">Exemple...</textarea>
+  note: in div is block (wide) group
+  note: in span is inline (partial) group
+  note: set-mobile is always wide
 
 ```
-
 
 ### ░░ all reset classes
+
+In many cases it may be necessary to build a particular button while relying on existing ones. If you do not want to set everything from zero, if you need, you can use a series of "resetter" to clear some graphic values ​​from the theme.
 
 ```
 
@@ -227,11 +233,9 @@ ___
 
    exemple:
 
-   <div class="smallradius">
-      <button class="button nobkg">
-         <div class="absolute-center animatedcssclass"></div>
-            button custom
-      </button>
-   </div>
+   <button class="button nobkg">
+      <div class="absolute-center animatedcssbackground"></div>
+      button custom
+   </button>
 
 ```
