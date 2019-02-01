@@ -28,7 +28,7 @@ ___
 In this section we can mean "ui" the stylized buttons and everything that goes around it. The native theme manages these elements with two classes: "button-action" (or even simply button) and "button-text".
 In practice the clickable version or via the keyboard.
 
-The extension of button-EXTENSION determines special structures that make the cross-browser UI, more usable, and certainly more interesting for the user. Most of these structures are just [pre-generated native framework outlets](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES#--outbox-type) and editable by theme.
+The extension of button-EXTENSION determines special structures that make the cross-browser UI, more usable, and certainly more interesting for the user. Most of these structures are just [pre-generated native framework outboxes](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES#--outbox-type) and editable by theme.
 
 __NOTE: improvements and updates are already foreseen for this part of the framework__
 
