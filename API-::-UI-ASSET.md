@@ -167,6 +167,8 @@ When it is multirange the values ​​can not overlap.
 
 ### ░░ .icon-
 
+icon tries to position any image in the correct way on a button
+
 ```
 
    <button class="button-action">
@@ -189,6 +191,8 @@ When it is multirange the values ​​can not overlap.
       <p class="after"> &nbsp;&nbsp; mini label</p>
    </div>
 
+   note: before & after can be used on each button
+
 ```
 
 ### ░░ .button-radio
@@ -201,6 +205,8 @@ When it is multirange the values ​​can not overlap.
       <span></span>
       <p class="after"> &nbsp;&nbsp; mini label</p>
    </div>
+
+   note: before & after can be used on each button
 
 ```
 
