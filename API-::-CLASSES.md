@@ -271,6 +271,25 @@ ___
 &nbsp;
 
 
+
+### ░░ .forcedheight
+the forcedheight class was born as an extension of the grid but is applicable everywhere. Its purpose is to try to force a box to the maximum visible height possible.
+
+It is not needed in 99% of regular cases but remains useful (especially if you do mixed horizontal / vertical layouts).
+
+```
+
+   <div class="grid-x forcedheight"></div>
+
+```
+
+&nbsp;
+
+___
+
+&nbsp;
+
+
 ### ░░ .space-
 Create a basically inner padding via media-query (only number 05,10,15... to 100).
 
