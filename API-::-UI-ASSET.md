@@ -12,7 +12,6 @@
 
 
 ![](https://placehold.it/15/daa235/000000?text=+) `/!\ some links do not work because we are updating these pages, be patient...`<br/>
-![](https://placehold.it/15/cb581f/000000?text=+) `/!\ attention - this page has not been completed yet!`<br/>
 ![](https://placehold.it/15/7f3fe7/000000?text=+) `/!\ The ui could be subjected to a strong update in the next version...`
 
 
@@ -83,6 +82,8 @@ ___
 
 ### ░░ .button-select
 
+At the click automatically generates an outbox (to be stylized via theme) for the selection of elements.
+
 ```
 
    <select class="button-select" value="select an option...">
@@ -99,6 +100,8 @@ ___
 ```
 
 ### ░░ .button-date
+
+At the click automatically generates an outbox datepicker (to be stylized via theme) for the selection of date.
 
 ```
 
@@ -119,12 +122,14 @@ ___
 
 ### ░░ .button-number
 
+returns numbers from - infinity, -1, 0, 1, 10 to + infinity
+
 ```
 
    <div class="button-number">
-      <a> - </a>
+      <a> - </a> // an icon is more recommended ...
       <p>0</p>
-      <input type="number" min="-5" max="5" value="0" readonly />
+      <input type="number" min="-10" max="+10" value="0" readonly />
       <a> + /a>
    </div>
 
