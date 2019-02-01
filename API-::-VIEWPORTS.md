@@ -20,7 +20,7 @@ ___
 &nbsp;
 
 ## BASIC VIEWS TYPE
-the framework, in the current version, has 2 types of viewport and 2 types of layouts. However, soon, those for electron will be added.
+the framework, in the current version, has 2 types of viewport. However, soon, those for electron will be added.
 
 Let's see the current elements together:
 
