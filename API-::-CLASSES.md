@@ -35,7 +35,7 @@ span that follow each other leave no margin between them that has not expressed 
 
 wide and partial alternate building a dynamic layout based on every need.
 
-In this example we can better understand their phrasing:  [✱ Wide&Parts](...) &nbsp;&nbsp;_{use ctrl/⌘+click}_
+In this example we can better understand their phrasing:  [✱ Wide&Parts](https://github.com/404) &nbsp;&nbsp;_{use ctrl/⌘+click}_
 
 &nbsp;
 
