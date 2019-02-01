@@ -25,14 +25,14 @@ You can easily retrieve the files needed to run the framework through these thre
 ░░ **Core system files** <br />
 
 Local file installation:<br />
-[ [⍌ Deployed min pack](...) ][ [⍌ Deployed dev pack](...) ]
+[ [⍌ Deployed min pack](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed) ][ [⍌ Deployed dev pack](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed) ]
 
 Via rawcdn:<br />
-[ [⍫ gitraw - core.min.css](...) ][ [⍫ gitraw - core.min.js](...) ]<br />
-[ [⍫ cdnraw - core.min.css](...) ][ [⍫ cdnraw - core.min.js](...) ]
+[ [⍫ gitraw - core.min.css]() comingsoon... ][ [⍫ gitraw - core.min.js]() comingsoon... ]<br />
+[ [⍫ cdnraw - core.min.css]() comingsoon... ][ [⍫ cdnraw - core.min.js]() comingsoon... ]
 
 Install via NPM Package:<br />
-[ [⍢ under costruction ](try later...) ]
+[ [⍢ under costruction ]() comingsoon...]
 
 <br/>
 
@@ -41,7 +41,9 @@ Install via NPM Package:<br />
 
 <br/>
 ░░ **layout blueprint download** <br />
-[ [⍌ Deployed web pack](...) ][ [⍌ Deployed app pack](...) ][ [⍌ Deployed desk pack](...) ]
+[ [⍌ Deployed web pack]() comingsoon... ]
+[ [⍌ Deployed app pack]() comingsoon... ]
+[ [⍌ Deployed desk pack]() comingsoon... ]
 
 
 &nbsp;
