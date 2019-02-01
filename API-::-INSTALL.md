@@ -37,7 +37,7 @@ Install via NPM Package:<br />
 <br/>
 
 ░░ **basic theme download** <br />
-[ [⍌ Deployed theme pack](...) ]
+[ [⍌ Deployed theme pack]() comingsoon... ]
 
 <br/>
 ░░ **layout blueprint download** <br />
