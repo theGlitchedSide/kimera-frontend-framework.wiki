@@ -142,6 +142,9 @@ returns numbers from - infinity, -1, 0, 1, 10 to + infinity
 
 ### ░░ .button-range
 
+It can be single or multi-range (as in the example).
+When it is multirange the values ​​can not overlap.
+
 ```
 
    <div class="button-range">
