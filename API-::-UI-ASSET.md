@@ -60,10 +60,15 @@ ___
 ```
 
    <input class="button-text" type="text" placeholder="your text" />
+
    <input class="button-text" type="email" placeholder="your@email.com" />
+
    <input class="button-text" type="search" placeholder="search now" />
+
    <input class="button-text" type="url" placeholder="www.yoursite.com" />
+
    <input class="button-text" type="tel" placeholder="+39 000 00 00 0000" pattern="[0-9]{10}" />
+
    <textarea class="button-text">Exemple...</textarea>
 
 ```
