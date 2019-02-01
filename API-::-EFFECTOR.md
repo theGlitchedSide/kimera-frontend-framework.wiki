@@ -59,7 +59,7 @@ In its simplest use here is an example of a fadein css of an element activated t
 
 ```
 
-    <div class="fx-[on:load; in:myanimationclass;]">
+    <div class="fx-[on:loadDoc; in:myanimationclass;]">
           //this content get animation on load of doc (and after loader)
     </div>
 
@@ -124,7 +124,7 @@ If the target or trigger are not declared, the system will refer to the element 
 **on:** is the type of event that triggers the effect and accepts different states of the document, including:
 
 - on:loadDoc;
-- on:changeDoc; (resize) [under costruction]
+- on:resizeDoc; [under costruction]
 - on:changeView; [under construction]
 - on:click;
 - on:pointermove; [under costruction]
