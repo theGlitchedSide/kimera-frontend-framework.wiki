@@ -746,15 +746,14 @@ ___
 
 &nbsp;
 
-### ░░ .collapser
-Very similar to tabs, collapser does a toggle on an element.
-Useful for spoiler and faq.
+### ░░ .spoiler
+Very similar to tabs, spoiler is a toggle (hide/show) collapser.
 
 A little exemple:
 
 ```
 
-  <div class="collapser">
+  <div class="spoiler">
     <div>
       <a class="toggle space-15">
         &nbsp;&nbsp;my title.
