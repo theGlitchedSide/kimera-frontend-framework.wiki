@@ -50,10 +50,7 @@ The viewport-web is born for the direct use of the _**vertical scroll**_ and con
 
         <div class="viewport-web">
 
-            <a href="#mysection">A</a>
-            <div name="mysection">
-                // or... Your nav types, limiters, grids, contents...
-            </div>
+           // Your nav types, limiters, grids, contents...
 
         </div>
 
@@ -94,6 +91,12 @@ The case of _**horizontal scrollers**_ is different. Although they are not actua
             <div class="view">
                 ...section content
             </div>
+
+            <div class="view">
+                ...section content
+            </div>
+ 
+            ...
 
         </div>
 
