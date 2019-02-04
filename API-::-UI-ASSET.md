@@ -258,3 +258,19 @@ In many cases it may be necessary to build a particular button while relying on 
    </button>
 
 ```
+
+
+&nbsp;
+
+***
+
+&nbsp;
+
+## Step by step from start<br />
+Install the files and set up the document. The topic: [[from head to viewports]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL#head-of-document)
+
+## Framework Classes<br />
+List and use of all class of the framework. The topic: [[API - Classes]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES) 
+
+## How to create a theme<br />
+Guideline for make a good theme in kimera framework. The topic: [[GL - Theme]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-UI-ASSET) 
