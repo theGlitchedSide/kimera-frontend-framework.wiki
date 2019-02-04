@@ -80,6 +80,17 @@ Install via NPM Package:<br />
 
 &nbsp;
 
+Once you have the files, you will need 3 steps:
+
+A) creates a web based document (html or php) and sets the head as per passage: [LINK](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL#head-of-document)
+
+B) in the body sets a viewport according to your needs. More information here: [LINK](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWPORTS)
+
+C) The framework is useful but, without a theme, it is not understandable ... create or download a theme following the guidelines: [LINK](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/GL-::-THEME)
+
+
+&nbsp;
+
 ***
 
 &nbsp;
