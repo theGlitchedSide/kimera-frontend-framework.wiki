@@ -107,6 +107,23 @@ The case of _**horizontal scrollers**_ is different. Although they are not actua
 
 ```
 
+It is always advisable to apply a background linked to the loader to the page, this because each browser starts with its own specific color (usually #fff) that is not linked to the document. Here are some potential tips:
+
+```
+
+  // a bad way (extreme)
+  <html style="backgroud:#myloadercolor> ... </html>
+  <body style="backgroud:#myloadercolor> ... </body>
+
+  // classic inside the theme
+  body,.loader
+  {
+    backgroud:#myloadercolor
+  }
+
+```
+
+
 
 <br/>
 
