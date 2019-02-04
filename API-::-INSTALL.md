@@ -8,7 +8,7 @@
 
 # API - HOW INSTALL \ BASIC SETTINGS
 
-![](https://placehold.it/15/daa235/000000?text=+) `/!\ some links do not work because we are updating these pages, be patient...`<br/>
+![](https://placehold.it/15/daa235/000000?text=+) `/!\ We are updating some things... be patient.`<br/>
 &nbsp;
 
 ___
