@@ -42,8 +42,8 @@ Via rawcdn:<br />
 |----------- |----------- |----------- |:-----------:|  
 | Github | [⍫ core.min.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.css) | [⍫ core.min.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.js)  | onlyread* |
 |GitCdn| [⟁ core.min.css](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.css) | [⍫ core.min.js](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.js) | CSS404 [*](https://github.com/schme16/gitcdn.xyz/issues/50) |
-|Githack|[⍫ core.min.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/02a522a108c6dfeb78cc42b7652342f1b2a846d3/deployed/latest-min-raw/core.min.css)|[⍫ core.min.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/02a522a108c6dfeb78cc42b7652342f1b2a846d3/deployed/latest-min-raw/core.min.js)|  |
-|Staticaly| [⍫ core.min.css](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.css)|[⍫ core.min.js](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.js)|  |
+|Githack|[⍫ core.min.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/51008f18b92505459b995ef86712cc27ba2ad98a/deployed/latest-min-raw/core.min.css)|[⍫ core.min.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/51008f18b92505459b995ef86712cc27ba2ad98a/deployed/latest-min-raw/core.min.js)| recommended |
+|Staticaly| [⍫ core.min.css](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.css) | [⍫ core.min.js](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.js)| good |
 
 ` *note: the github row is useful for reading.`<br />
 `do not include the link in your releases (it will work). `
