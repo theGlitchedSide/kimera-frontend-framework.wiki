@@ -126,6 +126,15 @@ It is always advisable to apply a background linked to the loader to the page, t
 
 ░░ **CORDOVA APP VIEW EXEMPLE**
 
+The viewport-app generates a touch-friendly native-like slider.
+It has two sub-sections:
+
+- The first encloses the controllers (pointers and possible next-view and prev-view buttons)
+
+- The second all the drag / swipe views
+
+Finally it is possible to insert dots and steps at will.
+
 <br />
 
 ```
@@ -166,6 +175,9 @@ It is always advisable to apply a background linked to the loader to the page, t
 
             </div>
 
+            <div class="steps"></div> // optional
+            <div class="dots"></div> // optional
+
         </div>
 
         // other outbox and modal
@@ -177,6 +189,7 @@ It is always advisable to apply a background linked to the loader to the page, t
 </html>
 
 ```
+prev-and next-view, really, can be applied roughly everywhere (but remember that only the current viewport is scrolling)
 
 In cordova you need to set some additional things to make sure that the app runs properly. Within the project "config.xml" file you enter:
 ```
