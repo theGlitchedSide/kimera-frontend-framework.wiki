@@ -25,25 +25,41 @@ You can easily retrieve the files needed to run the framework through these thre
 ░░ **Core system files** <br />
 
 Local file installation:<br />
-[ [⍌ Deployed min pack](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed/latest%20min%20pack) ][ [⍌ Deployed dev pack](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed/latest%20dev%20pack) ]
+<table>
+<tr>
+<td>
+ <a target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed/latest%20min%20pack">[⍌ Deployed min pack]
+</a>
+</td>
+<td>
+ <a target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed/latest%20dev%20pack">[⍌ Deployed dev pack]</a></td>
+</tr>
+</table>
 
 Via rawcdn:<br />
-[ [⍫ gitraw - core.min.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest%20min%20gitraw/core.min.css) ][ [⍫ gitraw - core.min.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest%20min%20gitraw/core.min.js) ]<br />
-[ [⍫ cdnraw - core.min.css]() comingsoon... ][ [⍫ cdnraw - core.min.js]() comingsoon... ]
+<p>
+
+</p>
+
+|            | css        | js         |
+|----------- |----------- |----------- |
+| Github | [⍫ gitraw - core.min.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest%20min%20gitraw/core.min.css) | [⍫ gitraw - core.min.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest%20min%20gitraw/core.min.js)  |
+|GitCdn|[⍫ gitcdn - core.min.css](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latest%20min%20gitraw/core.min.css) | [⍫ gitcdn - core.min.js](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latest%20min%20gitraw/core.min.js) |
+|Githack|[⍫ cdnhack - core.min.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/00a84a2f8410e27490fd1542573e18fe031475e5/deployed/latest%20min%20gitraw/core.min.css)|[⍫ cdnhack - core.min.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/00a84a2f8410e27490fd1542573e18fe031475e5/deployed/latest%20min%20gitraw/core.min.js)|
 
 Install via NPM Package:<br />
-[ [⍢ under costruction ]() comingsoon...]
+[ ⍢ under costruction comingsoon...]
 
 <br/>
 
 ░░ **basic theme download** <br />
-[ [⍌ Deployed theme pack]() comingsoon... ]
+[ ⍌ Deployed theme pack comingsoon...  ]
 
 <br/>
-░░ **layout blueprint download** <br />
-[ [⍌ Deployed web pack]() comingsoon... ]
-[ [⍌ Deployed app pack]() comingsoon... ]
-[ [⍌ Deployed desk pack]() comingsoon... ]
+
+░░ **layout blueprint download**
+
+[ ⍌ web pack comingsoon... ] | [ ⍌ app pack comingsoon... ] | [⍌ desk pack comingsoon... ]
 
 
 &nbsp;
