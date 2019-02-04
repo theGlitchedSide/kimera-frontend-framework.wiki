@@ -28,7 +28,7 @@ Local file installation:<br />
 [ [⍌ Deployed min pack](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed/latest%20min%20pack) ][ [⍌ Deployed dev pack](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed/latest%20dev%20pack) ]
 
 Via rawcdn:<br />
-[ [⍫ gitraw - core.min.css]() comingsoon... ][ [⍫ gitraw - core.min.js]() comingsoon... ]<br />
+[ [⍫ gitraw - core.min.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest%20min%20gitraw/core.min.css) ][ [⍫ gitraw - core.min.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest%20min%20gitraw/core.min.js) ]<br />
 [ [⍫ cdnraw - core.min.css]() comingsoon... ][ [⍫ cdnraw - core.min.js]() comingsoon... ]
 
 Install via NPM Package:<br />
