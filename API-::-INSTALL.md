@@ -40,10 +40,10 @@ Via rawcdn:<br />
 
 |    from        | css        | js         | flow |
 |----------- |----------- |----------- |:-----------:|  
-| Github | [⍫ gitraw - core.min.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.css) | [⍫ gitraw - core.min.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.js)  |  |
-|GitCdn| [⟁ gitcdn - core.min.css](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.css) | [⍫ gitcdn - core.min.js](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.js) | CSS404 |
-|Githack|[⍫ cdnhack - core.min.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/02a522a108c6dfeb78cc42b7652342f1b2a846d3/deployed/latest-min-raw/core.min.css)|[⍫ cdnhack - core.min.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/02a522a108c6dfeb78cc42b7652342f1b2a846d3/deployed/latest-min-raw/core.min.js)|  |
-|Staticaly| [⍫ cdnsta - core.min.css](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.css)|[⍫ cdnsta - core.min.js](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.js)|  |
+| Github | [⍫ core.min.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.css) | [⍫ core.min.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.js)  |  |
+|GitCdn| [⟁ core.min.css](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.css) | [⍫ core.min.js](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.js) | CSS404 [*](https://github.com/schme16/gitcdn.xyz/issues/50) |
+|Githack|[⍫ core.min.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/02a522a108c6dfeb78cc42b7652342f1b2a846d3/deployed/latest-min-raw/core.min.css)|[⍫ core.min.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/02a522a108c6dfeb78cc42b7652342f1b2a846d3/deployed/latest-min-raw/core.min.js)|  |
+|Staticaly| [⍫ core.min.css](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.css)|[⍫ core.min.js](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.js)|  |
 
 Install via NPM Package:<br />
 <table>
