@@ -38,8 +38,6 @@ The viewport-web is born for the direct use of the _**vertical scroll**_ and con
 
     <head>
 
-      <title>K - WEB VIEWPORT</title>
-
       ....
 
     </head>
@@ -73,8 +71,6 @@ The case of _**horizontal scrollers**_ is different. Although they are not actua
 <html lang="XX" xml:lang="XX" xmlns="http://www.w3.org/1999/xhtml" >
 
     <head>
-
-      <title>K - WEB VIEWPORT</title>
 
       ....
 
@@ -139,8 +135,6 @@ It is always advisable to apply a background linked to the loader to the page, t
 <html lang="XX" xml:lang="XX" xmlns="http://www.w3.org/1999/xhtml" >
 
     <head>
-
-      <title>K - APP VIEWPORT</title>
 
       ....
 
