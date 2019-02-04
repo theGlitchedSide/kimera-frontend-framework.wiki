@@ -1155,8 +1155,6 @@ The types of flanges are:
 
 ```
 
-
-
 &nbsp;
 
 ***
