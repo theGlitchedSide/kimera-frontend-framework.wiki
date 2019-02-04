@@ -45,7 +45,7 @@ They are simply all user interactions known in the framework, from the click to 
 
 Instead, there are several _**built-in**_ and _**custom**_, which are a topic in the next section of this page.
 
-_NOTE:_
+_NOTE:_<br />
 _1) The nofx attribute is not yet fully supported_<br />
 _2) The system is very useful and light, however, although you can create custom effects it is inadvisable to use the effector for simple "hover" effects when, of course, just the simple css._
 
