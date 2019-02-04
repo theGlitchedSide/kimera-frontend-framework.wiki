@@ -54,9 +54,7 @@ The viewport-web is born for the direct use of the _**vertical scroll**_ and con
 
         </div>
 
-        <div class="top">
-           <a>top of page</a>
-        </div>
+        // top anchor (it's an idea) <div class="top"><a>top of page</a></div>
 
         // other outbox and modal
 
