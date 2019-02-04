@@ -1162,7 +1162,7 @@ The types of flanges are:
 &nbsp;
 
 ## Step by step from start<br />
-Install the files and set up the document. The topic: [[from head to viewports]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL#head-of-document)
+Install the files and set up the document. The topic: [[from start to...]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL)
 
 ## Framework Ui Elements<br />
 List and use of all Ui of the framework. The topic: [[viewports Ui]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-UI-ASSET) 
