@@ -25,7 +25,7 @@ You can easily retrieve the files needed to run the framework through these thre
 ░░ **Core system files** <br />
 
 Local file installation:<br />
-[ [⍌ Deployed min pack](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed) ][ [⍌ Deployed dev pack](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed) ]
+[ [⍌ Deployed min pack](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed/latest%20min%20pack) ][ [⍌ Deployed dev pack](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed/latest dev pack) ]
 
 Via rawcdn:<br />
 [ [⍫ gitraw - core.min.css]() comingsoon... ][ [⍫ gitraw - core.min.js]() comingsoon... ]<br />
