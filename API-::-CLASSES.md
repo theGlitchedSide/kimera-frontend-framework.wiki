@@ -1140,7 +1140,7 @@ ___
 &nbsp;
 
 ### ░░ flange-
-Flange is a sub-member of the "nav type". It is used to generate a flying box that is positioned relative to the link that activates it.
+Flange is a sub-member of the "<a href="https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES#-navtype-">nav type</a>". It is used to generate a flying box that is positioned relative to the link that activates it.
 
 The types of flanges are:
 
