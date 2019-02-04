@@ -10,8 +10,7 @@
 
 **set the type of design you needed.**
 
-![](https://placehold.it/15/daa235/000000?text=+) `/!\ some links do not work because we are updating these pages, be patient...`<br/>
-![](https://placehold.it/15/cb581f/000000?text=+) `/!\ attention - this page has not been completed yet!`
+![](https://placehold.it/15/daa235/000000?text=+) `/!\ some links do not work because we are updating these pages, be patient...`
 
 &nbsp;
 
@@ -29,7 +28,7 @@ Let's see the current elements together:
 
 ░░ **WEB PAGE VIEW EXEMPLE**
 
-<br />
+The viewport-web is born for the direct use of the _**vertical scroll**_ and considers as reference directly the body of the document, so there is no need to use the "scroll-y" class:
 
 ```
 
@@ -49,7 +48,7 @@ Let's see the current elements together:
 
         // included loader
 
-        <div class="viewport-web scroll-y"> // or-x
+        <div class="viewport-web">
 
             <a href="#mysection">A</a>
             <div name="mysection">
@@ -69,6 +68,45 @@ Let's see the current elements together:
 </html>
 
 ```
+
+The case of _**horizontal scrollers**_ is different. Although they are not actually native to the system, it is possible to construct them with slightly different structures ... of which we could advise:
+
+```
+
+<!DOCTYPE html>
+
+<html lang="XX" xml:lang="XX" xmlns="http://www.w3.org/1999/xhtml" >
+
+    <head>
+
+      <title>K - WEB VIEWPORT</title>
+
+      ....
+
+    </head>
+
+    <body>
+
+        // included loader
+
+        <div class="viewport-web scroll-x">
+
+            <div class="view">
+                ...section content
+            </div>
+
+        </div>
+
+        // fixed position menu (it's an idea)
+
+        // other outbox and modal
+
+    </body>
+
+</html>
+
+```
+
 
 <br/>
 
