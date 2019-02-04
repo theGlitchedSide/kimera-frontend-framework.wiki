@@ -273,4 +273,4 @@ Install the files and set up the document. The topic: [[from start to...]](https
 List and use of all class of the framework. The topic: [[API - Classes]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES) 
 
 ## How to create a theme<br />
-Guideline for make a good theme in kimera framework. The topic: [[GL - Theme]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-UI-ASSET) 
+Guideline for make a good theme in kimera framework. The topic: [[GL - Theme]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/GL-::-THEME) 
