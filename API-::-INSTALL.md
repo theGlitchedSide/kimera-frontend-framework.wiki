@@ -37,29 +37,45 @@ Local file installation:<br />
 </table>
 
 Via rawcdn:<br />
-<p>
-
-</p>
 
 |            | css        | js         |
 |----------- |----------- |----------- |
 | Github | [⍫ gitraw - core.min.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest%20min%20gitraw/core.min.css) | [⍫ gitraw - core.min.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest%20min%20gitraw/core.min.js)  |
 |GitCdn|[⍫ gitcdn - core.min.css](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latest%20min%20gitraw/core.min.css) | [⍫ gitcdn - core.min.js](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latest%20min%20gitraw/core.min.js) |
 |Githack|[⍫ cdnhack - core.min.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/00a84a2f8410e27490fd1542573e18fe031475e5/deployed/latest%20min%20gitraw/core.min.css)|[⍫ cdnhack - core.min.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/00a84a2f8410e27490fd1542573e18fe031475e5/deployed/latest%20min%20gitraw/core.min.js)|
+|Staticaly| [⍫ cdnsta - core.min.css](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest%20min%20gitraw/core.min.css)|[⍫ cdnsta - core.min.js](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest%20min%20gitraw/core.min.js)|
 
 Install via NPM Package:<br />
+<table>
+<tr>
+<td>
 [ ⍢ under costruction comingsoon...]
+</td>
+</tr>
+</table>
 
 <br/>
 
 ░░ **basic theme download** <br />
+<table>
+<tr>
+<td>
 [ ⍌ Deployed theme pack comingsoon...  ]
+</tr/>
+</td>
+</table>
 
 <br/>
 
 ░░ **layout blueprint download**
 
-[ ⍌ web pack comingsoon... ] | [ ⍌ app pack comingsoon... ] | [⍌ desk pack comingsoon... ]
+<table>
+<tr>
+<td> ⍌ web pack comingsoon...   </td>
+<td>  ⍌ app pack comingsoon... </td>
+<td> ⍌ desk pack comingsoon... </td>
+</tr>
+</table>
 
 
 &nbsp;
