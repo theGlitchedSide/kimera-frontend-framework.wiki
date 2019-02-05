@@ -82,15 +82,11 @@ The case of _**horizontal scrollers**_ is different. Although they are not actua
 
         <div class="viewport-web scroll-x">
 
-            <div class="view">
-                ...section content
-            </div>
+            <span> .... </span>
+            <span> .... </span>
+            <span> .... </span>
 
-            <div class="view">
-                ...section content
-            </div>
- 
-            ...
+            .... 
 
         </div>
 
