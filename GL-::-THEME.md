@@ -18,6 +18,36 @@ ___
 
 &nbsp;
 
+## CORE CSS Vs THEME COMPILED
+Unlike other frameworks, this divides what is necessary and immutable from everything that is a stylistic issue. The task of the Core is precisely that of "setting each element in the correct way", that of the Theme is "making it user friendly ... beautiful".
+
+This answers one of the oldest questions on the framework: "why the core is in css and the theme is in less?"
+
+The Core system is pure css because it is compatible with every type of compiler present today. It is obvious that Less is not a mandatory tool. You can, in fact, choose any compiler, but less is recommended and helps a lot.
+
+Once loaded the k-core folder (or however included via cdn) it is the turn of the theme. Then copy the k-theme folder inside your root.
+
+Open the folder you will find these files:
+
+| path | file | |
+|---:|:---|:---|
+| k-theme/ |  --------- | folder contains everything (remember to save any loader and spinner in).
+| k-theme/ | theme.css | It's the final result that will go to your site / app / software | 
+| k-theme/ | theme.less | It contains all the files to be compiled |
+| k-theme/ | --style.less | It contains the whole theme with its variables and components |
+| k-theme/ | --web.less | for web |
+| k-theme/ | --app.less | for app |
+| k-theme/ | --desk.less | for desktop sofware (electron is under costruction) |
+
+Since it is impossible, even if each part is perfectly connected, that the theme can manage every single element of a site, an app and even a software, there are "**--app**" for the typical elements of the app design, "**--web** "for the site,"**--desk**"for the software. In these three files
+
+
+&nbsp;
+
+___
+
+&nbsp;
+
 ## TITLE
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
