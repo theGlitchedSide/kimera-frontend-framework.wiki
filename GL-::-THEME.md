@@ -34,7 +34,7 @@ Open the folder you will find these files:
 | k-theme/ |  | folder contains everything (remember to save any loader and spinner in).
 | k-theme/ | theme.css | It's the final result that will go to your site / app / software | 
 | k-theme/ | theme.less | It contains all the files to be compiled |
-| k-theme/ | --style.less | It contains the whole theme with its variables and components |
+| k-theme/ | --stylist.less | It contains the whole theme with its variables and components |
 | k-theme/ | --web.less | for web |
 | k-theme/ | --app.less | for app |
 | k-theme/ | --desk.less | for desktop software (electron is under costruction) |
@@ -48,7 +48,7 @@ ___
 
 &nbsp;
 
-## TITLE
+## INTO THE STYLIST.LESS
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
 
