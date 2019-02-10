@@ -49,7 +49,48 @@ ___
 &nbsp;
 
 ## INTO THE STYLIST.LESS
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+> We state that the stylist could be modified and structured in a thousand different ways (it depends on you) but, to maintain maximum compatibility, it is advisable to maintain a scheme like the one provided in the demo provided.
+> To this end, we advise you to think in terms of "ownership of the theme", ie recyclable nomenclature between a site and another (or app or software)
+
+&nbsp;
+
+░░ **Sections Orders** <br />
+
+the stylist is divided into three parts:
+- the first manages the variables of the theme such as color, spaces, basefonts and fonts.
+- the seconds manages all paramenter of theme applied to template (property)
+- the third one manages all the style of each component supplied through the core of the framework (for example the buttons or the datepicker, the tables or the menus ...)
+
+Distinguishing them is very simple thanks to the simple headcode like this:
+
+```
+
+////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////////// variable of theme
+////////////////////////////////////////////////////////////////////////////////////////////
+
+---- common vars of this theme
+
+////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////// Properties of theme
+////////////////////////////////////////////////////////////////////////////////////////////
+
+---- all property of this theme
+
+////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////// Assets, Components, Gui
+////////////////////////////////////////////////////////////////////////////////////////////
+
+.... all from core
+
+```
+
+&nbsp;
+
+░░ **Sections One - Colors scheme & Vars** <br />
+Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
 
 
 ![color-scheme](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/storage/color-scheme.jpg)
