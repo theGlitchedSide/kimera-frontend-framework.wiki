@@ -52,15 +52,15 @@ ___
 &nbsp;
 
 > We state that the stylist could be modified and structured in a thousand different ways (it depends on you) but, to maintain maximum compatibility, it is advisable to maintain a scheme like the one provided in the demo provided.
-> To this end, we advise you to think in terms of "_properties of the theme_", ie recyclable nomenclature between a site and another (or app or software)
+> To this end, we advise you to think in terms of "_params and properties of the theme_", ie recyclable nomenclature between a site and another (or app or software)
 
 &nbsp;
 
 ░░ **Sections Orders** <br />
 
 the stylist is divided into three parts:
-- the first manages the variables of the theme such as color, spaces, basefonts and fonts.
-- the seconds manages all paramenter of theme applied to template (property)
+- the first manages the variables of the theme such as color, spaces, basefonts and fonts. (**_paramas_**)
+- the seconds manages all paramenter of theme applied to template (**_property_**)
 - the third one manages all the style of each component supplied through the core of the framework (for example the buttons or the datepicker, the tables or the menus ...)
 
 Distinguishing them is very simple thanks to the simple headcode like this:
@@ -126,3 +126,5 @@ Next we find a _basic space_ that is used for the proportions (it will be multip
    @code: 'fontname', sans-serif;
 
 ```
+
+finally we will find all the particularities related to the border, effects, the shadows, the filters etc. This part is certainly the most editable.
