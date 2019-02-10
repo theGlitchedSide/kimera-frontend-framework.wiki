@@ -49,9 +49,10 @@ ___
 &nbsp;
 
 ## INTO THE STYLIST.LESS
+&nbsp;
 
 > We state that the stylist could be modified and structured in a thousand different ways (it depends on you) but, to maintain maximum compatibility, it is advisable to maintain a scheme like the one provided in the demo provided.
-> To this end, we advise you to think in terms of "ownership of the theme", ie recyclable nomenclature between a site and another (or app or software)
+> To this end, we advise you to think in terms of "_properties of the theme_", ie recyclable nomenclature between a site and another (or app or software)
 
 &nbsp;
 
