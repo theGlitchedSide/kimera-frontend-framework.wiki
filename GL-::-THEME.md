@@ -90,13 +90,16 @@ Distinguishing them is very simple thanks to the simple headcode like this:
 &nbsp;
 
 ░░ **Sections One - Colors scheme & Vars** <br />
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
+The first thing we find in this section is the color scheme.
 
+The theme manages the colors as if they were the result of the photoshop curves with a series of variables that represent the dark parts, the light ones and finally ... the color (probably will be taken from the brand)
+
+The colors are also divided by line ... so that you have a clear logic on their use. To understand this, just look at this scheme:
 
 ![color-scheme](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/storage/color-scheme.jpg)
 
-For exemple...
+Which we find identical then in the code;
 
 ```
 
@@ -107,5 +110,19 @@ For exemple...
 
 
 @status1: #1dc4d5; @status2: #96e93b; @status3: #eed215; @status4: #b12b2b;
+
+```
+
+
+Next we find a _basic space_ that is used for the proportions (it will be multiplied, added, subtracted and divided later among the other sections) and then the material that is needed for the texts ie: "_font, basefont size, font allocation_":
+
+
+```
+
+   @import url('...'); 
+   @basefont: 0.9rem;
+   @title: 'fontname', sans-serif;
+   @text: 'fontname', sans-serif;
+   @code: 'fontname', sans-serif;
 
 ```
