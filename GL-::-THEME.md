@@ -30,14 +30,14 @@ Once loaded the k-core folder (or however included via cdn) it is the turn of th
 Open the folder you will find these files:
 
 | path | file | |
-|---:|:---|:---|
-| k-theme/ |  --------- | folder contains everything (remember to save any loader and spinner in).
+|:---:|:---:|:---|
+| k-theme/ |  | folder contains everything (remember to save any loader and spinner in).
 | k-theme/ | theme.css | It's the final result that will go to your site / app / software | 
 | k-theme/ | theme.less | It contains all the files to be compiled |
 | k-theme/ | --style.less | It contains the whole theme with its variables and components |
 | k-theme/ | --web.less | for web |
 | k-theme/ | --app.less | for app |
-| k-theme/ | --desk.less | for desktop sofware (electron is under costruction) |
+| k-theme/ | --desk.less | for desktop software (electron is under costruction) |
 
 Since it is impossible, even if each part is perfectly connected, that the theme can manage every single element of a site, an app and even a software, there are "**--app**" for the typical elements of the app design, "**--web** "for the site,"**--desk**"for the software. In these three files
 
