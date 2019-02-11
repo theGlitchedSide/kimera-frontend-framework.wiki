@@ -171,4 +171,6 @@ Same thing happens for the next section.
 
 ░░ **Sections three - Assets, Components, Gui** <br />
 
-ASDASDASD
+In this last part of the theme we find all sorts of Ui present in the framework. From the loader to the tables, from the buttons to their derivatives and beyond.
+
+Here you have to set the desired formatting for each element of the core system (and then if you invent it).
