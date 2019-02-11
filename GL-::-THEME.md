@@ -163,3 +163,12 @@ Then we find all the other parameters for the stylization, such as background an
 
 ```
 
+All these elements can be applied to any html construct. If left with the same names will automatically (obviously) be compatible between one construct and another.
+
+Same thing happens for the next section.
+
+&nbsp;
+
+░░ **Sections three - Assets, Components, Gui** <br />
+
+ASDASDASD
