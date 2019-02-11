@@ -119,7 +119,7 @@ first we set the meta-viewport:
 
   <?php
 	$lesspath = "/yourlibspath/lessc.inc.php";
-  	$inputFile =  "/k-theme/--theme.less";
+  	$inputFile =  "/k-theme/theme.less";
   	$outputFile =  "/k-theme/theme.css";
   	require_once $lesspath; $less = new lessc;
   	$less->compileFile($inputFile,$outputFile);
@@ -140,7 +140,7 @@ first we set the meta-viewport:
 ```
 <head>
 
-  <link rel="stylesheet/less" href="./k-theme/--theme.less">
+  <link rel="stylesheet/less" href="./k-theme/theme.less">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/less.js/3.9.0/less.min.js"></script>
 
   <link rel="stylesheet" href="./k-core/core.min.css">
@@ -168,7 +168,7 @@ install k pack via npm (coming soon !)
 ```
 > Tips-commandline: _npm install -g less_<br />
 > Tips-commandline: _lessc ./www/k-theme/theme.less ./www/k-theme/theme.css_
-_
+
 
 
 <br/><br/>
