@@ -133,5 +133,33 @@ finally we will find all the particularities related to the border, effects, the
 
 ░░ **Sections Two - common properties** <br />
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+In this section we find the "properties" that use the parameters of the previous section.
+The properties of the theme are nothing but a small standard for using the same wording between one construct and another.
+
+The first of the properties is that of the text (color and size) where you define how and how much the font is elastic based on a simple proportion. Here is an example:
+
+```
+
+   [class*=font-dark-1] {color: @dark1;} [class*=font-size-][class*=-dark-1] {color: @dark1;}
+
+   body,[class*=font][class*=-size-8]{ font-size: calc( @basefont + (2)  * ((100vw + 100px)/(1000))); }  //basefont text
+
+   [class*=font][class*=-expanded] {letter-spacing: 5px;}
+
+```
+
+The basefont is targetted on the size-8, that of the standard text.
+Micro diciture and sub / sup are expressed by the small size-9, the "big font" from 7. All others are considered titles.
+Note that "the larger the font, the more it will be subject to the proportion between basefont size and viewport size" so a size-1 is more subject to shrinkage than size-4 etc.
+
+Then we find all the other parameters for the stylization, such as background and border or filter...
+
+```
+
+   .bkg-dark-1 { background-color: @dark1; }
+   [class*="border-1"]{border-color: @dark-fade; }
+   [class*="radius-medium"]{ border-radius: @radius/1.5; -webkit-border-radius: @radius; }
+   other...
+
+```
 
