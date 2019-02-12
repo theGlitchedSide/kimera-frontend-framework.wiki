@@ -226,7 +226,7 @@ icon tries to position any image in the correct way on a button
 
 ```
 
-### ░░ button-group \ set-mobile
+### ░░ button-group \ setmobile
 Method to group the buttons.
 set-mobile makes monolith the first linear construct.
 
