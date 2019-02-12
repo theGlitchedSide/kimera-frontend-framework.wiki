@@ -40,10 +40,10 @@ Via rawcdn:<br />
 
 |    from        | css        | js         | flow |
 |----------- |----------- |----------- |:-----------:|  
-| Github | [⍫ core.min.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.css) | [⍫ core.min.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.js)  | onlyread* |
-|GitCdn| [⟁ core.min.css](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.css) | [⍫ core.min.js](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.js) | CSS404 [*](https://github.com/schme16/gitcdn.xyz/issues/50) |
-|Githack|[⍫ core.min.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/51008f18b92505459b995ef86712cc27ba2ad98a/deployed/latest-min-raw/core.min.css)|[⍫ core.min.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/51008f18b92505459b995ef86712cc27ba2ad98a/deployed/latest-min-raw/core.min.js)| recommended |
-|Staticaly| [⍫ core.min.css](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.css) | [⍫ core.min.js](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core.min.js)| good |
+| Github | [⍫ core.min.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core-cdnrow.css) | [⍫ core.min.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core-cdnrow.js)  | onlyread* |
+|GitCdn| [⍫ core.min.css](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core-cdnrow.css) | [⍫ core.min.js](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core-cdnrow.js) |![](https://placehold.it/15/4ce291/000000?text=+)`online`|
+|Githack|[⍫ core.min.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/a480ccba18fe78ee202615f4e372d400291f3cad/deployed/latest-min-raw/core-cdnrow.css)|[⍫ core.min.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/a480ccba18fe78ee202615f4e372d400291f3cad/deployed/latest-min-raw/core-cdnrow.js)|![](https://placehold.it/15/4ce291/000000?text=+)`online`|
+|Staticaly| [⍫ core.min.css](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core-cdnrow.css) | [⍫ core.min.js](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core-cdnrow.js)|![](https://placehold.it/15/4ce291/000000?text=+)`online`|
 
 ` *note: the github row is useful for reading.`<br />
 `do not include the link in your releases (it will work). `
