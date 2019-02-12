@@ -174,3 +174,31 @@ Same thing happens for the next section.
 In this last part of the theme we find all sorts of Ui present in the framework. From the loader to the tables, from the buttons to their derivatives and beyond.
 
 Here you have to set the desired formatting for each element of the core system (and then if you invent it).
+
+&nbsp;
+
+##Share and download themes<br />
+
+You can download any theme that is given to us by the appropriate section.
+
+If you want to collaborate or send us your theme you can contact us through the fanpage.
+
+---
+
+[Theme download list](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/blueprint/themes)
+
+&nbsp;
+
+***
+
+&nbsp;
+
+## Step by step from start<br />
+Install the files and set up the document. The topic: [[from start to...]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL)
+
+## Framework Classes<br />
+List and use of all class of the framework. The topic: [[API - Classes]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES) 
+
+## The Effector<br />
+Css effects and kimera framework. The topic: [[API- EFFECTOR]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-EFFECTOR) 
+
