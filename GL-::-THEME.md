@@ -183,9 +183,9 @@ You can download any theme that is given to us by the appropriate section.
 
 If you want to collaborate or send us your theme you can contact us through the fanpage.
 
----
+&nbsp;
 
-[Theme download list](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/blueprint/themes)
+[ [Theme download list](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/blueprint/themes) ]
 
 &nbsp;
 
