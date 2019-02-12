@@ -65,9 +65,12 @@ Install via NPM Package:<br />
 <table>
 <tr>
 <td>
-[Deployed theme pack comingsoon...  ]
-</tr/>
+<a target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/blueprint/themes/velvet%20theme">[Velvet - Basic Theme Test]</a>
 </td>
+<td>
+[All themes deployed - comingsoon  ]
+</td>
+</tr>
 </table>
 
 <br/>
@@ -76,9 +79,9 @@ Install via NPM Package:<br />
 
 <table>
 <tr>
-<td>web pack comingsoon...</td>
-<td>app pack comingsoon...</td>
-<td>desk pack comingsoon...</td>
+<td>web pack comingsoon</td>
+<td>app pack comingsoon</td>
+<td>desk pack comingsoon</td>
 </tr>
 </table>
 
