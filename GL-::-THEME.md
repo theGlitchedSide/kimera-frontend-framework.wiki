@@ -10,8 +10,6 @@
 
 **Create a custom theme for app, web and software.**
 
-![](https://placehold.it/15/cb581f/000000?text=+) `/!\ attention - this page has not been completed yet!`<br/>
-
 &nbsp;
 
 ___
