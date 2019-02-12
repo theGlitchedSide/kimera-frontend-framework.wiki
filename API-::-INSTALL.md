@@ -68,7 +68,7 @@ Install via NPM Package:<br />
 <a target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/blueprint/themes/velvet%20theme">[Velvet - Basic Theme Test]</a>
 </td>
 <td>
-[All themes deployed - comingsoon  ]
+<a target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/blueprint/themes">[ All themes deployed ]</a>
 </td>
 </tr>
 </table>
