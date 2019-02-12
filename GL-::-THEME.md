@@ -197,6 +197,12 @@ Install the files and set up the document. The topic: [[from start to...]](https
 ## Framework Classes<br />
 List and use of all class of the framework. The topic: [[API - Classes]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES) 
 
+
+## Framework Ui<br />
+List and use of all Ui of the framework. The topic: [[API - Ui]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-UI-ASSET) 
+
+
+
 ## The Effector<br />
 Css effects and kimera framework. The topic: [[API- EFFECTOR]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-EFFECTOR) 
 
