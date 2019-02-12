@@ -270,7 +270,20 @@ ___
 
 &nbsp;
 
+### ░░ .autoset
+autoset will try to center or justify the main content of a grid.
 
+```
+
+   <div class="grid-x\y autoset"></div>
+
+```
+
+&nbsp;
+
+___
+
+&nbsp;
 
 ### ░░ .forcedheight
 the forcedheight class was born as an extension of the grid but is applicable everywhere. Its purpose is to try to force a box to the maximum visible height possible.
