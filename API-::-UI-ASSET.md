@@ -91,16 +91,18 @@ At the click automatically generates an outbox (to be stylized via theme) for th
 
 ```
 
-   <select class="button-select" value="select an option...">
-      <optgroup label="type of coding">
-            <option value="CSS">CSS</option>
-            <option value="JAVSCRIPT">JAVSCRIPT</option>
-            <option value="HTML">HTML</option>
-            <option value="PHP">PHP</option>
-      </optgroup>
+   <div class="button-select">
+      <select value="select an option...">
+         <optgroup label="type of coding">
+               <option value="CSS">CSS</option>
+               <option value="JAVSCRIPT">JAVSCRIPT</option>
+               <option value="HTML">HTML</option>
+               <option value="PHP">PHP</option>
+         </optgroup>
 
-      ...
-   </select>
+         ...
+      </select>
+   </div>
 
 ```
 
@@ -114,6 +116,8 @@ At the click automatically generates an outbox datepicker (to be stylized via th
       <p>Select new date...</p>
       <input type="text" value="Select a date" />
    </div>
+
+   // note: date for now is only UTC
 
 ```
 
@@ -161,6 +165,8 @@ When it is multirange the values ​​can not overlap.
       </div>
 
    </div>
+
+   // Note: Not raccomended. Not good compatibility (Updates are in progress)
 
 ```
 
@@ -231,14 +237,14 @@ set-mobile makes monolith the first linear construct.
      //linear - overflow ellipsed
   </div>
 
-  <div class="button-group set-mobile">
+  <div class="button-group setmobile">
      //all button
      //under 920px is monolithic
   </div>
 
   note: in div is block (wide) group
   note: in span is inline (partial) group
-  note: set-mobile is always wide
+  note: setmobile is always wide (not raccomended)
 
 ```
 
