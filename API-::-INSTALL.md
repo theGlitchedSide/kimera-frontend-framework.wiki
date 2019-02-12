@@ -7,7 +7,7 @@
 &nbsp;
 
 # API - HOW INSTALL \ BASIC SETTINGS
-**Where to find the files and how to set the head of the documen.**
+**Where to find the files and how to set the head of the document.**
 
 
 
