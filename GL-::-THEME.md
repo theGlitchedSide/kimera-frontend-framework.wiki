@@ -175,7 +175,7 @@ Here you have to set the desired formatting for each element of the core system 
 
 &nbsp;
 
-##Share and download themes<br />
+## Share and download themes<br />
 
 You can download any theme that is given to us by the appropriate section.
 
