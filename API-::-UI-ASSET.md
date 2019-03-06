@@ -12,7 +12,7 @@
 
 
 ![](https://placehold.it/15/daa235/000000?text=+) `/!\ some links do not work because we are updating these pages, be patient...`<br/>
-![](https://placehold.it/15/7f3fe7/000000?text=+) `/!\ The ui could be subjected to a strong update in the next version...`
+![](https://placehold.it/15/da2f49/000000?text=+) `/!\ Framework and Section under update - the exhibited material will be valid only after the release of the new version! `
 
 
 &nbsp;
@@ -25,16 +25,33 @@ ___
 
 ### ░░ PREMISE
 
-In this section we can mean "ui" the stylized buttons and everything that goes around it. The native theme manages these elements with two classes: "button-action" (or even simply button) and "button-text".
-In practice the clickable version or via the keyboard.
+In this section we will describe all the current "ui", the stylized buttons and everything around them. The native theme manages these elements with two classes: "action-button" (or even simply button) and "button-text". In practice the clickable version or for texts.
 
-The extension of button-EXTENSION determines special structures that make the cross-browser UI, more usable, and certainly more interesting for the user. Most of these structures are just [pre-generated native framework outboxes](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES#--outbox-type) and editable by theme.
+Some things to know before starting:
 
-__NOTE: improvements and updates are already foreseen for this part of the framework__
+Most of the web UI are not directly editable via css. It was therefore necessary to generate constructs capable of emulating them. Html superstructures that, to make the idea clear, serve to make user friendly what is normally a gray interface with few possibilities. These "special structures" make the cross-browser user interface more usable and certainly more interesting for the user. Most of these structures are enclosed in simple outboxes (or modal, to be understood) pre-generated and their content is completely editable via theme.
 
-for all the ui and in most cases the framework returns the value chosen by the user on different formats: text value, value, p text.
+The ui, from this version, return to a "concept wrap". To make it simple, even if in some cases classes work if applied directly to an input, from today the standard is to apply them to the div / span that contains them.
 
-The following is the list of available button elements...
+```
+<div class = "button"> ... </div>
+<span class = "button"> ... </span>
+```
+
+You can keep the format of the ui and modify or create new ones simply by extending the nomencrature as an example.
+
+```
+<div class = "button-mycustomclass">
+  ...
+</div>
+```
+
+After interacting with a button, the framework returns the value chosen by the user in two different formats:
+
+a) text value in a P tag inside the button<br />
+b) value in the original input (whenever possible).
+
+Below is a list of the button elements available ...
 
 &nbsp;
 ___
@@ -45,36 +62,105 @@ ___
 
 ```
 
-   <a class="button">link button</a>
+   <div class="button">
+      <a>link</a>
+   </div>
 
-   <button class="button">classic button</button>
+   <div class="button">
+      <button> classic </button>
+   </div>
 
-   <input class="button" type="submit" value="SUBMIT" />
+   <div class="button">
+      <input type="submit" value="SUBMIT" />
+   </div>
 
-   <input class="button" type="reset" value="RESET" />
+
+   <div class="button">
+      <input type="reset" value="RESET" />
+   </div>
+
+
+  note: in these cases it is possible to directly use the button class on the native elements, but we do not recommend it.
+
 
 ```
+
+&nbsp;
 
 ### ░░ all .button-text
 
 ```
 
-   <input class="button-text" type="text" placeholder="your text" />
+   <div class="button-text">
+      <input type="text" placeholder="your text" />
+   </div>
 
-   <input class="button-text" type="email" placeholder="your@email.com" />
+   <div class="button-text">
+      <input type="email" placeholder="your@email.com" />
+   </div>
 
-   <input class="button-text" type="search" placeholder="search now" />
+   <div class="button-text">
+      <input type="search" placeholder="search now" />
+   </div>
 
-   <input class="button-text" type="url" placeholder="www.yoursite.com" />
+   <div class="button-text">
+      <input type="url" placeholder="www.yoursite.com" />
+   </div>
 
-   <input class="button-text" type="tel" placeholder="+39 000 00 00 0000" pattern="[0-9]{10}" />
+   <div class="button-text">
+      <input type="tel" placeholder="+39 000 00 00 0000" pattern="[0-9]{10}" />
+   </div>
 
-   <textarea class="button-text">Exemple...</textarea>
+   <div class="button-text">
+      <textarea> .. </textarea>
+   </div>
+
+  note: in these cases it is possible to directly use the button class on the native elements, but we do not recommend it.
 
 ```
 
+&nbsp;
+
+### ░░ Labels
+
+A simple label format
+
+```
+
+   <div class="button disabled">
+      <label> Label </label>
+   </div>
+
+   another complex exemple...
+   <div class="button-text clearized disabled">
+      <label> Label </label>
+   </div>
+
+```
+
+&nbsp;
+
+### ░░ .icons inside a buttons
+
+icon tries to position any image in the correct way on a button
+
+```
+
+   <button class="button-action">
+      <img class="before" src="data:image/svg+xml;utf8;base64, --- " />
+      <img src="data:image/svg+xml;utf8;base64, --- " />
+      <img class="after" src="data:image/svg+xml;utf8;base64, --- " />
+   </button>
+
+```
+
+&nbsp;
 
 ### ░░ .button-file
+
+If the upload involves more than one element, the system will first check if the files have the right extension, if the amount of files falls within the range and if the total weight or a single element exceeds the values expressed in the input.
+
+If everything is ok, a visa will appear and, if multiple files, the box to open the list of selected files. Otherwise it will generate an error.
 
 ```
 
@@ -83,7 +169,16 @@ ___
       <p class="ellipsis">Upload File</p>
    </div>
 
+   or very complex...
+
+   <div class="button-file">
+      <input type="file" multiple="true" size="0.5" maxsize="1.5" minlength="1" maxlength="8" accept="png, jpeg, jpg"/>
+      <p class="ellipsis">Upload a File</p>
+   </div>
+
 ```
+
+&nbsp;
 
 ### ░░ .button-select
 
@@ -92,6 +187,9 @@ At the click automatically generates an outbox (to be stylized via theme) for th
 ```
 
    <div class="button-select">
+
+      <p>select an option...</p>
+
       <select value="select an option...">
          <optgroup label="type of coding">
                <option value="CSS">CSS</option>
@@ -99,69 +197,131 @@ At the click automatically generates an outbox (to be stylized via theme) for th
                <option value="HTML">HTML</option>
                <option value="PHP">PHP</option>
          </optgroup>
-
          ...
       </select>
+
    </div>
 
 ```
+
+&nbsp;
 
 ### ░░ .button-date
 
 At the click automatically generates an outbox datepicker (to be stylized via theme) for the selection of date.
 
+The datepicker is one of the most complex ui present.
+This is because there are many variations of reading and date format all over the world. Not being able to know where you will publish your work we have provided the button of different options:
+
+table format:<br />
+_table types built month by month_<br />
+__UTC__: The count of the days and the week starts from Sunday<br />
+__EUR__: The counting of the days and the week starts from Monday<br />
+
+date format :<br />
+_in short is the "Day Month Year" type output for users (in the P tag)_<br />
+__DMY DYM MYD MDY YDM YMD__
+
+_-compact_<br />
+_attribute class that allows you to delete the extra rows of the days table_
+
+&nbsp;
+
+exemple:
+
 ```
 
-   <div class="button-date">
-      <p>Select new date...</p>
-      <input type="text" value="Select a date" />
+   <div class="button-date UTC MDY -compact">
+      <p>calendar...</p>
+      <input type="text" value="Select a calendar date" />
    </div>
 
-   // note: date for now is only UTC
+   typically European format:
+
+   <div class="button-date EUR DMY">
+      <p>calendar...</p>
+      <input type="text" value="Select a calendar date" />
+   </div>
 
 ```
 
-### ░░ .button-time (next version)
+An important note: It is advisable to retrieve the data of the user choice through the input and not the P tag.
+This is because the input will always express in international terms (YMD) the value chosen regardless of the settings on the user into the Ui.
+
+&nbsp;
+
+### ░░ .button-time
+
+A simply a method to select the time of a potential appointment.
+_Note: In the current version, customizable time bands are not yet available_
 
 ```
 
-   <input class="button-time" type="time" placeholder="select a time">
+   <div class="button-time">
+      <p>Hours:Minutes</p>
+      <input type="time">
+   </div>
 
 ```
+
+&nbsp;
 
 ### ░░ .button-number
 
-returns numbers from - infinity, -1, 0, 1, 10 to + infinity
+Number slider with + and - button to select a value in a defined range
 
 ```
 
    <div class="button-number">
       <a> - </a> // an icon is more recommended ...
-      <p>0</p>
-      <input type="number" min="-10" max="+10" value="0" readonly />
+      <div><!--automatic displayed numbers--></div>
+      <input type="number" min="-100" max="100" value="0" readonly />
       <a> + /a>
    </div>
 
 ```
 
+&nbsp;
+
 ### ░░ .button-range
 
-It can be single or multi-range (as in the example).
-When it is multirange the values ​​can not overlap.
+It can be single or multi-range.
+
+It's a complex button that can enclose different input-ranges with different values and steps.
+
+What it does is construct a reference cursor that runs in sync with the real range, checking if the parameters, between a range and the other, do not overlap.
+
+The available options derive from the original range:<br />
+__value = "n"__ the starting value<br />
+__min = "- n"__ the minimum value<br />
+__max = "+ n"__ the maximum value<br />
+__step = "n"__ the value, numerically, between the various steps<br />
+__step = "n%"__ the value, in the sliding direction of the cursor<br />
+
 
 ```
 
    <div class="button-range">
-      <div class="group">
-         <span class="bullet"><p>0</p></span>
-         <input class="slider" type="range" value="-100" min="1" max="200" />
-         <input class="slider" type="range" value="100" min="1" max="200" />
-         <input class="slider" type="range" value="200" min="1" max="200" />
-      </div>
 
-      <div class="monitor">
+      <div class="labels">
          <span>min</span>
          <span>max</span>
+      </div>
+
+      <div class="sliders">
+
+         <span class="monitor"><p>0</p></span>
+
+         <input type="range" value="-90" min="-100" max="100" /><span></span><b></b>
+
+         ....
+
+         it is possible to color the reference bar through the appropriate span:
+
+         <input type="range" value="-90" min="-100" max="100" step="20%" />
+         <span tyle="background:violet;"></span><b></b>
+
+
       </div>
 
    </div>
@@ -170,23 +330,10 @@ When it is multirange the values ​​can not overlap.
 
 ```
 
-
-### ░░ .icon-
-
-icon tries to position any image in the correct way on a button
-
-```
-
-   <button class="button-action">
-      <img class="icon-before" src="data:image/svg+xml;utf8;base64, --- " />
-      <img class="icon" src="data:image/svg+xml;utf8;base64, --- " />
-      <img class="icon-after" src="data:image/svg+xml;utf8;base64, --- " />
-   </button>
-
-```
+&nbsp;
 
 
-### ░░ .button-checkbox
+### ░░ .button-checkbox & .button-radio
 
 ```
 
@@ -197,14 +344,8 @@ icon tries to position any image in the correct way on a button
       <p class="after"> &nbsp;&nbsp; mini label</p>
    </div>
 
-   note: before & after can be used on each button
-
-```
-
-### ░░ .button-radio
-
-```
-
+   and...
+ 
    <div class="button-radio">
       <p class="before">mini label &nbsp;&nbsp;</p>
       <input type="radio" name="radio" />
@@ -216,15 +357,7 @@ icon tries to position any image in the correct way on a button
 
 ```
 
-### ░░ Label Text
-
-```
-
-   <label class="button-text">
-      Label
-   </label>
-
-```
+&nbsp;
 
 ### ░░ button-group \ setmobile
 Method to group the buttons.
@@ -248,23 +381,75 @@ set-mobile makes monolith the first linear construct.
 
 ```
 
-### ░░ all reset classes
+&nbsp;
 
-In many cases it may be necessary to build a particular button while relying on existing ones. If you do not want to set everything from zero, if you need, you can use a series of "resetter" to clear some graphic values ​​from the theme.
+### ░░ UXD and logical actions - all reset and status classes
+
+In many frameworks there is no distinction between the "primary, secondary, etc" button types and logical actions.
+
+In the first case we talk about "visual order": a full-bodied button and with contrast will be noticed before a skinny and without backgrounds. This is why they are called primaries, secondary etc ... gradually they are noticed one after the other.
+
+The framework equalizes each one on a standard, to keep the system solid but to eliminate what is superfluous it is possible to take advantage of the reset classes:<br />
+__.clearized .nobkg .noborder .noshadow .noradius___
+
+an exemple of usage:
+
+```
+   <div class="button">
+      //primary
+      <button> BUY NOW! </button>
+   </div>
+
+   <div class="button nobkg">
+      //secondary
+      <button> Save in wish list </button>
+   <div>
+
+   <div class="button clearized">
+      //tertiary button
+      <button> remove from cart </button>
+   <div>
 
 ```
 
-   .clearized .nobkg .noborder .noshadow .noradius
+the same concept helps us to create custom buttons starting from the current theme we are using, for exemple:
 
-   exemple:
+```
 
-   <button class="button nobkg">
+   <div class="button-MYEXTENSION clearized">
+      <p>my button users output</p>
       <div class="absolute-center animatedcssbackground"></div>
-      button custom
-   </button>
+   </div>
 
 ```
 
+When it comes to logic, however, we are describing the states of a given action or, to be more precise, a potential consequence of it.
+To do this the typical colors are used:
+
+no color (or basic color) = common actions
+
+_red_ = attention, non-reversible or dangerous action<br />
+_orange_ = attention to potentially dangerous action<br />
+_blue_ = everything ok, action that is preferable to complete<br />
+_green_ = perfect, action completed successfully<br />
+
+in the framework they are directly defined on the theme through suggested classes such as:
+
+```
+
+   <div class="button bkg-error"></div>
+   <div class="button bkg-alarm"></div>
+   <div class="button bkg-news"></div>
+   <div class="button bkg-pass"></div>
+
+   or...
+
+   <div class="button border-error"></div>
+   <div class="button border-alarm"></div>
+   <div class="button border-news"></div>
+   <div class="button border-pass"></div>
+
+```
 
 &nbsp;
 
