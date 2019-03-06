@@ -11,8 +11,7 @@
 **(ctrl/⌘+F and find)** // **Find here the fastest help on the class you have doubts about.**
 
 
-![](https://placehold.it/15/daa235/000000?text=+) `/!\ some links do not work because we are updating these pages, be patient...`<br/>
-![](https://placehold.it/15/da2f49/000000?text=+) `/!\ Framework and Section under update - the exhibited material will be valid only after the release of the new version! `
+![](https://placehold.it/15/daa235/000000?text=+) `/!\ some link of the reference may not work because constantly updated ... be patient.`<br/> `
 
 
 &nbsp;
