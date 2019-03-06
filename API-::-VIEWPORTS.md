@@ -10,7 +10,7 @@
 
 **set the type of design you needed.**
 
-![](https://placehold.it/15/daa235/000000?text=+) `/!\ some links do not work because we are updating these pages, be patient...`
+![](https://placehold.it/15/daa235/000000?text=+) `/!\ some link of the reference may not work because constantly updated ... be patient.`<br/>
 
 &nbsp;
 
