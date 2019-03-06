@@ -2,7 +2,7 @@
 
 &nbsp;
 
-![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/storage/smallban.theme.jpg)
+![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/smallban.theme.jpg)
 
 &nbsp;
 
@@ -95,7 +95,7 @@ The theme manages the colors as if they were the result of the photoshop curves 
 
 The colors are also divided by line ... so that you have a clear logic on their use. To understand this, just look at this scheme:
 
-![color-scheme](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/storage/color-scheme.jpg)
+![color-scheme](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/color-scheme.jpg)
 
 Which we find identical then in the code;
 
