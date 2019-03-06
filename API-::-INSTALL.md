@@ -111,7 +111,8 @@ Ps.In these examples we have used the pack locally, but it is obvious that you c
 
 first we set the meta-viewport:
 ```
-  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no, minimal-ui">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no, minimal-   ui">
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
 ```
 
 <br/><br/>
