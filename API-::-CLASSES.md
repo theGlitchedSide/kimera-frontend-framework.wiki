@@ -327,7 +327,9 @@ ___
 &nbsp;
 
 ### ░░ .scroll- & hide-bar-
+
 Create a scrollable elements.
+Via mouse scroll these elements are self-managed for the horizontal scroll. When a box has scroll-x and scroll with the wheel, the framework will invert the mouse axis by scrolling horizontally as if it were vertical.
 
 ```
 
@@ -391,6 +393,15 @@ Snap-x and -y uses the same system that you can see in the galleries of many app
 ```
 
 .dots is an additional element that creates user friendly reference dots.
+
+it is possible to scroll the elements automatically after N milliseconds using the attribute class autosnap-[N]
+
+```
+
+ <div class="snap-x autosnap-[3000]"> ... </div>
+
+```
+
 
 &nbsp;
 ___
@@ -484,7 +495,7 @@ ___
 ### ░░ .checksize
 It is a simple js system that verifies if an element, in a lower resolution, bursts from the page.
 
-Very useful and designed for: "table, code, pre, output" creates a scrollable wrap that allows users to read content despite being pre-formatted.
+"table, code, pre, output" whit min-width native automatic checksize.
 
 _note: table, pre and code are already checksize_
 
@@ -492,23 +503,12 @@ exemple:
 
 ```
 
-    <table class="checksize">
+     <div>
+        <div class="checksize">
+            ...
+        <(div>
+    </div>
 
-        ...contents...
-
-    </table>
-
-    <code class="checksize">
-
-        ...contents...
-
-    </code>
-
-    <pre class="checksize">
-
-        ...contents...
-
-    </pre>
 
 ```
 
@@ -670,7 +670,7 @@ Simple clickable box.
 
 ```
 
-    div class="card">
+    <div class="card">
 
         your content
 
