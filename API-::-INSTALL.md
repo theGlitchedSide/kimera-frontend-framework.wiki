@@ -84,7 +84,7 @@ These files only concern the latest version. All previous versions can be found 
 
 |   from      | css         | js          | flow        |
 |:-----------|:-----------:|:-----------:|-----------:|
-| by Gitcdn | [⍫ core.row.css](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latestupdate/core.row.css) | [⍫ core.row.js](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latestupdate/core.row.js)  | ![](https://placehold.it/15/dee301/000000?text=+)`autoupdate`|
+| by Gitcdn | [⍫ core.row.css](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latestupdate/core.row.css) | [⍫ core.row.js](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latestupdate/core.row.js)  | ![](https://placehold.it/15/de8601/000000?text=+)`autoupdate? not raccomended`|
 | by Staticaly| [⍫ core.row.css](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latestupdate/core.row.css) | [⍫ core.row.js](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latestupdate/core.row.js)|![](https://placehold.it/15/dee301/000000?text=+)`autoupdate`|
 
 
