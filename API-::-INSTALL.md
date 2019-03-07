@@ -13,7 +13,8 @@ If you are using a version earlier than 2.5.1 you will need to recover the updat
 <br/>
 <br/>
 Vice versa, you will be able to automatically update through special URLs that are aimed only at the latest version (deploy-> latestupdate) but make sure ... The framework and themes are not always compatible backwards in the various updates. By doing the self-updating you will have to update everything very quickly.
-
+<br/>
+<br/>
 long life and prosperity 🖖🏻.
 
 &nbsp;
