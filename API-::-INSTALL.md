@@ -24,26 +24,35 @@ You can easily retrieve the files needed to run the framework through these thre
 
 ░░ **Core system files** <br />
 
+__WARNING! WE ARE MODIFYING THE VERSION SYSTEM FOR THE FUTURE UPDATES__
+
+__NO LINK, OLD OR NEW, IS CURRENTLY AVAILABLE AND VALID__
+
+__WAITING SOMETHING NOW__
+
+
 Local file installation:<br />
 <table>
 <tr>
 <td>
- <a target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed/latest-min-pack">[Deployed min pack]
+ <a target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed/%5B2.5.1-12%5D/row-pack">[Deployed row files]
 </a>
 </td>
 <td>
- <a target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed/latest-dev-pack">[Deployed dev pack]</a></td>
+ <a target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/deployed/%5B2.5.1-12%5D/dev-pack/k-core.zip">[Deployed dev pack]</a></td>
 </tr>
 </table>
 
 Via rawcdn:<br />
 
-|    from        | css        | js         | flow |
-|----------- |----------- |----------- |:-----------:|  
-| Github | [⍫ core.min.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core-cdnrow.css) | [⍫ core.min.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core-cdnrow.js)  | onlyread* |
-|GitCdn| [⍫ core.min.css](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core-cdnrow.css) | [⍫ core.min.js](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core-cdnrow.js) |![](https://placehold.it/15/4ce291/000000?text=+)`online`|
-|Githack|[⍫ core.min.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/d70ae10726214b50ad96e7234fbf1bde45aaf46e/deployed/latest-min-raw/core-cdnrow.css)|[⍫ core.min.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/d70ae10726214b50ad96e7234fbf1bde45aaf46e/deployed/latest-min-raw/core-cdnrow.js)|![](https://placehold.it/15/4ce291/000000?text=+)`online`|
-|Staticaly| [⍫ core.min.css](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core-cdnrow.css) | [⍫ core.min.js](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core-cdnrow.js)|![](https://placehold.it/15/4ce291/000000?text=+)`online`|
+| &nbsp; |    from        | css        | js         | flow |
+|----------- |----------- |----------- |----------- |:-----------:|  
+| backward-compatible url ||||
+| &nbsp; | Github | [⍫ core.row.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/core.row.css) | [⍫ core.row.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/core.row.js)  | for downlaod only* |
+| &nbsp; | GitCdn| [⍫ core.row.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/core.row.css) | [⍫ core.row.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/core.row.js)  | across versioning* |
+| auto update url | &nbsp; | &nbsp; | &nbsp; | &nbsp; |
+| &nbsp; |Githack|[⍫ core.row.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/d70ae10726214b50ad96e7234fbf1bde45aaf46e/deployed/latest-min-raw/core-cdnrow.css)|[⍫ core.row.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/d70ae10726214b50ad96e7234fbf1bde45aaf46e/deployed/latest-min-raw/core-cdnrow.js)|![](https://placehold.it/15/4ce291/000000?text=+)`autoupdate`|
+| &nbsp; |Staticaly| [⍫ core.row.css](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core-cdnrow.css) | [⍫ core.row.js](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core-cdnrow.js)|![](https://placehold.it/15/4ce291/000000?text=+)`autoupdate`|
 
 ` *note: the github row is useful for reading.`<br />
 `do not include the link in your releases (it will work). `
@@ -130,8 +139,8 @@ first we set the meta-viewport:
   ?>
 
   <link rel="stylesheet" href="./k-theme/theme.css">
-  <link rel="stylesheet" href="./k-core/core.min.css"> <!-- or cdn -->
-  <script type="text/javascript" src="./k-core/core.min.js"></script> <!-- or cdn -->
+  <link rel="stylesheet" href="./k-core/core.row.css"> <!-- or cdn -->
+  <script type="text/javascript" src="./k-core/core.row.js"></script> <!-- or cdn -->
 
 </head>
 ```
@@ -145,10 +154,10 @@ first we set the meta-viewport:
 <head>
 
   <link rel="stylesheet/less" href="./k-theme/theme.less">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/less.js/3.9.0/less.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/less.js/3.9.0/less.row.js"></script>
 
-  <link rel="stylesheet" href="./k-core/core.min.css">
-  <script type="text/javascript" src="./k-core/core.min.js"></script>
+  <link rel="stylesheet" href="./k-core/core.row.css">
+  <script type="text/javascript" src="./k-core/core.row.js"></script>
 
 </head>
 ```
@@ -164,8 +173,8 @@ install k pack via npm (coming soon !)
 <head>
 
   <link rel="stylesheet" href="./k-theme/theme.css">
-  <link rel="stylesheet" href="./k-core/core.min.css">
-  <script type="text/javascript" src="./k-core/core.min.js"></script>
+  <link rel="stylesheet" href="./k-core/core.row.css">
+  <script type="text/javascript" src="./k-core/core.row.js"></script>
 
 </head>
 
