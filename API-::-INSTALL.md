@@ -4,8 +4,6 @@
 
 ![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/smallban.install.jpg)
 
-### ![](https://placehold.it/15/c90808/c90808?text=+) ATTENTION - EVERYTHING UNDER UPDATE .... STILL SOMETHING NOW! 
-
 ### ![](https://placehold.it/15/eeff25/000000?text=+) WARNING!<br />
 From version 2.5.1 we have modified the version release system.<br />
 From this moment on, the urls will be taken from the "deploy-> specific version" as a stable base on which you can wait for each update. It may seem awkward but it is stable and has time to read the news and act accordingly on its work.
@@ -46,11 +44,11 @@ These files only concern the latest version. All previous versions can be found 
 <table>
 <tr>
 <td>
-  <a target="_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/deployed/%5B2.5.1-12%5D/dev-pack/k-core.zip">[Downloadable Deployed dev pack]
+  <a target="_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/deployed/%5B2.5.1-12%5D/dev-pack/k-core.zip">[Downloadable deployed dev pack]
   </a>
 </td>
 <td>
-  <a target="_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed/%5B2.5.1-12%5D/row-pack">[Downloadable Deployed row files]
+  <a target="_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/deployed/%5B2.5.1-12%5D/row-pack/k-core.zip">[Downloadable deployed row pack]
   </a>
 </td>
 </tr>
@@ -66,9 +64,9 @@ These files only concern the latest version. All previous versions can be found 
 
 
 |   from      | css         | js          | flow        |
-|:-----------:|:-----------:|:-----------:|:-----------:| 
-| Github | [⍫ core.row.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/core.row.css) | [⍫ core.row.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/core.row.js)  | ![](https://placehold.it/15/cccccc/000000?text=+)`for downlaod only` |
-| Gitcdn | [⍫ core.row.css](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/core.row.css) | [⍫ core.row.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/core.row.js)  | ![](https://placehold.it/15/b4e66f/000000?text=+)`linkable cdn` |
+|:-----------|:-----------:|:-----------:|-----------:| 
+| by Github | [⍫ core.row.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/k-core/core.row.css) | [⍫ core.row.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/k-core/core.row.js)  | ![](https://placehold.it/15/cccccc/000000?text=+)`for downlaod only` |
+| by hack|[⍫ core.row.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/c41d53eaf4010285cf91b1aa3971cbd95c2e2e1c/deployed/[2.5.1-12]/row-pack/k-core/core.row.css)|[⍫ core.row.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/c41d53eaf4010285cf91b1aa3971cbd95c2e2e1c/deployed/[2.5.1-12]/row-pack/k-core/core.row.js)|![](https://placehold.it/15/b4e66f/000000?text=+)`locked cdn version` |
 
 &nbsp;
 
@@ -80,9 +78,9 @@ These files only concern the latest version. All previous versions can be found 
 
 
 |   from      | css         | js          | flow        |
-|:-----------:|:-----------:|:-----------:|:-----------:|
-|Cdnhack|[⍫ core.row.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/97792ccfa74723651fc3de7af9f536342def6a91/deployed/latestupdate/core.row.css)|[⍫ core.row.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/97792ccfa74723651fc3de7af9f536342def6a91/deployed/latestupdate/core.row.js)|![](https://placehold.it/15/dee301/000000?text=+)`autoupdate`|
-|Staticaly| [⍫ core.row.css](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latestupdate/core.row.css) | [⍫ core.row.js](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latestupdate/core.row.js)|![](https://placehold.it/15/dee301/000000?text=+)`autoupdate`|
+|:-----------|:-----------:|:-----------:|-----------:|
+| by Gitcdn | [⍫ core.row.css](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/k-core/core.row.css) | [⍫ core.row.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/k-core/core.row.js)  | ![](https://placehold.it/15/dee301/000000?text=+)`autoupdate`|
+| by Staticaly| [⍫ core.row.css](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/[2.5.1-12]/row-pack/k-core/core.row.css) | [⍫ core.row.js](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/[2.5.1-12]/row-pack/k-core/core.row.js)|![](https://placehold.it/15/dee301/000000?text=+)`autoupdate`|
 
 
 
