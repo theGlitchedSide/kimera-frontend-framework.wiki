@@ -4,6 +4,12 @@
 
 ![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/smallban.install.jpg)
 
+__WARNING! WE ARE MODIFYING THE VERSION SYSTEM FOR THE FUTURE UPDATES__
+
+__NO LINK, OLD OR NEW, IS CURRENTLY AVAILABLE AND VALID__
+
+__WAITING SOMETHING NOW__
+
 &nbsp;
 
 # API - HOW INSTALL \ BASIC SETTINGS
@@ -18,48 +24,72 @@ ___
 &nbsp;
 
 ## FILE DEPLOYED
-You can easily retrieve the files needed to run the framework through these three systems
+You can easily retrieve the files needed to run the framework through these three systems.
+
+These files only concern the latest version. All previous versions can be found in the <a target="_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed">Deployed list</a> or in the <a target="_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/releases">releases</a>
 
 &nbsp;
 
 ░░ **Core system files** <br />
 
-__WARNING! WE ARE MODIFYING THE VERSION SYSTEM FOR THE FUTURE UPDATES__
+&nbsp;
 
-__NO LINK, OLD OR NEW, IS CURRENTLY AVAILABLE AND VALID__
+<b>Local file installation:</b><br />
 
-__WAITING SOMETHING NOW__
+> You can download the files and include them manually and permanently through the following links<br />
+> ![](https://placehold.it/15/dee301/000000?text=+)`It is stable, but burdens on the system and you have to update everything manually`
+<br />
 
-
-Local file installation:<br />
 <table>
 <tr>
 <td>
- <a target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed/%5B2.5.1-12%5D/row-pack">[Deployed row files]
-</a>
+  <a target="_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/deployed/%5B2.5.1-12%5D/dev-pack/k-core.zip">[Downloadable Deployed dev pack]
+  </a>
 </td>
 <td>
- <a target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/deployed/%5B2.5.1-12%5D/dev-pack/k-core.zip">[Deployed dev pack]</a></td>
+  <a target="_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed/%5B2.5.1-12%5D/row-pack">[Downloadable Deployed row files]
+  </a>
+</td>
 </tr>
 </table>
 
-Via rawcdn:<br />
+&nbsp;
 
-| &nbsp; |    from        | css        | js         | flow |
-|----------- |----------- |----------- |----------- |:-----------:|  
-| backward-compatible url ||||
-| &nbsp; | Github | [⍫ core.row.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/core.row.css) | [⍫ core.row.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/core.row.js)  | for downlaod only* |
-| &nbsp; | GitCdn| [⍫ core.row.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/core.row.css) | [⍫ core.row.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/core.row.js)  | across versioning* |
-| auto update url | &nbsp; | &nbsp; | &nbsp; | &nbsp; |
-| &nbsp; |Githack|[⍫ core.row.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/d70ae10726214b50ad96e7234fbf1bde45aaf46e/deployed/latest-min-raw/core-cdnrow.css)|[⍫ core.row.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/d70ae10726214b50ad96e7234fbf1bde45aaf46e/deployed/latest-min-raw/core-cdnrow.js)|![](https://placehold.it/15/4ce291/000000?text=+)`autoupdate`|
-| &nbsp; |Staticaly| [⍫ core.row.css](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core-cdnrow.css) | [⍫ core.row.js](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core-cdnrow.js)|![](https://placehold.it/15/4ce291/000000?text=+)`autoupdate`|
+<b>url with locked version:</b><br />
 
-` *note: the github row is useful for reading.`<br />
-`do not include the link in your releases (it will work). `
+> You can link files via a static cdn. These links will remain valid also for the version version.<br />
+>![](https://placehold.it/15/dee301/000000?text=+)`It's stable across versions but you will have to update them manually`
+<br />
+
+
+|   from      | css         | js          | flow        |
+|:-----------:|:-----------:|:-----------:|:-----------:| 
+| Github | [⍫ core.row.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/core.row.css) | [⍫ core.row.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/core.row.js)  | ![](https://placehold.it/15/cccccc/000000?text=+)`for downlaod only` |
+| GitCdn | [⍫ core.row.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/core.row.css) | [⍫ core.row.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.1-12%5D/row-pack/core.row.js)  | ![](https://placehold.it/15/b4e66f/000000?text=+)`linkable cdn` |
+
+&nbsp;
+
+<b>latest only via Cdn:</b><br />
+
+>You can link files via a dynamic cdn. These links will refer only to the latest version <br />
+>![](https://placehold.it/15/dee301/000000?text=+)`they will be updated automatically, convenient ... but you will have to update your designs very quickly`
+<br />
+
+
+|   from      | css         | js          | flow        |
+|:-----------:|:-----------:|:-----------:|:-----------:|
+|Githack|[⍫ core.row.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/d70ae10726214b50ad96e7234fbf1bde45aaf46e/deployed/latest-min-raw/core-cdnrow.css)|[⍫ core.row.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/d70ae10726214b50ad96e7234fbf1bde45aaf46e/deployed/latest-min-raw/core-cdnrow.js)|![](https://placehold.it/15/dee301/000000?text=+)`autoupdate`|
+|Staticaly| [⍫ core.row.css](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core-cdnrow.css) | [⍫ core.row.js](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latest-min-raw/core-cdnrow.js)|![](https://placehold.it/15/dee301/000000?text=+)`autoupdate`|
+
+
 
 <br />
 
-Install via NPM Package:<br />
+<b>Install via NPM Package:</b><br />
+
+> System to include the framework directly from the console. Currently not available.
+<br />
+
 <table>
 <tr>
 <td>
@@ -68,9 +98,13 @@ Install via NPM Package:<br />
 </tr>
 </table>
 
-<br/>
+&nbsp;
 
 ░░ **basic theme download** <br />
+
+> download the basic theme to understand, installed everything, how everything would be seen.
+<br />
+
 <table>
 <tr>
 <td>
@@ -82,9 +116,12 @@ Install via NPM Package:<br />
 </tr>
 </table>
 
-<br/>
+&nbsp;
 
 ░░ **layout blueprint download**
+
+A set of valid examples in order to understand and build new things when you are an expert. Currently not available.
+<br/>
 
 <table>
 <tr>
