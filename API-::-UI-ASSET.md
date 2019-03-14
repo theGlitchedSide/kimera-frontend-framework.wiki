@@ -33,25 +33,41 @@ Most of the web UI are not directly editable via css. It was therefore necessary
 The ui, from this version, return to a "concept wrap". To make it simple, even if in some cases classes work if applied directly to an input:
 
 ```
-<a class="button"> my button link </a>
-<button class="button"> ... </button>
 
-note: in many cases this is an excellent solution for usability.
+   // exemple 1: in many cases this is an excellent solution for usability.
+
+   <a class="button"> my button link </a>
+   <button class="button"> ... </button>
+
+   // exemple 2:
+
+   <a class="button" target="_self" href="<?php echo get_bloginfo('url') ?>/contatto/">
+      <img class="before" src="data:image/svg+xml;base64, PHN2ZyB ... " />
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      WHATSAPP
+   </a>
+
+  // arranging the spaces (for example with the &nbsp;), it becomes exactly like the previous versions.
+
 ```
 
 from today the standard is to apply them to the div / span that contains them (_therefore ... it is not obligatory but now it can be done_).
 
 ```
-<div class = "button"> ... </div>
-<span class = "button"> ... </span>
+
+   <div class="button"> ... </div>
+   <span class="button"> ... </span>
+
 ```
 
 You can keep the format of the ui and modify or create new ones simply by extending the nomencrature as an example.
 
 ```
-<div class = "button-mycustomclass">
-  ...
-</div>
+
+   <div class="button-mycustomclass">
+     ...
+   </div>
+
 ```
 
 After interacting with a button, the framework returns the value chosen by the user in two different formats:
