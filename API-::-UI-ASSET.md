@@ -41,7 +41,7 @@ The ui, from this version, return to a "concept wrap". To make it simple, even i
 
    exemple 2:
 
-   <a class="button" target="_self" href="<?php echo get_bloginfo('url') ?>/contatto/">
+   <a class="button" target="_self" href=" ... ">
       <img class="before" src="data:image/svg+xml;base64, PHN2ZyB ... " />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
       WHATSAPP
