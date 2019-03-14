@@ -34,12 +34,12 @@ The ui, from this version, return to a "concept wrap". To make it simple, even i
 
 ```
 
-   // exemple 1: in many cases this is an excellent solution for usability.
+   exemple 1: in many cases this is an excellent solution for usability.
 
    <a class="button"> my button link </a>
    <button class="button"> ... </button>
 
-   // exemple 2:
+   exemple 2:
 
    <a class="button" target="_self" href="<?php echo get_bloginfo('url') ?>/contatto/">
       <img class="before" src="data:image/svg+xml;base64, PHN2ZyB ... " />
@@ -47,7 +47,7 @@ The ui, from this version, return to a "concept wrap". To make it simple, even i
       WHATSAPP
    </a>
 
-  // arranging the spaces (for example with the &nbsp;), it becomes exactly like the previous versions.
+   arranging the spaces (for example with the &nbsp;), it becomes exactly like the previous versions.
 
 ```
 
