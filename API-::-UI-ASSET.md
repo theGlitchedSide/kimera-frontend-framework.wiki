@@ -24,13 +24,22 @@ ___
 
 ### ░░ PREMISE
 
-In this section we will describe all the current "ui", the stylized buttons and everything around them. The native theme manages these elements with two classes: "action-button" (or even simply button) and "button-text". In practice the clickable version or for texts.
+In this section we will describe all the current "ui", the stylized buttons and everything around them. The native theme manages these elements with two classes: "button-action" (or even simply button) and "button-text". In practice the clickable version or for texts.
 
 Some things to know before starting:
 
 Most of the web UI are not directly editable via css. It was therefore necessary to generate constructs capable of emulating them. Html superstructures that, to make the idea clear, serve to make user friendly what is normally a gray interface with few possibilities. These "special structures" make the cross-browser user interface more usable and certainly more interesting for the user. Most of these structures are enclosed in simple outboxes (or modal, to be understood) pre-generated and their content is completely editable via theme.
 
-The ui, from this version, return to a "concept wrap". To make it simple, even if in some cases classes work if applied directly to an input, from today the standard is to apply them to the div / span that contains them.
+The ui, from this version, return to a "concept wrap". To make it simple, even if in some cases classes work if applied directly to an input:
+
+```
+<a class="button"> my button link </a>
+<button class="button"> ... </button>
+
+note: in many cases this is an excellent solution for usability.
+```
+
+from today the standard is to apply them to the div / span that contains them (_therefore ... it is not obligatory but now it can be done_).
 
 ```
 <div class = "button"> ... </div>
