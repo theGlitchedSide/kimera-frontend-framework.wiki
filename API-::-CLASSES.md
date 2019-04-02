@@ -194,7 +194,7 @@ Exemple:
             // auto size on monitors, 50% on 4:3, 100% on mobile
         </div>
 
-        <div class="box-[33-00-00]">
+        <div class="box-[33-hide-hide]">
             // 33% on monitors, hide on 4:3 and mobile
         </div>
 
