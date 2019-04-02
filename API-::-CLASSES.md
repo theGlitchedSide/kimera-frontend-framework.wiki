@@ -322,6 +322,15 @@ Create a basically inner padding via media-query (only number 05,10,15... to 100
 
 &nbsp;
 
+in some cases space and grid squabbles. It is advisable to know that space has, as an alternative to 00, the none
+
+```
+    <div class="space-[100-50-none]">
+        ...
+    </div>
+```
+
+&nbsp;
 ___
 
 &nbsp;
