@@ -44,8 +44,6 @@ The viewport-web is born for the direct use of the _**vertical scroll**_ and con
 
     <body>
 
-        // included loader
-
         <div class="viewport-web">
 
            // Your nav types, limiters, grids, contents...
@@ -55,6 +53,8 @@ The viewport-web is born for the direct use of the _**vertical scroll**_ and con
         // top anchor (it's an idea) <div class="top"><a>top of page</a></div>
 
         // other outbox and modal
+
+        // included loader
 
     </body>
 
@@ -78,8 +78,6 @@ The case of _**horizontal scrollers**_ is different. Although they are not actua
 
     <body>
 
-        // included loader
-
         <div class="viewport-web scroll-x">
 
             <span> .... </span>
@@ -93,6 +91,8 @@ The case of _**horizontal scrollers**_ is different. Although they are not actua
         // fixed position menu (it's an idea)
 
         // other outbox and modal
+
+        // included loader
 
     </body>
 
