@@ -854,7 +854,7 @@ The structure:
 
 ```
 
-Remember that to animate at will you can use the [Effector](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-EFFECTOR)or refer to the active and off classes that appear based on standard animations.
+Remember that to animate at will you can use the [Effector](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-EFFECTOR) or refer to the active and off classes that appear based on standard animations.
 
 However... it must be considered that, due to their particular animation (it is not possible to change from position: relative to posion: fixed with the classic css techniques) for the cards there are also "activation" and "deactivation". It may therefore be convenient to point to both in this way:
 
@@ -868,7 +868,7 @@ However... it must be considered that, due to their particular animation (it is 
 .card>.off,
 .card>.deactivation
 {
- property on opening
+ property on closing
 }
 
 ```
