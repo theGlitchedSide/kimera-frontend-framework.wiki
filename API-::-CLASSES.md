@@ -12,7 +12,7 @@
 
 ![](https://placehold.it/15/daa235/000000?text=+) `/!\ some link of the reference may not work because constantly updated ... be patient.`<br/>
 
-
+![](https://placehold.it/15/ff0000/daa235?text=+) `!! WE ARE UPDATING THE WIKI TO LOAD THE NEW RELEASE... WE ARE DOING IT NOW !! They may not concide the entries on this wiki for a few hours ... be patient.`<br/>
 
 &nbsp;
 
@@ -172,13 +172,21 @@ ___
 &nbsp;
 
 
-### ░░ .grid- \ .gap- \ .box-
+### ░░ .grid- \ .gap- \ .col- \ .box-
 grid-x: Create a linear grid;<br />
-grid-y: Create a vertical grid;<br />
+grid-y: Create a masonry grid;<br />
+
+Use "box-XX" class for create a content container of grid system.
 Use "gap-XX" class for create a space for sub "box-XX" elements for the size.
 
-_role of number: only number to 01 to 100 (is %) and the concat is:
+_role of box rows number: only number to 01 to 100 (is %) and the concat is:
 "boxsizedon-[monitorandtv-desktopandtablet-smalldevice]"_
+
+#### **grid-x:**
+The "X" grids of the framework are a succession of boxes. There is no "row" here, the system wraps the box according to the sections chosen.
+
+For example, if we set three boxes with `"box-[33-33-33]"` we would have 3 columns, all 3 large ones a third of the container. In the same way, if we set the box with `"box-[33-50-100]"` we would have 3 columns on the desktop devices, on the 2 column mid-devices, on the 1-column (monolithic boxes) smartphones.
+
 
 Exemple:
 
@@ -228,41 +236,69 @@ Layout exemple for direct tag mode:
 
 ```
 
-Vertical us: _(note, grid-y not have media-query cut)_
+_NOTE: **".autoheight"** class is deprecated;_
+
+
+#### **grid-y**
+
+Grid-y works like a sister, but unlike the latter it creates a masonry, that is a set of boxes managed by vertical columns.
+
+In this case the columns of the grid will be declared and the boxes will be automatically balanced (so they do not have a declared size but based on the number of columns). The calculation of the disparity of heights will also automatically occur, thus creating the cascading effect in "pinterest style".
+
+Here is an structure example:
 
 ```
+    <div class="grid-y col-[04-03-01] gap-10">
 
-    <div class="grid-x gap-10">
-
-        <div class="box-[33-50-100]">
-
-                <div class="grid-y">
-
-                    <div class="box-33"> ...  </div>
-                    <div class="box-50"> ...  </div>
-                    <div class="box-auto"> ...  </div>
-
-                </div>
-
-        </div>
-
-        ...otherbox...
+        <div class="box"> ...  </div>
+        <div class="box"> ...  </div>
+        <div class="box"> ...  </div>
 
     </div>
 
 ```
 
-Lastly it is worth mentioning a small **".autoheight"** class that makes it possible to make a grid box automatic in its height.
+
+#### **grids to grids - vertical and split design**
+We often find ourselves having to split boxes vertically starting from classic layouts. For example, we might want a large box on the left and place others on the right side ... vertically.
+How you do it?
+
+There are several framework approaches:
+
+*  We can create two 50% boxes with grid-e. Then, in the second box, create another grid-x with two 100% boxes.
+To equalize them, in this case, we will have to help ourselves with the classes forcedmaxheight, maxheight or autoset  and the result would not always be satisfactory.
+
+*  use grid-y. These grids were created both to create unparalleled pinterest style (masonry) frames and to split box layouts, or inside grid-x boxes, verticalizing and parifying automatically.
+
+Exemple:
 
 ```
-
-   <div class="grid-x/y autoheight">
-
-     ....
-
-   </div>
-
+  <div class="grid-x">
+    <div class="box-[50]">
+      <div style="height:300px;">
+        <p>1^ box... height 300px</p>
+      </div>
+    </div>
+    <div class="box-[50]">
+      <div class="grid-y col-[01] maxheight ">
+        <div class="box">
+          <p>box parified (height = 100px)</p>
+        </div>
+        <div class="box">
+          <p>box parified (height = 100px)</p>
+        </div>
+        <div class="box">
+          <p>box parified (height = 100px)</p>
+        </div>
+      </div>
+    </div>
+  </div>
 ```
+
+
+
+
+
 
 &nbsp;
 
@@ -675,20 +711,30 @@ ___
 &nbsp;
 
 ### ░░ .card
-Simple clickable box.
+Clickable box with link or expandable to full screen.
+
+
+In the clickable version the Card does nothing but check the link inside it. Clicking on the box is like clicking on the link.
+
+The structure:
 
 ```
 
     <div class="card">
 
-        your content
+        <div>
+           your content
+        </div>
 
-       <a class="hide" target="_top" href="linkurl"> go to product? </a>
+       <a class="hide" target="_top" href="linkurl"> go to... </a>
+
     </div>
 
     or more complete:
 
     <div class="card">
+
+        <div>
 
           <div class="autocrop" style="height:300px;">
              <img src="imageonbackground.jpg" alt="" />
@@ -698,11 +744,75 @@ Simple clickable box.
              <img src="open.svg" height="100" width="100" alt="" />
           </span>
 
-          <a class="hide" target="_self" href="linkurl"> go to ? </a>
+        </div>
+
+        <a class="hide" target="_self" href="linkurl"> go to ? </a>
 
     </div>
 
 ```
+
+In the version with content expandable to the click the Card will expand covering the entire screen. If the "auto-hide-show" attribute is present in its contents container, all the first "hidden" contents of the latter will appear automatically and sequentially to the expansion, vice versa, will collapse when it is closed.
+
+The structure:
+
+```
+
+    <div class="card">
+
+        <div class="expansive">
+           your content
+        </div>
+
+    </div>
+
+    or more complete:
+
+    <div class="card">
+
+        <div class="expansive auto-hide-show">
+
+          <div class="autocrop" style="height:300px;">
+             <img src="imageonbackground.jpg" alt="" />
+          </div>
+
+          <h3>My Expansive Card!</h3>
+          <p> The contents box will appear and disappear with the expansion of the card </p>
+
+          <div class="show">
+            <p>from show to hidden</p>
+          </div>
+
+          <div class="hidden">
+            <p>from hidden  to show</p>
+          </div>
+
+        </div>
+
+    </div>
+
+```
+
+Remember that to animate at will you can use the [Effector](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-EFFECTOR)or refer to the active and off classes that appear based on standard animations.
+
+However... it must be considered that, due to their particular animation (it is not possible to change from position: relative to posion: fixed with the classic css techniques) for the cards there are also "activation" and "deactivation". It may therefore be convenient to point to both in this way:
+
+```
+.card>.active,
+.card>.activation
+{
+ property on opening
+}
+
+.card>.off,
+.card>.deactivation
+{
+ property on opening
+}
+
+```
+
+
 
 &nbsp;
 
