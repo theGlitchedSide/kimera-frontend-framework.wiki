@@ -308,27 +308,26 @@ ___
 
 ### ░░ .autoset
 autoset will try to center or justify the main content of a grid.
+_note: not working on grid-y_
 
 ```
 
-   <div class="grid-x\y autoset"></div>
+   <div class="grid-x autoset"></div>
 
 ```
 
 &nbsp;
 
-___
+### ░░ .maxheight \ .forcedmaxheight
 
-&nbsp;
-
-### ░░ .forcedheight
-the forcedheight class was born as an extension of the grid but is applicable everywhere. Its purpose is to try to force a box to the maximum visible height possible.
-
-It is not needed in 99% of regular cases but remains useful (especially if you do mixed horizontal / vertical layouts).
+are two simple attribute classes to combine with any element.
+maxheight define the css at height: 100%.
+forcedmaxheight forces min, max and height to 100%;
 
 ```
 
-   <div class="grid-x forcedheight"></div>
+   <div class="... forcedheight"></div>
+   <div class="... maxheight"></div>
 
 ```
 
@@ -431,13 +430,75 @@ Snap-x and -y uses the same system that you can see in the galleries of many app
 
         </div>
 
-        <div class="dots"></div>
+        <div class="dots"></div> // optional
 
     </div>
 
 ```
 
-.dots is an additional element that creates user friendly reference dots.
+From version 2.5.3-5 of the framework the snap systems evolve.
+
+From now on it is possible to define a series of reference labels in the boxes as well as a "stop" if it is not possible to proceed beyond the reached box.
+
+_Note: the stop is valid only on the applied box, not on all starting from that._
+
+First complex example:
+
+```
+
+  <div class="snap-x"> // snap-y is equal
+
+    <div class="snaplabels">
+        <a>label 01</a>
+        <a>label 02</a>
+        <a>label 03</a>
+        <a>label 04</a>
+        <a>label 05</a>
+        <a>label 06</a>
+    </div>
+
+    <div class="snapgroup">
+
+      <div>
+          ...content 01
+      </div>
+
+      <div>
+          ...content 02
+      </div>
+
+      <span style="width:300px"> // the snap box is now completely independent of its size or tag (as long as they are div or span)
+          ...content 03
+      </span>
+
+      <div class="lock"> // this (and only this) is undragable. The snap return to last box active.
+          ...content 04
+      </div>
+
+      <div>
+          ...content 05
+      </div>
+
+      <div>
+          ...content 06
+      </div>
+
+    </div>
+
+    <div class="dots"></div>
+
+    <a class="prev"> prev </a>
+    <a class="next"> next </a>
+
+  </div>
+
+```
+
+.dots is an additional element that creates user friendly reference dots (optional)
+
+.prev and .next are the two navigation elements (optional)
+
+The dragging of the boxes corresponds to the slippage of each element in snaplabels. Clicking or dragging a label, however, nothing will happen.
 
 it is possible to scroll the elements automatically after N milliseconds using the attribute class autosnap-[N]
 
