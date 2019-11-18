@@ -416,15 +416,15 @@ Snap-x and -y uses the same system that you can see in the galleries of many app
     <div class="snap-x" style="height:xxxpx;"> // tips: overflow:visible; try the effect.
         <div class="snapgroup">
 
-            <div class="demo_div">
+            <div>
                 ...contents...
             </div>
 
-            <div class="demo_div">
+            <div>
                 ...contents...
             </div>
 
-            <div class="demo_div">
+            <div>
                 ...contents...
             </div>
 
@@ -442,11 +442,11 @@ From now on it is possible to define a series of reference labels in the boxes a
 
 _Note: the stop is valid only on the applied box, not on all starting from that._
 
-First complex example:
+Example:
 
 ```
 
-  <div class="snap-x"> // snap-y is equal
+  <div class="snap-x" style="height:xxxxxps"> // snap-y is equal.
 
     <div class="snaplabels">
         <a>label 01</a>
