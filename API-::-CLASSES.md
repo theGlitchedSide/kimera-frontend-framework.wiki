@@ -446,7 +446,7 @@ Example:
 
 ```
 
-  <div class="snap-x" style="height:xxxxxps"> // snap-y is equal.
+  <div class="snap-x" style="height:xxxpx"> // snap-y is equal.
 
     <div class="snaplabels">
         <a>label 01</a>
