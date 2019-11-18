@@ -4,6 +4,8 @@
 
 ![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/smallban.views.jpg)
 
+![](https://placehold.it/15/ff0000/daa235?text=+) `!! WE ARE UPDATING THE WIKI TO LOAD THE NEW RELEASE... WE ARE DOING IT NOW !! They may not concide the entries on this wiki for a few hours ... be patient.`<br/>
+
 &nbsp;
 
 # API - VIEWPORTS MODELS
@@ -147,19 +149,16 @@ Finally it is possible to insert dots and steps at will.
 
     <body>
 
-        // included loader
-
         <div class="viewport-app">
 
-            <div class="view-controller">
+             <a class="prev-view">prev</a>
+             <a class="next-view">next</a>
 
-                <a class="prev-view">prev</a>
+            <div class="view-controller [autostep]"> //remove autostep for unflowed pointers
 
                 <a class="pointer">A</a>
                 <a class="pointer">B</a>
                 <a class="pointer">C</a>
-
-                <a class="next-view">next</a>
 
             </div>
 
@@ -167,6 +166,7 @@ Finally it is possible to insert dots and steps at will.
 
                <div class="view active">page contents...</div>
                <div class="view">page contents...</div>
+               <div class="view lock">page contents...</div> // this page is undragable
                <div class="view">page contents...</div>
 
             </div>
@@ -175,6 +175,9 @@ Finally it is possible to insert dots and steps at will.
             <div class="dots"></div> // optional
 
         </div>
+
+
+        // included loader
 
         // other outbox and modal
 
@@ -185,7 +188,11 @@ Finally it is possible to insert dots and steps at will.
 </html>
 
 ```
-prev-and next-view, really, can be applied roughly everywhere (but remember that only the current viewport is scrolling)
+
+* prev-and next-view, really, can be applied roughly everywhere (but remember that only the current viewport is scrolling).
+* autostep queues all the pointers. By clicking on one of them, the system scrolls to the pointer page, also scrolling the pointers themselves. The pointer scrolls also when scrolling the pages.
+* steps and dot are two containers of visual pointers. In practice, simple position indicators.
+* lock prevents page dragging. But remember that it refers only to that page and not "from that onwards".
 
 In cordova you need to set some additional things to make sure that the app runs properly. Within the project "config.xml" file you enter:
 ```
