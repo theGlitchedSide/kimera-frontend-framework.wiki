@@ -612,7 +612,7 @@ exemple:
      <div>
         <div class="checksize">
             ...
-        <(div>
+        </div>
     </div>
 
 
