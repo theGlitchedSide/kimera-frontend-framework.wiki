@@ -197,7 +197,7 @@ first we set the meta-viewport:
 <head>
 
   <link rel="stylesheet/less" href="./k-theme/theme.less">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/less.js/3.9.0/less.row.js"></script>
+  <script src="//cdnjs.cloudflare.com/ajax/libs/less.js/3.9.0/less.min.js"></script>
 
   <link rel="stylesheet" href="./k-core/core.row.css">
   <script type="text/javascript" src="./k-core/core.row.js"></script>
