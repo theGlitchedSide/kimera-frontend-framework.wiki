@@ -4,20 +4,6 @@
 
 ![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/smallban.install.jpg)
 
-### ![](https://placehold.it/15/eeff25/000000?text=+) WARNING!<br />
-
-From version 2.5.1 we have modified the version release system.
-
-From this moment on, the urls will be taken from the "[deployed](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed) -> specific version" as a stable base on which you can wait for each update. It may seem awkward but it is stable and has time to read the news and act accordingly on its work.
-
-If you are using a version earlier than 2.5.1 you will need to recover the updated cdn from release list.
-<br/>
-<br/>
-Vice versa, you will be able to automatically update through special URLs that are aimed only at the latest version (deploy-> latestupdate) but make sure ... The framework and themes are not always compatible backwards in the various updates. By doing the self-updating you will have to update everything very quickly.
-<br/>
-<br/>
-long life and prosperity 🖖🏻.
-
 &nbsp;
 
 # API - HOW INSTALL \ BASIC SETTINGS
