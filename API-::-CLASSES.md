@@ -12,8 +12,6 @@
 
 ![](https://placehold.it/15/daa235/000000?text=+) `/!\ some link of the reference may not work because constantly updated ... be patient.`<br/>
 
-![](https://placehold.it/15/ff0000/daa235?text=+) `!! WE ARE UPDATING THE WIKI TO LOAD THE NEW RELEASE... WE ARE DOING IT NOW !! They may not concide the entries on this wiki for a few hours ... be patient.`<br/>
-
 &nbsp;
 
 ___
