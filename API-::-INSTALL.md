@@ -49,11 +49,11 @@ These files only concern the latest version. All previous versions can be found 
 <table>
 <tr>
 <td>
-  <a target="_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/deployed/%5B2.5.2%5D/dev-pack/k-core.zip">[Downloadable deployed dev pack]
+  <a target="_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/deployed/%5B2.5.3-5%5D/dev-pack/k-core.zip">[Downloadable deployed dev pack]
   </a>
 </td>
 <td>
-  <a target="_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/deployed/%5B2.5.2%5D/row-pack/k-core.zip">[Downloadable deployed row pack]
+  <a target="_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/deployed/%5B2.5.3-5%5D/row-pack/k-core.zip">[Downloadable deployed row pack]
   </a>
 </td>
 </tr>
@@ -70,8 +70,8 @@ These files only concern the latest version. All previous versions can be found 
 
 |   from      | css         | js          | flow        |
 |:-----------|:-----------:|:-----------:|-----------:| 
-| by Github | [⍫ core.row.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.2%5D/row-pack/k-core/core.row.css) | [⍫ core.row.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.2%5D/row-pack/k-core/core.row.js)  | ![](https://placehold.it/15/cccccc/000000?text=+)`for download only` |
-| by hack|[⍫ core.row.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/9d24f30b7b9b98a09797653e84edef4f6ea509ef/deployed/[2.5.2]/row-pack/k-core/core.row.css)|[⍫ core.row.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/9d24f30b7b9b98a09797653e84edef4f6ea509ef/deployed/[2.5.2]/row-pack/k-core/core.row.js)|![](https://placehold.it/15/b4e66f/000000?text=+)`locked cdn version` |
+| by Github | [⍫ core.row.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.3-5%5D/row-pack/k-core/core.row.css) | [⍫ core.row.js]https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.5.3-5%5D/row-pack/k-core/core.row.js)  | ![](https://placehold.it/15/cccccc/000000?text=+)`for download only` |
+| by hack|[⍫ core.row.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/c484d27ee155b0ef3076e4b05ab2e1f9a7bed63a/deployed/[2.5.3-5]/row-pack/k-core/core.row.css)|[⍫ core.row.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/c484d27ee155b0ef3076e4b05ab2e1f9a7bed63a/deployed/[2.5.3-5]/row-pack/k-core/core.row.js)|![](https://placehold.it/15/b4e66f/000000?text=+)`locked cdn version` |
 
 &nbsp;
 
