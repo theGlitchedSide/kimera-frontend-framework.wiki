@@ -147,7 +147,7 @@ Here's how you activate and use:
 
 ```
 
-    <div class="fx-parallax-[15-1.5-mask]"> // remember to give it a height (exemple="height:250px;")
+    <div class="fx-xParallax-[15-1.5-mask]"> // remember to give it a height (exemple="height:250px;")
       <div>
          Content...
       </div>
@@ -160,6 +160,11 @@ Here's how you activate and use:
 
       ...
 
+    </div>
+    or:
+
+    <div class="fx-yParallax-[15-1.5-mask]"> // vertical parallax
+        ...
     </div>
 
 ```
