@@ -196,14 +196,29 @@ first we set the meta-viewport:
 ```
 <head>
 
-  <link rel="stylesheet/less" href="./k-theme/theme.less">
+  <link rel="stylesheet/less" type="text/css" href="./k-theme/theme.less" />
+  <script> less = { env: "production", compress: true, async: true }</script>
   <script src="//cdnjs.cloudflare.com/ajax/libs/less.js/3.9.0/less.min.js"></script>
 
+  <link rel="stylesheet" href="./k-theme/theme.css">
   <link rel="stylesheet" href="./k-core/core.row.css">
   <script type="text/javascript" src="./k-core/core.row.js"></script>
 
 </head>
 ```
+Less is magnificent but, via script, compile the css directly in the head. This causes a huge wait with a significant drop in performance. Kimera will understand that you are trying to use the Less.Js dynamic compilation and will warn you that, almost certainly, something will go too slow.
+
+To avoid the slowness it will tell you that less has finished compiling, so it will shoot you the minify code of the theme that can be saved in a css (possibly theme.css, a classic)
+
+To recap:
+
+1) Enter the Less scripts in the head
+2) The popup appears where you can find the compiled code
+3) Copy the code into css file and upload it to the head
+4) Comment on the Less scripts
+
+Done.
+
 > *note: _the client-side version determines a probable flicker and delay of the framework loader. Using such client-side resources is highly discouraged!_
 
 
