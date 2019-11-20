@@ -265,7 +265,7 @@ How you do it?
 
 There are several framework approaches:
 
-*  We can create two 50% boxes with grid-e. Then, in the second box, create another grid-x with two 100% boxes.
+*  We can create two 50% boxes with grid-x. Then, in the second box, create another grid-x with two 100% boxes.
 To equalize them, in this case, we will have to help ourselves with the classes forcedmaxheight, maxheight or autoset  and the result would not always be satisfactory.
 
 *  use grid-y. These grids were created both to create unparalleled pinterest style (masonry) frames and to split box layouts, or inside grid-x boxes, verticalizing and parifying automatically.
