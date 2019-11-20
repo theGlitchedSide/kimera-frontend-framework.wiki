@@ -5,10 +5,11 @@
 ![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/smallban.install.jpg)
 
 ### ![](https://placehold.it/15/eeff25/000000?text=+) WARNING!<br />
-<br/>
-From version 2.5.1 we have modified the version release system.<br />
-From this moment on, the urls will be taken from the "deploy-> specific version" as a stable base on which you can wait for each update. It may seem awkward but it is stable and has time to read the news and act accordingly on its work.
-<br/>
+
+From version 2.5.1 we have modified the version release system.
+
+From this moment on, the urls will be taken from the "[deployed](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed) -> specific version" as a stable base on which you can wait for each update. It may seem awkward but it is stable and has time to read the news and act accordingly on its work.
+
 If you are using a version earlier than 2.5.1 you will need to recover the updated cdn from release list.
 <br/>
 <br/>
@@ -191,7 +192,7 @@ first we set the meta-viewport:
 
 
 <br/><br/>
-░░ **via html standard using less js for theme** (not raccomended*)
+░░ **via html standard using less js for theme**
 
 ```
 <head>
@@ -225,7 +226,9 @@ Done.
 <br/><br/>
 ░░ **via nodejs and less npm** - [[less official doc](http://lesscss.org/)]
 
-install k pack via npm (coming soon !)
+Currently the framework is not installable from npm (to tell the truth, it is not even necessary because it is enough to copy it inside the root and / or link it in the head of the doc)
+
+However it is possible to use it whit less from node.
 
 ```
 <head>
