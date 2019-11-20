@@ -214,7 +214,7 @@ Done.
 
 Currently the framework is not installable from npm (to tell the truth, it is not even necessary because it is enough to copy it inside the root and / or link it in the head of the doc)
 
-However it is possible to use it whit less from node.
+However it is possible to use it whit [Less from Node](http://lesscss.org/usage/#command-line-usage-installing-for-node-development). 
 
 ```
 <head>
