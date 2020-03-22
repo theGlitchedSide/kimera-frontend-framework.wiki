@@ -9,6 +9,22 @@
 # API - HOW INSTALL \ BASIC SETTINGS
 **Where to find the files and how to set the head of the document.**
 
+&nbsp;
+
+___
+
+&nbsp;
+
+
+![](https://placehold.it/18/FF0000/FF0000?text=+) `/!\ IMPORTANT /!\`
+
+
+Kimera CSS is approaching its peak. Over the next 4 months we will build the last parts and prepare the work for major changes and new projects combined. These steps towards the future will necessarily involve: change of name, development agency, and obsolescence of all the static urls currently in use.
+
+It will be a profound transformation.
+we invite everyone to download and update the packs used to avoid finding themselves with no references on their sites and apps. In summary "**don't rely on cdm! They will probably be lost**"
+
+thank you all.
 
 &nbsp;
 
