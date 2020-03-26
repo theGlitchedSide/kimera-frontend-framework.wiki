@@ -434,9 +434,9 @@ set-mobile makes monolith the first linear construct.
      //under 900px is monolithic
   </div>
 
-  note: in div is block (wide) group
-  note: in span is inline (partial) group
-  note: setmobile is always wide (not raccomended)
+  note: button in div is block (wide)
+  note: button in span is inline (partial)
+  note: setmobile is always wide
 
 ```
 
