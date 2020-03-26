@@ -1,13 +1,13 @@
-- [Home](https://github.com/ShapeGroup/kimera-frontend-framework/wiki)
-- [Introduction](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/Introduction)
+[Home](https://github.com/ShapeGroup/kimera-frontend-framework/wiki)<br>
+[Introduction](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/Introduction)<br>
 ___
-- How to:<br>
+How to:<br>
 &nbsp;&nbsp;[API :: INSTALL](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL)<br>
 &nbsp;&nbsp;[API :: VIEWS TYPES](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWS-TYPE)<br>
 &nbsp;&nbsp;[API :: CLASSES](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES)<br>
 &nbsp;&nbsp;[API :: UI ASSET](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-UI-ASSET)<br>
 &nbsp;&nbsp;[API :: EFFECTOR](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-EFFECTOR)<br>
 ____
-- [roadmap](https://github.com/ShapeGroup/kimera-frontend-framework/projects)
-- [Issue](https://github.com/ShapeGroup/kimera-frontend-framework/issues)
+[roadmap](https://github.com/ShapeGroup/kimera-frontend-framework/projects)<br>
+[Issue](https://github.com/ShapeGroup/kimera-frontend-framework/issues)
 
