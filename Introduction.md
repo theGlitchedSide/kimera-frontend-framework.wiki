@@ -95,3 +95,30 @@ Figma or, to understand us, in metro style windows.<br>&nbsp;<br>The logic is: "
 - Speaking of effects:<br>&nbsp;<br>Some are pre-integrated ... 2 are under construction while the parallax effect which, unlike the crap seen around, is related to the membership box and therefore does not smear the entire document, is already present in the `fx-xParallax-[parameters]` and `fx-yParallax-[parameters]`.
 
 - It has an ultra-fast nomenclature syntax: `space-[100-50-20]` ie _padding-[100px desktop, 50 in tablet, 20 on mobile]_ and so are the grids (which are in% or quantity of columns) and the rest
+
+&nbsp;
+
+## How can I start?
+
+&nbsp;
+
+Unfortunately we will have to wait for the next versions to use npm however ...
+
+The whole system are only 2 folders to copy and paste in your root (for example the www) to be linked as any script and css in the head of the document.
+
+To have a more precise guide it is better to follow the steps:
+
+- [API :: INSTALL](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL)
+- [API :: VIEWPORTS](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWPORTS)
+- [API :: CLASSES](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES)
+- [API :: UI KIT](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-UI-ASSET)
+- [API :: THEME](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/GL-::-THEME)
+
+
+&nbsp;
+
+## Can I contribute?
+
+&nbsp;
+
+We are thinking about how to raise funds and how we can integrate other developers on these projects ... everything in its time, for now let us feel your support with a like or a star (it means a lot the same)
