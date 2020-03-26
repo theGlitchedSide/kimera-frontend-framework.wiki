@@ -633,9 +633,9 @@ Limits the interface via media-query inside a viewport.
 Since v 2.7 we have tried to find a new compromise between mobile, desktop and large screen sizes.
 <br><br>
 The current state the cuts is:<br>
-- <900px (mobile/tablet)
-- <1920px (tablet/desktop)
-- >1920px (big monitor/big tv)
+- \< 900px (mobile/tablet)
+- \< 1920px (tablet/desktop)
+- \> 1920px (big monitor/big tv)
 
 beyond this we have made available a particular limit that only comes into operation if an unacceptable layout threshold is exceeded: "limiter-over2k". We advise you to use it to create a containment cage if the site becomes excessively wide.
 
@@ -683,8 +683,6 @@ ___
 
 > NOTE: .on- is deprecated, now is "viewon".
 
-[xxx-xxx-xxx]
-
 from v 2.7, after several tests, the modal class "viewon- [xxx-xxx-xxx]" was introduced.<br>
 Its job is to display or hide an element based on the resolution cuts.
 
@@ -692,7 +690,7 @@ An exemple:
 
 ```
 
-    <div class="viewon-[off-on-on]"> ... </div>
+    <div class="viewon-[off-off-on]"> ... </div>
 
 ```
 
@@ -917,13 +915,13 @@ tabs-y: create a vertical tabs;
 
   <div class="tabs-y">
 
-     <div><a> tab 1 </a></div>
+     <div><p> tab 1 </p><a class="close"></a></div>
      <div> Content 1 ... </div>
 
-     <div><a> tab 2 </a></div>
+     <div><p> tab 2 </p><a class="close"></a></div>
      <div> Content 2 ... </div>
 
-     <div><a> tab 3 </a></div>
+     <div><p> tab 3 </p><a class="close"></a></div>
      <div> Content 3 ... </div>
 
   </div>
@@ -1050,20 +1048,29 @@ ___
 
 &nbsp;
 
-### ░░ .ellipsis-
-Simple truncator of sentences.
-use ellipsis-child for sub box.
+### ░░ .ellipsis , ellipsis-child-[N]
+
+Simple truncator of sentences "for that singular line".
 
 ```
-
     <p class="ellipsis"> Lorem ipsum dolor sit amet ... <p>
-
-    <div class="ellipsis-child">
-        <p>Lorem ipsum dolor sit amet ...<p>
-    </div>
-
 ```
 
+Use ellipsis-child for sub box.<br>
+ellipsis-child now has an attribute that allows you to truncate the text contained in any box on multiple lines (from 1 to 50):
+
+```
+    <div class="ellipsis-child-[4]"> //4 lines max
+        <p>
+            Lorem ipsum dolor sit amet
+            Lorem ipsum dolor sit amet
+            Lorem ipsum dolor sit amet
+            Lorem ipsum dolor sit amet ...
+        <p>
+    </div>
+```
+
+> _Note: compared to all the others, it does not have the rule of writing the numbers in 01,02,03._
 
 &nbsp;
 
@@ -1103,6 +1110,8 @@ Exemple:
 Almost same code, completely different results.
 
 In the same way if placed in a _text-group_ or _period_ they would become classic dotted text lists.
+
+> note: In any case, to create a good menu, test the example available on the basic theme.
 
 &nbsp;
 
