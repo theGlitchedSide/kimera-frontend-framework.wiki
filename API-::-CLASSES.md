@@ -101,7 +101,7 @@ It activates a fadein on a specific color -> analyzes the link or action -> chan
 
 ```
 
-Another important setting is the _"loader-out"_. It is possible to activate the page out at each link using the **target="_self"** attribute.
+Another important setting is the _"loader-out"_. It is possible to activate the page out at each link using the **target="_self"** attribute. This particular creates a smooth transition between pages (in-out).
 
 ```
 
@@ -117,8 +117,6 @@ Into config.xml : `<preference name="BackgroundColor" value="#YOURCOLORPAGE&LOAD
 
 _Note:_
 > from v 2.5.3-5 ajaxstatus check is deprecated
-> The framework can check if it has to wait for other elements included via ajax on the page before showing it.
-> A simple check is performed via a global variable "ajaxstatus = false / true". When "false", the loader is deactivated.
 
 
 
@@ -431,99 +429,62 @@ ___
 &nbsp;
 
 ### ░░ .snap-
-Another method for scrolling content is the snap.<br />
-Snap-x and -y uses the same system that you can see in the galleries of many apps. All drag of the first element shakes the second one by its side and so on ... creating a chain of self-centering boxes
+Another method for scrolling content is the snap.<br>
+Taken from the concept of the mode-app, these elements have everything you need to create a basic carousel, a google-style link list or any other system with draggable slide content.<br>
+<br>
+Snap-x and snap-y uses the same system that you can see in the galleries of many apps. All drag of the first element shakes the second one by its side and so on ... creating a chain of self-centering boxes.
+<br><br>
+Since 2.7 the system has been significantly enhanced and made more stable. Its new structure:
 
 ```
 
-    <div class="snap-x" style="height:xxxpx;"> // tips: overflow:visible; try the effect.
-        <div class="snapgroup">
+    <div class="snap-x mask" style="height:xxxpx;"> // tips: remove mask class to create overflow slide
 
-            <div>
-                ...contents...
-            </div>
-
-            <div>
-                ...contents...
-            </div>
-
-            <div>
-                ...contents...
-            </div>
-
+        <div class="snaplabels-top">
+            <a class="active">label-01</a>
+            <a>label-02</a>
+            <a>label-03</a>
+            <a>label-04</a>
         </div>
 
+        <div class="snaptype-wide">
+            <div class="snaps">
+
+                <div> ...contents... </div>
+                <div> ...contents... </div>
+                <div class="lock"> ...contents... </div>
+                <div class="lock"> ...contents... </div>
+
+            </div>
+        </div>
+
+        <div class="steps"></div> // optional
         <div class="dots"></div> // optional
 
     </div>
 
 ```
 
-From version 2.5.3-5 of the framework the snap systems evolve.
+Let's analyze its parts:
 
-From now on it is possible to define a series of reference labels in the boxes as well as a "stop" if it is not possible to proceed beyond the reached box.
+- If _snap-x or y_ determine the horizontal or vertical orientation, _snaptype-wide or blocks_ determine the type of slide.<br>&nbsp;<br>In the first case, each snaps element will be 100%, in the second, it will respect the sizes you have given it (or those that have the content natively) and the contents line up in the center of the slider.
 
-_Note: the stop is valid only on the applied box, not on all starting from that._
+- Through _snaplabels_ it is possible to define a series of reference labels with automatic scrolling.<br>If you wish, you can "lock" the view to avoid scrolling beyond that point (_Note: the stop is valid only on the applied box, not on all starting from that)_..
+<br>&nbsp;<br> 
+keep in mind that snaplabels is a modal structure very similar to absolute.<br>
+Depending on the linked parameter, it positions itself on a specific point of the snapper.<br>
+currently its placements are: "snaplabels-top","snaplabels-top-center","snaplabels-bottom","snaplabels-top-center", "snaplabels-left","snaplabels-left-center","snaplabels-right","snaplabels-right-center".<br>
+when centered, the labels align to the center of the slider. Conversely, they line up to the left.
 
-Example:
+- .dots and steps is an additional element that creates user friendly reference dots or... steps.
 
-```
+- .prev and .next are the two navigation elements (optional)
 
-  <div class="snap-x" style="height:xxxpx"> // snap-y is equal.
-
-    <div class="snaplabels">
-        <a>label 01</a>
-        <a>label 02</a>
-        <a>label 03</a>
-        <a>label 04</a>
-        <a>label 05</a>
-        <a>label 06</a>
-    </div>
-
-    <div class="snapgroup">
-
-      <div>
-          ...content 01
-      </div>
-
-      <div>
-          ...content 02
-      </div>
-
-      <span style="width:300px"> // the snap box is now completely independent of its size or tag (as long as they are div or span)
-          ...content 03
-      </span>
-
-      <div class="lock"> // this (and only this) is undragable. The snap return to last box active.
-          ...content 04
-      </div>
-
-      <div>
-          ...content 05
-      </div>
-
-      <div>
-          ...content 06
-      </div>
-
-    </div>
-
-    <div class="dots"></div>
-
-    <a class="prev"> prev </a>
-    <a class="next"> next </a>
-
-  </div>
-
-```
-
-.dots is an additional element that creates user friendly reference dots (optional)
-
-.prev and .next are the two navigation elements (optional)
-
-The dragging of the boxes corresponds to the slippage of each element in snaplabels. Clicking or dragging a label, however, nothing will happen.
+Dragging the cells corresponds to the sliding of each element in snaplabels but, unlike the "viewport modality", clicking or dragging a label, however, nothing will happen.
 
 it is possible to scroll the elements automatically after N milliseconds using the attribute class autosnap-[N]
+
+
 
 ```
 
