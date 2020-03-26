@@ -215,7 +215,7 @@ If you don't set it you may see the textual and design elements very small. A co
   <link rel="stylesheet" href="./k-core/core.row.css"> <!-- or cdn -->
   <script type="text/javascript" src="./k-core/core.row.js"></script> <!-- or cdn -->
 
-  <!-- K theme :: core overrider-->
+  <!-- K theme :: core styling override -->
   <link rel="stylesheet" href="./k-theme/theme.css"> 
 
 
@@ -244,7 +244,7 @@ If you don't set it you may see the textual and design elements very small. A co
   <link rel="stylesheet" href="./k-core/core.row.css">
   <script type="text/javascript" src="./k-core/core.row.js"></script>
 
-  <!-- K theme :: core overrider -->
+  <!-- K theme :: core styling override -->
   <link rel="stylesheet" href="./k-theme/theme.css">
 
 </head>
@@ -279,7 +279,7 @@ However it is possible to use it whit [Less from Node](http://lesscss.org/usage/
   <link rel="stylesheet" href="./k-core/core.row.css"> <!-- or cdn -->
   <script type="text/javascript" src="./k-core/core.row.js"></script> <!-- or cdn -->
 
-  <!-- K theme :: core overrider-->
+  <!-- K theme :: core styling override -->
   <link rel="stylesheet" href="./k-theme/theme.css"> 
 
 </head>
