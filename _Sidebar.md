@@ -11,5 +11,6 @@ ____
 &nbsp;&nbsp;[GL:: THEME](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/GL-::-THEME)<br>
 ____
 [roadmap](https://github.com/ShapeGroup/kimera-frontend-framework/projects)<br>
+[release](https://github.com/ShapeGroup/kimera-frontend-framework/releases)<br>
 [Issue](https://github.com/ShapeGroup/kimera-frontend-framework/issues)
 
