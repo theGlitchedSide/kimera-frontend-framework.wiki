@@ -48,11 +48,11 @@ Open the folder you will find these files:
 | k-theme/ | theme.css | It's the final result that will go to your site / app / software | 
 | k-theme/ | theme.less | It contains all the files to be compiled |
 | k-theme/ | --stylist.less | It contains the whole theme with its variables and components |
-| k-theme/ | --web.less | for web |
-| k-theme/ | --app.less | for app |
-| k-theme/ | --desk.less | for desktop software (electron is under costruction) |
+| k-theme/ | --web.less | for web <i>suggestion</i> |
+| k-theme/ | --app.less | for app <i>suggestion</i> |
+| k-theme/ | --desk.less | for desktop software <i>suggestion</i> (electron is under costruction) |
 
-Since it is impossible, even if each part is perfectly connected, that the theme can manage every single element of a site, an app and even a software, there are "**--app**" for the typical elements of the app design, "**--web** "for the site,"**--desk**"for the software. In these three files
+Since it is impossible, even if each part is perfectly connected, that the theme can manage every single element of a site, an app and even a software, we suggest there are "**--app**" for the typical elements of the app design, "**--web** "for the site,"**--desk**"for the software. In these three files
 
 
 &nbsp;
