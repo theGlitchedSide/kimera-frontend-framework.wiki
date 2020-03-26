@@ -39,13 +39,13 @@ ___
 
 ### ░░ PREMISE
 
-In this section we will describe all the current "ui", the stylized buttons and everything around them. The native theme manages these elements with two classes: "button-action" (or even simply button) and "button-text". In practice the clickable version or for texts.
+In this section we will describe all the current "ui", the stylized buttons and everything that surrounds them. The native theme manages these elements with three classes: "button", "button-action" and "button-text". In practice: standard, the clickable version and the version with text input.
 
-Some things to know before starting:
+Some things to know before you start:
 
-Most of the web UI are not directly editable via css. It was therefore necessary to generate constructs capable of emulating them. Html superstructures that, to make the idea clear, serve to make user friendly what is normally a gray interface with few possibilities. These "special structures" make the cross-browser user interface more usable and certainly more interesting for the user. Most of these structures are enclosed in simple outboxes (or modal, to be understood) pre-generated and their content is completely editable via theme.
+Most of the web user interface is not directly editable via CSS. It was therefore necessary to generate constructs capable of emulating them. HTML superstructures that, to clarify the idea, serve to make user friendly what is normally a gray interface with few possibilities. These "special structures" make the cross-browser user interface more usable and certainly more interesting for the user. Most of these structures are enclosed in simple outboxes (or modals, so to speak) pre-generated and modifiable in style by theme.
 
-The ui, from this version, return to a "concept wrap". To make it simple, even if in some cases classes work if applied directly to an input:
+The system prefers a "concept wrap". To simplify, although in some cases the classes work if applied directly to an input:
 
 ```
 
@@ -59,14 +59,13 @@ The ui, from this version, return to a "concept wrap". To make it simple, even i
    <a class="button" target="_self" href=" ... ">
       <img class="before" src="data:image/svg+xml;base64, PHN2ZyB ... " />
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-      WHATSAPP
+      MY WHATSAPP
    </a>
-
-   arranging the spaces (for example with the &nbsp;), it becomes exactly like the previous versions.
 
 ```
 
-from today the standard is to apply them to the div / span that contains them (_therefore ... it is not obligatory but now it can be done_).
+However, the appropriate standard remains a winding in the div / span
+(_ so ... it's not mandatory but now it can be done_). Trust ... it has its advantages.
 
 ```
 
@@ -312,10 +311,10 @@ Number slider with + and - button to select a value in a defined range
 ```
 
    <div class="button-number">
-      <a> - </a> // an icon is more recommended ...
+      <span> <p>-</p> <span> // an icon is more recommended ...
+      <span> <p>+</p> <span>
       <div><!--automatic displayed numbers--></div>
       <input type="number" min="-100" max="100" value="0" readonly />
-      <a> + /a>
    </div>
 
 ```
@@ -411,7 +410,7 @@ set-mobile makes monolith the first linear construct.
 
   <div class="button-group setmobile">
      //all button
-     //under 920px is monolithic
+     //under 900px is monolithic
   </div>
 
   note: in div is block (wide) group
