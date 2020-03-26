@@ -14,6 +14,21 @@
 ![](https://placehold.it/15/daa235/000000?text=+) `/!\ some link of the reference may not work because constantly updated ... be patient.`<br/> `
 
 
+
+
+&nbsp;
+
+___
+
+&nbsp;
+
+![](https://placehold.it/18/FF0000/FF0000?text=+) `/!\ IMPORTANT /!\`
+
+
+ATTENTION - THE MANUAL IS UNDER UPDATE, VERSION 2.7 WILL BE AVAILABLE SOON
+
+We advise you to wait a few days for a new consultation on the new version.
+
 &nbsp;
 
 ___
