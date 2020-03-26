@@ -8,6 +8,9 @@ How to:<br>
 &nbsp;&nbsp;[API :: UI ASSET](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-UI-ASSET)<br>
 &nbsp;&nbsp;[API :: EFFECTOR](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-EFFECTOR)<br>
 ____
+Theme guideline:<br>
+&nbsp;&nbsp;[GL:: THEME](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/GL-::-THEME)<br>
+____
 [roadmap](https://github.com/ShapeGroup/kimera-frontend-framework/projects)<br>
 [Issue](https://github.com/ShapeGroup/kimera-frontend-framework/issues)
 
