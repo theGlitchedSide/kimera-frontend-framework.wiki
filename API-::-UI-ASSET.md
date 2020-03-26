@@ -395,6 +395,27 @@ __step = "n%"__ the value, in the sliding direction of the cursor<br />
 
 ```
 
+Since version 2.7, if you use a div instead of the spans, the div replaces the icon and creates a selection border occupying the entire area.
+
+You can then build selective actions (yes / not) through a group and radios:
+
+```
+  <div class="button-group">
+    <div class="button-text">
+      <label>I accept privacy</label>
+    </div>
+    <div class="button-radio">
+      <input type="radio" name="" />
+      <div><p>YES</p></div>
+    </div>
+    <div class="button-radio">
+      <input type="radio" name="privacy" />
+      <div><p>NOT</p></div>
+    </div>
+  </div>
+
+```
+
 &nbsp;
 
 ### ░░ button-group \ setmobile
