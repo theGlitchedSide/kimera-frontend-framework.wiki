@@ -92,7 +92,7 @@ These files only concern the latest version. All previous versions can be found 
 
 &nbsp;
 
-<b>latest only via Cdn:</b><br />
+<b>latest only via Cdn:</b> _not raccomended_<br />
 
 >You can link files via a dynamic cdn. <b>These links will refer only to the latest version</b> <br />
 >`they will be updated automatically, convenient ... but you will have to update your designs very quickly`
@@ -102,7 +102,7 @@ These files only concern the latest version. All previous versions can be found 
 |   from      | css         | js          | flow        |
 |:-----------|:-----------:|:-----------:|-----------:|
 | by Gitcdn | [⍫ core.row.css]() | [⍫ core.row.js]()  | ![](https://placehold.it/15/ff0000/000000?text=+)`Internal Server Error`|
-| by Staticaly| [⍫ core.row.css](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latestupdate/core.row.css) | [⍫ core.row.js](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latestupdate/core.row.js)|![](https://placehold.it/15/dee301/000000?text=+)`autoupdate`|
+| by Staticaly| [⍫ core.row.css](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latestupdate/core.row.css) | [⍫ core.row.js](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latestupdate/core.row.js)|![](https://placehold.it/15/dee301/000000?text=+)`autoupdate - waiting for the server to update`|
 
 
 
