@@ -309,4 +309,4 @@ However it is possible to use it whit [Less from Node](http://lesscss.org/usage/
 &nbsp;
 
 ## Next Step<br />
-Once installed the framework and set the head you will need to apply a viewport correct to your needs. The topic: [[from head to viewports]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWPORTS)
+Once installed the framework and set the head you will need to apply a viewport correct to your needs. The topic: [[from head to viewports types]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWS-TYPE)
