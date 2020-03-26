@@ -135,40 +135,65 @@ Next we find a _basic space_ that is used for the proportions (it will be multip
 
 ```
 
+   //import font (not raccomended)
    @import url('...'); 
-   @basefont: 0.9rem;
+
+   //common elements space
+   @basespace: 12px;
+
+   //common text vars
+   @basefont: 0.75rem;
+   @baseline: 18px;
+
    @title: 'fontname', sans-serif;
    @text: 'fontname', sans-serif;
    @code: 'fontname', sans-serif;
 
+   //common radius and other...
+   @radius: 	5px;
+
 ```
 
-finally we will find all the particularities related to the border, effects, the shadows, the filters etc. This part is certainly the most editable.
+finally we will find all the particularities related to the radius, opacity, shadows, the filters etc. 
 
 &nbsp;
 
 ░░ **Sections Two - common properties** <br />
 
 In this section we find the "properties" that use the parameters of the previous section.
-The properties of the theme are nothing but a small standard for using the same wording between one construct and another.
+By the term "properties" we mean those standard elements that can combine to create new patterns on HTML.
+ex: "bkg-tone-1 font-size-7-color-3"
 
-The first of the properties is that of the text (color and size) where you define how and how much the font is elastic based on a simple proportion. Here is an example:
+they are a background property, a text size property, a text color property that can be applied and combined anywhere.
+
+The first of the properties is that of the text (color and size) where you define how and how much the font is _elastic based*_ on a simple proportion. Here is an example:
+
+
+*note: The basefont is targeted on size 8, that of the standard text.
+Micro wording and sub / sup are expressed by the small size-9, the "big font" by 7. All others are considered titles. Lately we are experiencing difficulties in the use of elastic fonts - in fact, we are thinking of rebuilding or removing this in future versions - however: Note that "the bigger the font, the more it will be subject to the proportion between basefont size and viewport size" therefore a dimension-1 is more subject to shrinkage than dimension-4 etc.
+
 
 ```
 
-   [class*=font-dark-1] {color: @dark1;} [class*=font-size-][class*=-dark-1] {color: @dark1;}
+   [class*=font-][class*=-dark-1]
+   {
+      color: @dark1;
+   }
 
-   body,[class*=font][class*=-size-8]{ font-size: calc( @basefont + (2)  * ((100vw + 100px)/(1000))); }  //basefont text
+   body,
+   [class*=font-][class*=-size-8]
+   {
+      font-size: calc( @basefont + (2)  * ((100vw + 100px)/(1000)));
+   } 
 
-   [class*=font][class*=-expanded] {letter-spacing: 5px;}
+   [class*=font][class*=-expanded]
+   {
+      letter-spacing: 5px;
+   }
 
 ```
 
-The basefont is targetted on the size-8, that of the standard text.
-Micro diciture and sub / sup are expressed by the small size-9, the "big font" from 7. All others are considered titles.
-Note that "the larger the font, the more it will be subject to the proportion between basefont size and viewport size" so a size-1 is more subject to shrinkage than size-4 etc.
-
-Then we find all the other parameters for the stylization, such as background and border or filter...
+Finally we find all the other parameters for stylization, such as background and border or filter ...
 
 ```
 
