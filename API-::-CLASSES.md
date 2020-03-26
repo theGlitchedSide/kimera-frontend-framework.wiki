@@ -474,11 +474,14 @@ Let's analyze its parts:
 keep in mind that snaplabels is a modal structure very similar to absolute.<br>
 Depending on the linked parameter, it positions itself on a specific point of the snapper.<br>
 currently its placements are: "snaplabels-top","snaplabels-top-center","snaplabels-bottom","snaplabels-top-center", "snaplabels-left","snaplabels-left-center","snaplabels-right","snaplabels-right-center".<br>
+<br>
 when centered, the labels align to the center of the slider. Conversely, they line up to the left.
 
 - .dots and steps is an additional element that creates user friendly reference dots or... steps.
 
 - .prev and .next are the two navigation elements (optional)
+
+- lastly you are wondering what that "snaps" class is. Know that it is a pivot and much more. With it which the system determines where the center is and understands if, when dragging, you are proceeding or regressing, where the alignment and other small things fall ... nothing that, however, is close to the theme and what you will touch :) right?
 
 Dragging the cells corresponds to the sliding of each element in snaplabels but, unlike the "viewport modality", clicking or dragging a label, however, nothing will happen.
 
