@@ -2,17 +2,13 @@
 
 &nbsp;
 
-![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/smallban.views.jpg)
-
-![](https://placehold.it/15/ff0000/daa235?text=+) `!! WE ARE UPDATING THE WIKI TO LOAD THE NEW RELEASE... WE ARE DOING IT NOW !! They may not concide the entries on this wiki for a few hours ... be patient.`<br/>
-
-&nbsp;
-
 # API - VIEWPORTS MODELS
 
 **set the type of design you needed.**
 
 ![](https://placehold.it/15/daa235/000000?text=+) `/!\ some link of the reference may not work because constantly updated ... be patient.`<br/>
+
+
 
 &nbsp;
 
@@ -20,6 +16,18 @@ ___
 
 &nbsp;
 
+![](https://placehold.it/18/FF0000/FF0000?text=+) `/!\ IMPORTANT /!\`
+
+
+ATTENTION - THE MANUAL IS UNDER UPDATE, VERSION 2.7 WILL BE AVAILABLE SOON
+
+We advise you to wait a few days for a new consultation on the new version.
+
+&nbsp;
+
+___
+
+&nbsp;
 ## BASIC VIEWS TYPE
 the framework, in the current version, has 2 types of viewport. However, soon, those for electron will be added.
 
