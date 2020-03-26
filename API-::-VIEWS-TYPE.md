@@ -2,6 +2,8 @@
 
 &nbsp;
 
+![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/smallban.views.jpg)
+
 # API - VIEWPORTS MODELS
 
 **set the type of design you needed.**
@@ -28,6 +30,8 @@ We advise you to wait a few days for a new consultation on the new version.
 ___
 
 &nbsp;
+
+
 ## BASIC VIEWS TYPE
 the framework, in the current version, has 2 types of "_modality_" -**mode**- (ex viewports concept has deprecated from 2.7, now is "_mode_"). However, soon, those for electron will be added.
 
