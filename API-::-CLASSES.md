@@ -630,6 +630,14 @@ ___
 
 ### ░░ .limiter-
 Limits the interface via media-query inside a viewport.
+Since v 2.7 we have tried to find a new compromise between mobile, desktop and large screen sizes.
+<br><br>
+The current state the cuts is:<br>
+- <900px (mobile/tablet)
+- <1920px (tablet/desktop)
+- >1920px (big monitor/big tv)
+
+beyond this we have made available a particular limit that only comes into operation if an unacceptable layout threshold is exceeded: "limiter-over2k". We advise you to use it to create a containment cage if the site becomes excessively wide.
 
 ```
 
@@ -659,7 +667,7 @@ Limits the interface via media-query inside a viewport.
 
     <div class="limiter-all">
 
-        Cut for all resolution
+        Auto cut
 
     </div>
 
@@ -671,21 +679,24 @@ ___
 
 &nbsp;
 
-### ░░ .on-
-Hide or show an element via media-query.
+### ░░ viewon-
+
+> NOTE: .on- is deprecated, now is "viewon".
+
+[xxx-xxx-xxx]
+
+from v 2.7, after several tests, the modal class "viewon- [xxx-xxx-xxx]" was introduced.<br>
+Its job is to display or hide an element based on the resolution cuts.
+
+An exemple:
 
 ```
 
-    <div class="on-mobile-show"> ... </div>
-    <div class="on-mobile-hide"> ... </div>
-
-    <div class="on-desktop-show"> ... </div>
-    <div class="on-desktop-hide"> ... </div>
-
-    <div class="on-bigscreen-show"> ... </div>
-    <div class="on-bigscreen-hide"> ... </div>
+    <div class="viewon-[off-on-on]"> ... </div>
 
 ```
+
+it is simply: displayThisElement-[bigscreen:off, desktop:off, mobile:on!]
 
 
 &nbsp;
