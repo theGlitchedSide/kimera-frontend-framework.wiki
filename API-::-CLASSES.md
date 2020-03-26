@@ -33,20 +33,26 @@ ___
 
 ### ░░  wide and partial elements
 
-The framework is structured in such a way as to eliminate any potential margin or padding entered by the native browser that hosts it in a "fill object" optic (similar to that of adobe indesign). Beyond this it is to be considered that the reset directly sets the elements for their final use.
+The framework is structured in such a way as to eliminate any potential margin or padding entered by the native browser that hosts it in a "fill object" optic (similar to that of adobe indesign, figma or sketch). Beyond this it is to be considered that the reset directly sets the elements for their final use.
 
-All this means that each tag has its own specific layout property applied directly by the reset of the framework
+All this means that each tag has its own specific layout property applied directly by the reset of the framework ensuring extreme stability.
 
-The reset provides that the divs, the headers, the sections and other native block structural elements are wide elements.
+The reset provides that the divs, the headers, the sections and other native block structural elements are wide elements, that is... they will occupy the whole available section.
 
-**div, header, hgroup, aside, article, canvas, frameset, iframe, main, section, article, footer, form, details, picture, iframe, the table and images** is all wide block element and create a new line each time they are expressed.
+**div, header, hgroup, aside, article, canvas, frameset, iframe, main, section, article, footer, form, details, picture, iframe, the table and images** is all full wide block element and create a new line each time they are expressed.
 
-The **span**, on the other hand, is left as an element partial (classic inline-block whitout width).
-span that follow each other leave no margin between them that has not expressed itself through its css
+If you put an element in them (excluding span), that element will tend to have the same identical properties... that is, it will occupy the maximum available space.
 
-wide and partial alternate building a dynamic layout based on every need.
+This particular approach, combined with the grids, allows you to set your layout as a "meter of windows" where each box has its specific location and each element can be centered and easily adapted.
 
-In this example we can better understand their phrasing:  [✱ Wide&Parts](https://github.com/404) &nbsp;&nbsp;_{use ctrl/⌘+click}_
+The **span**, on the other hand, is left as an element partial.<br> 
+Since v 2.7 the span has changed towards flex. This will ensure that you always center the elements while keeping their line, size and occupation constant and proportionate.<br>
+
+"div" and "span" alternate building a dynamic layout for on every need.<br>
+A practical example of their use is included in the basic theme tester downloadable here on github.
+
+
+In this example we can better understand their phrasing:  [✱ Wide&Parts](https://github.com/404) &nbsp;&nbsp;_{use ctrl/⌘+click}_ **Playground coming soon**
 
 &nbsp;
 
@@ -55,8 +61,10 @@ ___
 &nbsp;
 
 
-### ░░ .viewport -web & -app
-The viewports are the system with which the framework determines if the layout will be oriented to the app. software or the native web.
+### ░░ .mode-web & mode-app
+"mode-x" is the system with which the framework determines if the layout of  viewports main will be oriented to the app. software or the native web
+
+Since version 2.7 it has replaced the viewport-x class with a new mechanism to the advantage of stability and portability between the various types of devices (web, android, apple, other).
 
 The topic was discussed in this section: [[Viewport](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWPORTS)]
 
