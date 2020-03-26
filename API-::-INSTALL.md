@@ -36,7 +36,7 @@ ___
 Kimera CSS is approaching its peak. Over the next 4 months we will build the last parts and prepare the work for major changes and new projects combined. These steps towards the future will necessarily involve: change of name, development agency, and obsolescence of all the static urls currently in use.
 
 It will be a profound transformation.
-we invite everyone to download and update the packs used to avoid finding themselves with no references on their sites and apps. In summary "**don't rely on cdm! They will probably be lost**"
+we invite everyone to download and update the packs used to avoid finding themselves with no references on their sites and apps. In summary "**don't rely on cdn! They will probably be lost**"
 
 thank you all.
 
@@ -180,31 +180,53 @@ Ps.In these examples we have used the pack locally, but it is obvious that you c
 
 first we set the meta-viewport:
 ```
-  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no, minimal-   ui">
-  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+<meta name="viewport" content="target-densitydpi=150, width=device-width, height=device-height, initial-scale=1, user-scalable=no, minimal-ui">
+<meta http-equiv="Content-type" content="text/html; charset=UTF-8">
 ```
+
+**NOTE:**
+"target-densitydpi=150" It's a useful parameter for targeting dimensions if you use the framework for app development.
+If you don't set it you may see the textual and design elements very small. A common PC screen on which you will probably build your app has about 72/150 ppi so set something similar for the app too.
+
 
 <br/><br/>
 ░░ **via php using less php for theme** - [[ download less php ](http://leafo.net/lessphp/)]
 
+
 ```
 <head>
 
-  <?php
+  <?
+
+	//less css compiler > https://git.io/Jv9ud
+
 	$lesspath = "/yourlibspath/lessc.inc.php";
   	$inputFile =  "/k-theme/theme.less";
   	$outputFile =  "/k-theme/theme.css";
-  	require_once $lesspath; $less = new lessc;
-  	$less->compileFile($inputFile,$outputFile);
+
+        require_once $lesspath;
+        $less = new lessc;
+        $less->setFormatter("compressed");
+        $less->compileFile($inputFile,$outputFile);
+
   ?>
 
-  <link rel="stylesheet" href="./k-theme/theme.css">
+  <!-- K core :: wiki > https://git.io/Jv9u1 -->
   <link rel="stylesheet" href="./k-core/core.row.css"> <!-- or cdn -->
   <script type="text/javascript" src="./k-core/core.row.js"></script> <!-- or cdn -->
 
+  <!-- K theme :: core overrider-->
+  <link rel="stylesheet" href="./k-theme/theme.css"> 
+
+
 </head>
 ```
-> Tips: _if you use worpress use get_parent_theme_file_path()."mypath"_
+> Tips: _be careful if you don't use php short tags ... use `<?php ...?>`_<br>
+> Tips: _if you use worpress use `get_parent_theme_file_path()."mypath"`_<br>
+> Tips: _remember that it is not mandatory to put the framework on www_<br>
+&nbsp;<br>
+> Note: _LESS is not mandatory. Only the basic theme is structured with less but you can use any compiler. <br >
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The basic theme is designed to be as compatible as possible with sass or others._
 
 
 <br/><br/>
@@ -213,13 +235,17 @@ first we set the meta-viewport:
 ```
 <head>
 
+  <!-- less compiler :: wiki > https://git.io/Jv9ux -->
   <link rel="stylesheet/less" type="text/css" href="./k-theme/theme.less" />
-  <script> less = { env: "production", compress: true, async: true }</script>
+  <script> less = { env: "production", compress: true, async: true } </script>
   <script src="//cdnjs.cloudflare.com/ajax/libs/less.js/3.9.0/less.min.js"></script>
 
-  <link rel="stylesheet" href="./k-theme/theme.css">
+  <!-- K core :: wiki > https://git.io/Jv9u1 -->
   <link rel="stylesheet" href="./k-core/core.row.css">
   <script type="text/javascript" src="./k-core/core.row.js"></script>
+
+  <!-- K theme :: core overrider -->
+  <link rel="stylesheet" href="./k-theme/theme.css">
 
 </head>
 ```
@@ -249,9 +275,12 @@ However it is possible to use it whit [Less from Node](http://lesscss.org/usage/
 ```
 <head>
 
-  <link rel="stylesheet" href="./k-theme/theme.css">
-  <link rel="stylesheet" href="./k-core/core.row.css">
-  <script type="text/javascript" src="./k-core/core.row.js"></script>
+  <!-- K core :: wiki > https://git.io/Jv9u1 -->
+  <link rel="stylesheet" href="./k-core/core.row.css"> <!-- or cdn -->
+  <script type="text/javascript" src="./k-core/core.row.js"></script> <!-- or cdn -->
+
+  <!-- K theme :: core overrider-->
+  <link rel="stylesheet" href="./k-theme/theme.css"> 
 
 </head>
 
