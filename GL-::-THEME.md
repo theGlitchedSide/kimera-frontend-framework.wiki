@@ -110,19 +110,22 @@ The theme manages the colors as if they were the result of the photoshop curves 
 
 The colors are also divided by line ... so that you have a clear logic on their use. To understand this, just look at this scheme:
 
-![color-scheme](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/color-scheme.jpg)
+![color-scheme](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/colorscheme.jpg)
 
 Which we find identical then in the code;
 
 ```
 
-// Low tone         | midtone             | cleartone           | faded 
-@dark1:   #0f0e12;    @dark2:   #262626;    @dark3:   #3b3b3b;    @dark-fade:  fade(@dark1,  33%);
-@clear1:  #e7e7e7;    @clear2:  #f6f6f6;    @clear3:  #ffffff;    @clear-fade: fade(@clear3, 33%);
-@color1:  #616161;    @color2:  #adadad;    @color3:  #cbcbcb;    @color-fade: fade(@color2, 33%);
+// Low tone         | midtone             | cleartone           
+@tone1:   #2d2d2d;    @tone2:   #424242;    @tone3:   #555555;
+@tone4:   #e8e8e8;    @tone5:   #ededed;    @tone6:   #ffffff;
+@color1:  #9188ae;    @color2:  #B29BFF;    @color3:  #cbbbff;
 
 
-@status1: #1dc4d5; @status2: #96e93b; @status3: #eed215; @status4: #b12b2b;
+@status1: #1dc4d5; // pass
+@status2: #96e93b; // news
+@status3: #eed215; // alarm
+@status4: #b12b2b; // error
 
 ```
 
