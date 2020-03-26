@@ -29,16 +29,16 @@ ___
 
 &nbsp;
 ## BASIC VIEWS TYPE
-the framework, in the current version, has 2 types of viewport. However, soon, those for electron will be added.
+the framework, in the current version, has 2 types of "_modality_" -**mode**- (ex viewports concept has deprecated from 2.7, now is "_mode_"). However, soon, those for electron will be added.
 
 Let's see the current elements together:
 
 
 <br/>
 
-░░ **WEB PAGE VIEW EXEMPLE**
+░░ **WEB PAGE EXEMPLE**
 
-The viewport-web is born for the direct use of the _**vertical scroll**_ and considers as reference directly the body of the document, so there is no need to use the "scroll-y" class:
+The mode-web is born for the direct use of the _**vertical scroll**_ and considers as reference directly the body of the document, so there is no need to use the "scroll-y" class:
 
 ```
 
@@ -52,15 +52,9 @@ The viewport-web is born for the direct use of the _**vertical scroll**_ and con
 
     </head>
 
-    <body>
+    <body class="mode-web">
 
-        <div class="viewport-web">
-
-           // Your nav types, limiters, grids, contents...
-
-        </div>
-
-        // top anchor (it's an idea) <div class="top"><a>top of page</a></div>
+        // Your nav types, limiters, grids, contents...
 
         // other outbox and modal
 
@@ -86,17 +80,13 @@ The case of _**horizontal scrollers**_ is different. Although they are not actua
 
     </head>
 
-    <body>
+    <body class="mode-web scroll-x">
 
-        <div class="viewport-web scroll-x">
+        <span> .... </span>
+        <span> .... </span>
+        <span> .... </span>
 
-            <span> .... </span>
-            <span> .... </span>
-            <span> .... </span>
-
-            .... 
-
-        </div>
+        .... 
 
         // fixed position menu (it's an idea)
 
@@ -121,23 +111,21 @@ It is always advisable to apply a background linked to the loader to the page, t
   // classic inside the theme
   body,.loader
   {
-    backgroud:#myloadercolor
+    backgroud:#myloadercolor;
   }
 
 ```
 
-
-
 <br/>
 
-░░ **CORDOVA APP VIEW EXEMPLE**
+░░ **CORDOVA APP EXEMPLE**
 
-The viewport-app generates a touch-friendly native-like slider.
+The mode-app generates a touch-friendly native-like slider.
 It has two sub-sections:
 
-- The first encloses the controllers (pointers and possible next-view and prev-view buttons)
+- The first: encloses the controllers (pointers and possible next-view and prev-view buttons)
 
-- The second all the drag / swipe views
+- The second: all the drag / swipe views
 
 Finally it is possible to insert dots and steps at will.
 
@@ -155,39 +143,34 @@ Finally it is possible to insert dots and steps at will.
 
     </head>
 
-    <body>
+    <body class="mode-app">
 
-        <div class="viewport-app">
+        <div class="view-controller [autostep]"> //remove autostep for unflowed pointers
 
-             <a class="prev-view">prev</a>
-             <a class="next-view">next</a>
-
-            <div class="view-controller [autostep]"> //remove autostep for unflowed pointers
-
-                <a class="pointer">A</a>
-                <a class="pointer">B</a>
-                <a class="pointer">C</a>
-
-            </div>
-
-            <div class="view-group">
-
-               <div class="view active">page contents...</div>
-               <div class="view">page contents...</div>
-               <div class="view lock">page contents...</div> // this page is undragable
-               <div class="view">page contents...</div>
-
-            </div>
-
-            <div class="steps"></div> // optional
-            <div class="dots"></div> // optional
+             <a class="pointer">A</a>
+             <a class="pointer">B</a>
+             <a class="pointer">C</a>
 
         </div>
 
+        <div class="view-group">
 
-        // included loader
+             <div class="view active">page contents...</div>
+             <div class="view">page contents...</div>
+             <div class="view lock">page contents...</div> // this page is undragable
+             <div class="view lock">page contents...</div> // this page is undragable
+
+        </div>
+
+        <a class="prev-view">prev</a> // optional
+        <a class="next-view">next</a> // optional
+
+        <div class="steps"></div> // optional
+        <div class="dots"></div> // optional
 
         // other outbox and modal
+
+        // included loader
 
         // other cordova libs & plugin
 
@@ -209,9 +192,10 @@ In cordova you need to set some additional things to make sure that the app runs
     <preference name="Orientation" value="portrait" />
     <preference name="DisallowOverscroll" value="true" />
     <preference name="WebViewBounce" value="false" />
+    <preference name="UIWebViewBounce" value="false" />
 
 ```
-...wanting to anticipate something you might already set a background color for the loader
+... wanting to anticipate something you might already set a background color for the loader
 
 ```
 
@@ -221,7 +205,7 @@ In cordova you need to set some additional things to make sure that the app runs
 
 <br/>
 
-░░ **ELECTOR VIEW EXEMPLE** <br />
+░░ **ELECTOR VIEWPORT EXEMPLE** <br />
 
 ```
 
