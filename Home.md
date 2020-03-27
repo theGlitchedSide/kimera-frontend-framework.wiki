@@ -3,7 +3,7 @@
 
 ![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/khead.jpg)
 
-# WELCOME TO KIMERA V.2.5.X
+# WELCOME TO KIMERA V.2.7.X
 
 &nbsp;
 
