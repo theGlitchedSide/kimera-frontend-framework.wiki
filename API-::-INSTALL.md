@@ -131,7 +131,10 @@ These files only concern the latest version. All previous versions can be found 
 <table>
 <tr>
 <td>
-<a target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/blueprint/themes/velvet%20theme">[Velvet - Basic Theme Test]</a>
+<a target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/blueprint/themes/velvet-2.7/k-theme-phpexemple.zip">[Velvet - Basic Theme PHP Test]</a>
+</td>
+<td>
+<a target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/blueprint/themes/velvet-2.7/k-theme-htmlexemple.zip">[Velvet - Basic Theme HTML Test]</a>
 </td>
 <td>
 <a target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/blueprint/themes">[ All themes deployed ]</a>
