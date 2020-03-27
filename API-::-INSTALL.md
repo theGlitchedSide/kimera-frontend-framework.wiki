@@ -56,7 +56,7 @@ These files only concern the latest version. All previous versions can be found 
   </a>
 </td>
 <td>
-  <a target="_blank" href=https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/deployed/%5B2.7.0%5D/row-pack/k-core.zip">[Downloadable deployed row pack]
+  <a target="_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/deployed/%5B2.7.0%5D/row-pack/k-core.zip">[Downloadable deployed row pack]
   </a>
 </td>
 </tr>
