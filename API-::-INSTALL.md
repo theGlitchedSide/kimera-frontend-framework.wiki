@@ -87,8 +87,8 @@ These files only concern the latest version. All previous versions can be found 
 
 |   from      | css         | js          | flow        |
 |:-----------|:-----------:|:-----------:|-----------:|
-| by Gitcdn | [⍫ core.row.css](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.7.0%5D/row-pack/k-core/core.row.css) | [⍫ core.row.js](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.7.0%5D/row-pack/k-core/core.row.js)  | ![](https://placehold.it/15/ff0000/000000?text=+)`Internal Server Error`|
-| by Staticaly| [⍫ core.row.css](https://cdn.statically.io/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latestupdate/core.row.css) | [⍫ core.row.js](https://cdn.statically.io/gh/ShapeGroup/kimera-frontend-framework/master/deployed/[2.7.0]/row-pack/k-core/core.row.js)|![](https://placehold.it/15/dee301/000000?text=+)`autoupdate - waiting for the server to update`|
+| by Gitcdn | [⍫ core.row.css](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.7.0%5D/row-pack/k-core/core.row.css) | [⍫ core.row.js](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.7.0%5D/row-pack/k-core/core.row.js)  | ![](https://placehold.it/15/2F71E9/000000?text=+)`auto update`|
+| by Staticaly| [⍫ core.row.css](https://cdn.statically.io/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latestupdate/core.row.css) | [⍫ core.row.js](https://cdn.statically.io/gh/ShapeGroup/kimera-frontend-framework/master/deployed/[2.7.0]/row-pack/k-core/core.row.js)|![](https://placehold.it/15/dee301/000000?text=+)`waiting for the server to update`|
 
 
 
