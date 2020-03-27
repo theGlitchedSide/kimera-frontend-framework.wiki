@@ -78,7 +78,7 @@ These files only concern the latest version. All previous versions can be found 
 
 &nbsp;
 
-<b>url with locked version:</b><br />
+<b>url with locked Cdn version:</b><br />
 
 > You can link files via a static cdn. <b>These links will remain valid also for the selected version</b>.<br />
 >`It's stable across versions but you will have to update them manually`
