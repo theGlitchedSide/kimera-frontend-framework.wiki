@@ -88,7 +88,7 @@ These files only concern the latest version. All previous versions can be found 
 |   from      | css         | js          | flow        |
 |:-----------|:-----------:|:-----------:|-----------:| 
 | by Github | [⍫ core.row.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.7.0%5D/row-pack/k-core/core.row.css) | [⍫ core.row.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.7.0%5D/row-pack/k-core/core.row.js)  | ![](https://placehold.it/15/cccccc/000000?text=+)`for download only` |
-| by hack|[⍫ core.row.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/acaf94f32fcea3547ee0c510e2aaef7d831a463a/deployed/[2.7.0]/row-pack/k-core/core.row.css)|[⍫ core.row.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/acaf94f32fcea3547ee0c510e2aaef7d831a463a/deployed/[2.7.0]/row-pack/k-core/core.row.js)|![](https://placehold.it/15/b4e66f/000000?text=+)`locked cdn version` |
+| by hack|[⍫ core.row.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/52ffb24c4ecb62e5becf856b2cd4071590bc811c/deployed/[2.7.0]/row-pack/k-core/core.row.css)|[⍫ core.row.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/52ffb24c4ecb62e5becf856b2cd4071590bc811c/deployed/[2.7.0]/row-pack/k-core/core.row.js)|![](https://placehold.it/15/b4e66f/000000?text=+)`locked cdn version` |
 
 &nbsp;
 
@@ -101,8 +101,8 @@ These files only concern the latest version. All previous versions can be found 
 
 |   from      | css         | js          | flow        |
 |:-----------|:-----------:|:-----------:|-----------:|
-| by Gitcdn | [⍫ core.row.css]() | [⍫ core.row.js]()  | ![](https://placehold.it/15/ff0000/000000?text=+)`Internal Server Error`|
-| by Staticaly| [⍫ core.row.css](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latestupdate/core.row.css) | [⍫ core.row.js](https://cdn.staticaly.com/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latestupdate/core.row.js)|![](https://placehold.it/15/dee301/000000?text=+)`autoupdate - waiting for the server to update`|
+| by Gitcdn | [⍫ core.row.css](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.7.0%5D/row-pack/k-core/core.row.css) | [⍫ core.row.js](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.7.0%5D/row-pack/k-core/core.row.js)  | ![](https://placehold.it/15/ff0000/000000?text=+)`Internal Server Error`|
+| by Staticaly| [⍫ core.row.css](https://cdn.statically.io/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latestupdate/core.row.css) | [⍫ core.row.js](https://cdn.statically.io/gh/ShapeGroup/kimera-frontend-framework/master/deployed/[2.7.0]/row-pack/k-core/core.row.js)|![](https://placehold.it/15/dee301/000000?text=+)`autoupdate - waiting for the server to update`|
 
 
 
