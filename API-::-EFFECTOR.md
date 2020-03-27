@@ -8,11 +8,9 @@
 
 # API - EFFECTOR MANUAL
 
-**Create a custom fx or active a built-in preset.**
+**Create a custom fx or active a built-in preset.**<br>
 
-![](https://placehold.it/15/daa235/000000?text=+) `/!\ some link of the reference may not work because constantly updated ... be patient.`<br/>
-
-
+![](https://placehold.it/15/daa235/000000?text=+) `/!\ some link of the reference may not work. JsFiddle Playground is under costruciton ... be patient.`<br/>
 
 &nbsp;
 
