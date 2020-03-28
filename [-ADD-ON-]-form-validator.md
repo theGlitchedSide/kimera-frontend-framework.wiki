@@ -542,7 +542,7 @@ exemple of html form:
   <div class="space-05"></div>
 
   <div class="button-text">
-    <input type="email" name="" value="" placeholder="lamia@mail.com" data-autopattern required/>
+    <input type="email" name="" value="" placeholder="mybeauty@email.com" data-autopattern required/>
   </div>
   
   <div class="space-05"></div>
@@ -560,7 +560,7 @@ exemple of html form:
   <div class="space-05"></div>
 
   <div class="button-text">
-     <input type="tel" placeholder="+39 000 00 00 0000" data-autopattern required/>
+     <input type="tel" placeholder="00000000000" data-autopattern required/>
   </div>
 
   <div class="space-05"></div>
@@ -634,3 +634,18 @@ exemple of html form:
 ```
 
 ### How to automatically recover today's date for min and max
+
+As mentioned above, when checking dates, it will often be necessary to change the min and max for a short-term check.
+
+The problem is that, having reached this level, it is necessary to do it dynamically.
+
+"What day is it? Add 1 to give customers time to get organized"
+
+or:
+
+"What day is it? Is it before today? Then you can't!"
+
+How to do? We built an expansion of the validator. addition to the previous script (before that of the validator!)
+
+
+Here is the addition:
