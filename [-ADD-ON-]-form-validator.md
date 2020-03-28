@@ -37,7 +37,7 @@ The script:
 ```
 
 
-  // k validator > 
+  // k validator > https://git.io/JvQsK
 
   class validator
   {
