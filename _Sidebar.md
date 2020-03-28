@@ -10,7 +10,8 @@ How to:<br>
 ____
 &nbsp;&nbsp;[GL:: THEME](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/GL-::-THEME)<br>
 ____
-&nbsp;&nbsp;[ADDON] Form validator (https://github.com/ShapeGroup/kimera-frontend-framework/wiki/%5B-ADD-ON-%5D-form-validator)
+addons:<br>
+&nbsp;&nbsp;[Form validator](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/%5B-ADD-ON-%5D-form-validator)
 ____
 [roadmap](https://github.com/ShapeGroup/kimera-frontend-framework/projects)<br>
 [release](https://github.com/ShapeGroup/kimera-frontend-framework/releases)<br>
