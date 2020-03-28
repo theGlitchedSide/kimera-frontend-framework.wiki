@@ -649,3 +649,82 @@ How to do? We built an expansion of the validator. addition to the previous scri
 
 
 Here is the addition:
+
+```
+  class validator
+  {
+
+    constructor()
+    {
+      this.getMinMaxDay();
+      this.checkform();
+    }
+
+    getMinMaxDay()
+    {
+    
+      let El = [...document.querySelectorAll('input[type="date"]')],
+          elfinded = El.length,
+          todayDate = new Date(),
+          thisyear = todayDate.getFullYear();
+    
+      for (let i = 0; i < elfinded; i++)
+      {
+    
+        let attrs = El[i].attributes,
+            attrsleng = attrs.length;
+    
+        for (let i = 0; i < attrsleng; i++)
+        {
+    
+          let attr = attrs[i];
+    
+          if(attr.value=='getMinDay')
+          {
+    
+            // original
+            // let dd = String(todayDate.getDate()+1).padStart(2, '0'),
+            //     mm = String(todayDate.getMonth()).padStart(2, '0'),
+            //     tomorrow = Date.parse(thisyear+'/'+mm+'/'+dd); 
+    
+              let dd = String(todayDate.getDate()+1).padStart(2, '0'),
+                  mm = String(todayDate.getMonth()).padStart(2, '0');
+    
+              if(parseInt(mm)<4){ mm="04"; dd="01"; }
+              else if(parseInt(mm)>9){ mm="09"; dd="14"; }
+    
+              let tomorrow = Date.parse(thisyear+'/'+mm+'/'+dd); 
+    
+            attr.value = tomorrow;
+          }
+          else if(attr.value=='getMaxDay')
+          {
+            let summerclose = Date.parse(thisyear+'/09/14');  // in this app summer end to september
+            attr.value = summerclose;
+          }
+    
+        }
+    
+      }
+    
+    }
+
+    checkform()
+    {
+        ...
+    }
+```
+
+how to set the html:
+
+```
+<form>
+
+    <div class="button-date EUR DMY">
+        <p>Calendar...</p>
+        <input type="date" value="Calendar..." min="getMinDay" max="getMaxDay"/>
+    </div>
+
+</form>
+
+```
