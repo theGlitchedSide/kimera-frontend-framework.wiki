@@ -4,6 +4,15 @@
 
 ![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/smallban.ui.jpg)
 
+<hr>
+
+[![](https://img.shields.io/badge/::::::WARNING!!::::::-orange.svg)]()
+<br><b>THIS REPOSITORY WILL BE UPDATED TO VERSION 2.8.X IN DAYS...
+PLEASE LEAVE THE MAXIMUM CONTENT POSSIBLE ON YOUR SITES AND DO NOT USE CDNs.
+THANK YOU </b>
+
+<hr>
+
 &nbsp;
 
 # API - ALL BUTTON & UI ASSETS
