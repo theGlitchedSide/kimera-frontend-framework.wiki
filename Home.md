@@ -5,12 +5,6 @@
 PLEASE LEAVE THE MAXIMUM CONTENT POSSIBLE ON YOUR SITES AND DO NOT USE CDNs.
 THANK YOU </b>
 
-<hr>
-
-If you like this project, you would like to click on the ★ above the github page and follow us on the official fanpage: kimera framework
-
-<hr>
-
 [Progress roadmap](https://github.com/ShapeGroup/kimera-frontend-framework/projects)
 
 ![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/khead.jpg)
@@ -26,7 +20,7 @@ We invite you to read the API for every detail on the classes and systems of the
 
 &nbsp;
 
-If you like this project, we would like to have your appreciation: click on the ★ above this page and follow us on the official fanpage: [kimera framework](https://www.facebook.com/KimeraFramework/)
+If you like this project, we would like to have your appreciation: <b>click on the ★ above this page and follow us on the official fanpage: [kimera framework](https://www.facebook.com/KimeraFramework/)</b>
 
 
 &nbsp;
@@ -42,7 +36,7 @@ If you like this project, we would like to have your appreciation: click on the 
 
 - Based on clean and pure web languages (html5,css,js);
 - Internal debugging system with suggestions about your mistakes (experimental); 
-- Compatible with all major browsers and php \ node ecosystems;
+- Compatible with all major browsers, cross system, and php \ node ecosystems;
 - Compatible with cordova app (electron and capacitor is now under testing);
 - Viewport pre-typed (web and app, mobile and not);
 - Customizable modals (we call it outbox);
