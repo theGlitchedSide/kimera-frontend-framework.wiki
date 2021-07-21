@@ -36,7 +36,7 @@ We created this list from the most common answers:
 
 - Based on clean and pure web languages (html5,css,js);
 - Internal debugging system with suggestions about your mistakes (experimental); 
-- Compatible with all major browsers and php \ node ecosystems;
+- Compatible with all major browsers, cross system, and php \ node ecosystems;
 - Compatible with cordova app (electron and capacitor is now under testing);
 - Viewport pre-typed (web and app, mobile and not);
 - Customizable modals (we call it outbox);
