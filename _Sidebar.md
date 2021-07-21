@@ -1,6 +1,6 @@
 [Home](https://github.com/ShapeGroup/kimera-frontend-framework/wiki)<br>
 [Introduction](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/Introduction)<br>
-[What's new](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/Wathsnew)<br>
+[What's new](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/What's-New)<br>
 
 ___
 How to:<br>
