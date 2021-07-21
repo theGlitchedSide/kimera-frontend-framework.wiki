@@ -1,4 +1,13 @@
+[![](https://img.shields.io/badge/::::::WARNING!!::::::-orange.svg)]()
+<br><b>THIS REPOSITORY WILL BE UPDATED TO VERSION 2.8.X IN DAYS...
+PLEASE LEAVE THE MAXIMUM CONTENT POSSIBLE ON YOUR SITES AND DO NOT USE CDNs.
+THANK YOU </b>
 
+<hr>
+
+If you like this project, you would like to click on the ★ above the github page and follow us on the official fanpage: kimera framework
+
+<hr>
 
 &nbsp;
 
@@ -6,49 +15,49 @@
 
 &nbsp;
 
-Kimera 2.7.X is a simple and alternative frontend framework based on css, html5 and native javascript.
+Kimera 2.8.X is a simple and alternative frontend framework based on css, html5 and native javascript.
 
 The aim of this work, shared free under the GNU license, is to generate a ready-to-use development kit for interfaces and designs that are thinked for cross-platform and easy to modding. We invite you to read the API for every detail on the classes and systems of the framework. We invite you to read the API for every detail on the classes and systems of the framework.
 
-It is a product of the "gapkit" project.
+&nbsp;
+&nbsp;
 
+## Why this?
 
 &nbsp;
 
-## What is Gapkit?
+Because it is a fast and solid base on which it is possible to build websites, apps in cordova and capacitor, programs in web coding and probably (it is in test) with electron.
 
-&nbsp;
+Compared to many other projects, all of them are designed from scratch to reach 100, without any real intermediary.
 
-Gapkit is a free and open project, created by Alberto Marà and Shape Group, which seeks to combine all the various aspects of IT development under a single technology (web coding).
+The framework offers several advantages and particularities.
 
-Gapkit is therefore a family of free products that, combined together, can allow you to create with a single ide, a single stylistic theme, and a coordinated system ... programs, apps, sites, management systems, etc.
-
-At present, the design is in progress, of which this framework represents one of the first elements released.
-
-If you like this project, you would like to click on the ★ above this page
-and follow us on the official fanpage: [kimera framework](https://www.facebook.com/KimeraFramework/)
-
-&nbsp;
-
-## Why is it different?
-
-&nbsp;
-
-Compared to many other systems, the framework offers several advantages and particularities.
-We created this list from the most common answers
+We created this list from the most common answers:
 
 - Based on native web languages (html5, css, pure js);
+
 - Compatible with all major browsers node habitat and php habitat;
+
 - Compatible with cordova app;
+
 - Compatible with electron software (under develpment);
+
 - Different viewport type (web \ app \ desktop);
+
 - Advanced outbox (modal and menu) system ;
+
 - Full elastic layout and fit-elements design concept;
+
 - Full percentage grids and directly compatible with native tags (direct layout);
+
 - Cross themifized & flanked to less (or other);
+
 - Integrated dynamic Ui system;
+
 - Integrated loader system (page to page + spinner);
+
 - Integrated custom effector system (click, scroll, elements, other);
+
 - built-in effects (parallax, other);
 
 and...
@@ -68,27 +77,31 @@ Figma or, to understand us, in metro style windows.<br>&nbsp;<br>The logic is: "
 
 - Manages spacing of elements dynamically. there is a space-pxnumber class that manages the inner padding of the traced boxes, also via mediaquery
 
-- it has two grids, one grid in% with direct boxes and no row and the other has a masonry and is vertical.
+- It has three cleaned no rowed grids: a grid in %, the other has a masonry, and verticals grids.
 
-- the grids have a gap attribute and an autoset that manages spaces and centerings automatically
+- the grids have a gap attribute and an autostrech attributes that manages spaces and centerings automatically
 
-- The system already manages scroll and snap scrollable elements, both for apps and for the web, as well as overflow elements between tables that are too large and other such. And ... About scroll manages, with the css, a solution to hide the scroll bars.
+- The system already manages scroll and snap scrollable elements, both for apps and for the web, as well as overflow elements between tables that 
+are too large and other such. And ... About scroll manages, with the css, a solution to hide the scroll bars.
 
 - Manages the smooth on click of the links
 
-- It has a system to superimpose one box on the other with a simple structure and advanced modal systems (here they are called outboxes), their contents, menus etc.
+- It has a system to superimpose one box on the other with a simple structure and advanced modal systems (here they are called outboxes), their 
+contents, menus etc.
 
-- automatically manages youtube, vimeo, instagram videos etc.
+- automatically manages youtube, vimeo, instagram videos etc. (note: now in experimental for upgrading...)
 
 - it has a pre-integrated ui kit stylizable via theme whit datepikers, file and other.
 
-- the theme of ui is perfectly integrated with Less in all its versions. However, less is not mandatory, on the contrary, it is compatible with many compilers. 
+- the theme of ui is in css4-draft and perfectly integrated with compilers, better in Less in all its versions. However, all compiler is not mandatory, on the contrary, it is compatible with many compilers. 
 
 - If you use less, the framework helps you not to commit nonsense about the js versions and its slowdowns.
 
 - it has clickable cards (div on click) based on the link inside them and expandable cards that zoom in full screen
 
 - has an integrated loader page that also acts as a transition between one page and another if you click on any `target = "_ self"` or `target = "_ top"` with editable spinner
+
+- has an experimental upload system integrated
 
 - has a small action and effects manager (small, does not generate particles but manages small things)
 
@@ -98,13 +111,40 @@ Figma or, to understand us, in metro style windows.<br>&nbsp;<br>The logic is: "
 
 &nbsp;
 
+## The future of this project
+
+&nbsp;
+
+
+We are currently carrying out extensive prototyping work. This makes the framework "a gateway" between the old and the new development model.
+
+The current version (2.8.X) aims to fix some bugs and define new UI system blocks and will be developed until its complete stability.
+
+The latest version of these development models will come with the next version (2.9), where new classes and a plugin system will be defined. This ... will also be the latest version available on this space.
+
+In fact we will face a new 3.0 construction concept, with a new name and new design ideas ... but that's another story.
+
+We therefore advise you to keep track of the news on the official page and on this repository until everything is moved and there will be an official version. 
+
+&nbsp;
+
+## Where is the gapkit project?
+
+&nbsp;
+
+Gapkit was a a free and open project which seeks to combine all the various aspects of IT development under a single technology (web coding).
+Currently the project is changing its name and evolving with our own business.
+The same thing is coming to this framework over time. 
+
+Nothing will be left to chance, stay tuned.
+
+&nbsp;
+
 ## How can I start?
 
 &nbsp;
 
-Unfortunately we will have to wait for the next versions to use npm however ...
-
-The whole system are only 2 folders to copy and paste in your root (for example the www) to be linked as any script and css in the head of the document.
+From the 3.0 version to use npm and cli, however, for now... The whole system are only 2 folders to copy and paste in your root (for example the www (or public)) to be linked as any script and css in the head of the document.
 
 To have a more precise guide it is better to follow the steps:
 
@@ -114,7 +154,6 @@ To have a more precise guide it is better to follow the steps:
 - [API :: UI KIT](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-UI-ASSET)
 - [API :: THEME](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/GL-::-THEME)
 
-
 &nbsp;
 
 ## Can I contribute?
@@ -122,3 +161,5 @@ To have a more precise guide it is better to follow the steps:
 &nbsp;
 
 We are thinking about how to raise funds and how we can integrate other developers on these projects ... everything in its time, for now let us feel your support with a like or a star (it means a lot the same)
+
+&nbsp;
