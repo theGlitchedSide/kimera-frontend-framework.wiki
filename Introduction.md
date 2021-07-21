@@ -112,7 +112,7 @@ The current version (2.8.X) aims to fix some bugs and define new UI system block
 
 The latest version of these development models will come with the next version (2.9), where new classes and a plugin system will be defined. This ... will also be the latest version available on this space.
 
-In fact we will face a new 3.0 construction concept, with a new name and new design ideas ... but that's another story.
+In fact we will face a new 3.0 construction concept, with custom tag, new class system and with a new name and new design ideas ... but that's another story.
 
 We therefore advise you to keep track of the news on the official page and on this repository until everything is moved and there will be an official version. 
 
@@ -127,6 +127,8 @@ Currently the project is changing its name and evolving with our own business.
 The same thing is coming to this framework over time. 
 
 Nothing will be left to chance, stay tuned.
+
+[Follow the roadmap of 3.0 project](https://github.com/ShapeGroup/kimera-frontend-framework/projects/1)
 
 &nbsp;
 
