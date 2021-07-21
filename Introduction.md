@@ -32,7 +32,9 @@ Compared to many other projects, all of them are designed from scratch to reach 
 
 The framework offers several advantages and particularities.
 
-We created this list from the most common answers:
+The potential, as a demo, of this project can also be seen in a preview tester at the link: [https://shapegroup.github.io/kimera-tester](https://shapegroup.github.io/kimera-tester) - Remember "it's just a tester, not everything".
+
+and if you want a list of the most common answers:
 
 - Based on clean and pure web languages (html5,css,js);
 - Internal debugging system with suggestions about your mistakes (experimental); 
@@ -99,6 +101,8 @@ contents, menus etc.
 
 - It has an ultra-fast nomenclature syntax: `space-[100-50-20]` ie _padding-[100px desktop, 50 in tablet, 20 on mobile]_ and so are the grids (which are in% or quantity of columns) and the rest
 
+- and more of this... Honestly, try it first :D 
+
 &nbsp;
 
 ## The future of this project
@@ -153,5 +157,7 @@ To have a more precise guide it is better to follow the steps:
 &nbsp;
 
 We are thinking about how to raise funds and how we can integrate other developers on these projects ... everything in its time, for now let us feel your support with a like or a star (it means a lot the same)
+
+Above all, if you can, notify us of any bugs and anomalies in [issue system](https://github.com/ShapeGroup/kimera-frontend-framework/issues)! 
 
 &nbsp;
