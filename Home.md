@@ -7,8 +7,9 @@ THANK YOU </b>
 
 <hr>
 
+If you like this project, you would like to click on the ★ above the github page and follow us on the official fanpage: kimera framework
 
-
+<hr>
 
 [Progress roadmap](https://github.com/ShapeGroup/kimera-frontend-framework/projects)
 
@@ -18,9 +19,9 @@ THANK YOU </b>
 
 &nbsp;
 
-Kimera 2.5.X is a simple and alternative frontend framework based on css, html5 and javascript.
+Kimera 2.8.X is a simple and alternative frontend framework based on css, html5 and javascript.
 
-The aim of this work, shared free under the [GNU license](https://github.com/ShapeGroup/kimera-frontend-framework/blob/master/LICENSE), is to generate a ready-to-use development kit for interfaces and designs that are thinked for cross-platform and easy to modding. We invite you to read the API for every detail on the classes and systems of the framework.
+The goals of this work, shared free under the [GNU license](https://github.com/ShapeGroup/kimera-frontend-framework/blob/master/LICENSE), is to generate a ready-to-use development kit for interfaces and designs that are thinked for cross-platform and easy to modding. We invite you to read the API for every detail on the classes and systems of the framework.
 We invite you to read the API for every detail on the classes and systems of the framework.
 
 &nbsp;
@@ -37,21 +38,22 @@ If you like this project, we would like to have your appreciation: click on the 
 ---
 &nbsp;
 
-### Features
+### Basic Features
 
-- Based on web languages (html5, css, pure js);
-- Compatible with all major browsers and php \ node habitat;
-- Compatible with cordova app (ios under testing);
-- Compatible with electron software (under testing);
-- Different viewport type (web \ app \ desktop);
-- Outbox and modal;
+- Based on clean and pure web languages (html5,css,js);
+- Internal debugging system with suggestions about your mistakes (experimental); 
+- Compatible with all major browsers and php \ node ecosystems;
+- Compatible with cordova app (electron and capacitor is now under testing);
+- Viewport pre-typed (web and app, mobile and not);
+- Customizable modals (we call it outbox);
+- Customizable alert, prompt and confirm;
 - Full elastic layout and fit-elements design concept;
-- Full percentage grids and directly compatible with native tags (direct layout);
-- Cross themifized & flanked to less;
+- Different types of grids;
+- Cross themifized & flanked to less and other compilers;
 - Integrated dynamic Ui system;
-- Integrated loader system (page to page);
-- Integrated custom effector system (click, scroll, elements, other);
+- Integrated preloader and loader system (page to page);
 - built-in effects (parallax, other);
+- Integrated custom effector system (click, scroll, elements, other);
 - and more...
 
 
