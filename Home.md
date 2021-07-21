@@ -15,7 +15,7 @@ If you like this project, you would like to click on the ★ above the github pa
 
 ![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/khead.jpg)
 
-# WELCOME TO KIMERA V.2.7.X
+# WELCOME TO KIMERA V.2.8.X
 
 &nbsp;
 
@@ -48,13 +48,13 @@ If you like this project, we would like to have your appreciation: click on the 
 - Customizable modals (we call it outbox);
 - Customizable alert, prompt and confirm;
 - Full elastic layout and fit-elements design concept;
-- Different types of grids;
-- Cross themifized & flanked to less and other compilers;
+- Different types of assets preset, grids, snaps sliders and other..
+- Cross themifized in css4-draft & flanked to less and other compilers;
 - Integrated dynamic Ui system;
 - Integrated preloader and loader system (page to page);
 - built-in effects (parallax, other);
 - Integrated custom effector system (click, scroll, elements, other);
-- and more...
+- [and more](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/Introduction#why-this)...
 
 
 &nbsp;
