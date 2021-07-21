@@ -27,7 +27,6 @@ If you like this project, we would like to have your appreciation: <b>click on t
 
 [ [DEPLOY](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed) | [RELEASE](https://github.com/ShapeGroup/kimera-frontend-framework/tags) | [INSTALL](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL) | [VIEWPORT](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWS-TYPE) | [CLASSES](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES) | [UI ASSET](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-UI-ASSET) | [EFFECTOR](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-EFFECTOR) | [THEME DEV](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/GL-::-THEME) | [BLUEPRINT](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/blueprint) ]
 
-
 &nbsp;
 ---
 &nbsp;
@@ -42,7 +41,7 @@ If you like this project, we would like to have your appreciation: <b>click on t
 - Customizable modals (we call it outbox);
 - Customizable alert, prompt and confirm;
 - Full elastic layout and fit-elements design concept;
-- Different types of assets preset, grids, snaps sliders and other..
+- Different types of assets preset, grids, snaps sliders, drag & drops, and other..
 - Cross themifized in css4-draft & flanked to less and other compilers;
 - Integrated dynamic Ui system;
 - Integrated preloader and loader system (page to page);
@@ -53,19 +52,30 @@ If you like this project, we would like to have your appreciation: <b>click on t
 
 &nbsp;
 ---
-
-
 &nbsp;
-
-![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/testerline.jpg)
-
----
-
 
 Dev compatibility:
 
-[![style: styled-components](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/testericon.angular.jpg)](https://angular.io/)  [![style: styled-components](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/testericon.cordova.jpg)](https://cordova.apache.org/)  [![style: styled-components](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/testericon.css3.jpg)](https://developer.mozilla.org/en-US/docs/Web/CSS)  [![style: styled-components](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/testericon.electron.jpg)](https://electronjs.org/)  [![style: styled-components](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/testericon.html5.jpg)](https://developer.mozilla.org/en-US/docs/Web/HTML)  [![style: styled-components](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/testericon.includer.jpg)](https://github.com/ShapeGroup)  [![style: styled-components](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/testericon.jquery.jpg)](https://jquery.com/)  [![style: styled-components](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/testericon.nodejs.jpg)](https://nodejs.org/)  [![style: styled-components](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/testericon.php.jpg)](http://www.wampserver.com)  [![style: styled-components](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/testericon.purejs.jpg)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)  [![style: styled-components](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/testericon.react.jpg)](https://reactjs.org/)  [![style: styled-components](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/testericon.rora.jpg)](https://github.com/ShapeGroup/rora-js)
-
+[![](https://img.shields.io/badge/OPENCODE-lavender.svg)]()
+[![](https://img.shields.io/badge/CSS4_DRAFT-lavender.svg)]()
+[![](https://img.shields.io/badge/HTML5-lavender.svg)]()
+[![](https://img.shields.io/badge/THEMIFIZED-lavender.svg)]()
+[![](https://img.shields.io/badge/DEBUGGABLE-lavender.svg)]()
+[![](https://img.shields.io/badge/CROSS_ECOSYSTEMS-lavender.svg)]()
+<br>
+[![](https://img.shields.io/badge/Mozilla_Browsers-✓-springgreen.svg)]()
+[![](https://img.shields.io/badge/Microsoft_Browsers-✓-springgreen.svg)]()
+[![](https://img.shields.io/badge/Apple_Ios_Browsers-✓-springgreen.svg)]()
+[![](https://img.shields.io/badge/Google_Browser-✓-springgreen.svg)]()
+[![](https://img.shields.io/badge/Opera_Browsers-⚠_no_opera_mini-orange.svg)]()
+[![](https://img.shields.io/badge/Static_Web_ecosystem-✓-springgreen.svg)]()
+[![](https://img.shields.io/badge/Node_Web_ecosystem-✓-springgreen.svg)]()
+[![](https://img.shields.io/badge/Php_Web_ecosystem-✓-springgreen.svg)]()
+[![](https://img.shields.io/badge/Cordova_ecosystem-✓-springgreen.svg)]()
+[![](https://img.shields.io/badge/Capacitor_ecosystem-under_testing-aqua.svg)]()
+[![](https://img.shields.io/badge/Elector_ecosystem-under_testing-aqua.svg)]()
+[![](https://img.shields.io/badge/React_ecosystem-no_tested-gray.svg)]()
+[![](https://img.shields.io/badge/Angular_ecosystem-no_tested-gray.svg)]()
 
 ---
 
