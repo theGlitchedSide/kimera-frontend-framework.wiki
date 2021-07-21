@@ -150,6 +150,10 @@ To have a more precise guide it is better to follow the steps:
 - [API :: UI KIT](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-UI-ASSET)
 - [API :: THEME](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/GL-::-THEME)
 
+If you come from an old version you will find here the news
+
+- [What's new](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/What's-New)
+
 &nbsp;
 
 ## Can I contribute?
