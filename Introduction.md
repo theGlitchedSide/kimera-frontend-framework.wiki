@@ -34,31 +34,21 @@ The framework offers several advantages and particularities.
 
 We created this list from the most common answers:
 
-- Based on native web languages (html5, css, pure js);
-
-- Compatible with all major browsers node habitat and php habitat;
-
-- Compatible with cordova app;
-
-- Compatible with electron software (under develpment);
-
-- Different viewport type (web \ app \ desktop);
-
-- Advanced outbox (modal and menu) system ;
-
+- Based on clean and pure web languages (html5,css,js);
+- Internal debugging system with suggestions about your mistakes (experimental); 
+- Compatible with all major browsers and php \ node ecosystems;
+- Compatible with cordova app (electron and capacitor is now under testing);
+- Viewport pre-typed (web and app, mobile and not);
+- Customizable modals (we call it outbox);
+- Customizable alert, prompt and confirm;
 - Full elastic layout and fit-elements design concept;
-
-- Full percentage grids and directly compatible with native tags (direct layout);
-
-- Cross themifized & flanked to less (or other);
-
+- Different types of grids;
+- Cross themifized & flanked to less and other compilers;
 - Integrated dynamic Ui system;
-
-- Integrated loader system (page to page + spinner);
-
-- Integrated custom effector system (click, scroll, elements, other);
-
+- Integrated preloader and loader system (page to page);
 - built-in effects (parallax, other);
+- Integrated custom effector system (click, scroll, elements, other);
+- and more...
 
 and...
 
