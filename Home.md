@@ -5,8 +5,6 @@
 PLEASE LEAVE THE MAXIMUM CONTENT POSSIBLE ON YOUR SITES AND DO NOT USE CDNs.
 THANK YOU </b>
 
-[Progress roadmap](https://github.com/ShapeGroup/kimera-frontend-framework/projects)
-
 ![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/khead.jpg)
 
 # WELCOME TO KIMERA V.2.8.X
@@ -22,10 +20,11 @@ We invite you to read the API for every detail on the classes and systems of the
 
 If you like this project, we would like to have your appreciation: <b>click on the ★ above this page and follow us on the official fanpage: [kimera framework](https://www.facebook.com/KimeraFramework/)</b>
 
-
+&nbsp;
+---
 &nbsp;
 
-[ [DEPLOY](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed) | [RELEASE](https://github.com/ShapeGroup/kimera-frontend-framework/tags) | [INSTALL](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL) | [VIEWPORT](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWS-TYPE) | [CLASSES](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES) | [UI ASSET](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-UI-ASSET) | [EFFECTOR](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-EFFECTOR) | [THEME DEV](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/GL-::-THEME) | [BLUEPRINT](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/blueprint) ]
+[WIKI](https://github.com/ShapeGroup/kimera-frontend-framework/wiki) | [DEPLOY](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed) | [RELEASE](https://github.com/ShapeGroup/kimera-frontend-framework/tags) | [INSTALL](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL) | [VIEWPORT](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWS-TYPE) | [CLASSES](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES) | [UI ASSET](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-UI-ASSET) | [EFFECTOR](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-EFFECTOR) | [THEME DEV](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/GL-::-THEME) | [BLUEPRINT](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/blueprint) | [ROADMAP](https://github.com/ShapeGroup/kimera-frontend-framework/projects) | [DEMO/TESTER](https://shapegroup.github.io/kimera-tester/)
 
 &nbsp;
 ---
