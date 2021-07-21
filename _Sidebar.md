@@ -1,5 +1,7 @@
 [Home](https://github.com/ShapeGroup/kimera-frontend-framework/wiki)<br>
 [Introduction](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/Introduction)<br>
+[What's new](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/Wathsnew)<br>
+
 ___
 How to:<br>
 &nbsp;&nbsp;[API :: INSTALL](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL)<br>
