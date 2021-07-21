@@ -44,7 +44,7 @@ and if you want a list of the most common answers:
 - Customizable modals (we call it outbox);
 - Customizable alert, prompt and confirm;
 - Full elastic layout and fit-elements design concept;
-- Different types of assets preset, grids, snaps sliders and other..
+- Different types of assets preset, grids, snaps sliders, drag & drops, and other..
 - Cross themifized in css4-draft & flanked to less and other compilers;
 - Integrated dynamic Ui system;
 - Integrated preloader and loader system (page to page);
