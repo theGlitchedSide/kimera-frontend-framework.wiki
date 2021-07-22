@@ -678,6 +678,7 @@ it is possible to scroll the elements automatically after N milliseconds using t
 ### ░░ .float-
 
 Basically floating manager.
+[[✱ see more on tester](https://shapegroup.github.io/kimera-tester/positions.html)]
 
 ```
 
@@ -701,6 +702,7 @@ Basically floating manager.
 
 ### ░░ .absolute- and fixed-
 Simple way for position of element respect his father if absolute, and into page if fixed.
+[[✱ see more on tester](https://shapegroup.github.io/kimera-tester/positions.html)]
 
 ```
 
