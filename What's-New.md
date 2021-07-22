@@ -125,7 +125,7 @@ Limit: It's not real browser module, it's a js function.
      - twitch: not supported
      - twitter: not supported
 
-
+- Improved of css quality
 - class "autoset", is now "autostretch"
 - br and hr make newline into layout core and flex system
 - figure is now autocrop
@@ -162,11 +162,14 @@ Limit:
 - fixed:  interpretation of links (to tags) if in a text (inline / baseline) or outside a text (partial element block)
 - changed: "period, textgroup" are deprecated, class is moved to direct article tag inside theme whit smooted and elastic font system. From now on, article will take the place, directly, of all the properties of the textgroup class
 - improved: small fixing and changes to css reset and tag formats
-- tt, big, font and time tag  is removed for low compatibility
+- changed: tt, big, font and time tag  is removed for low compatibility
 - improved: correct image and picture alignment on article
 - fixed: scroll-x not recognized
+- fixed: Snaps with lock generates an error that blocks the drag action as well as the view
 
 - fixed/changed: button-range not working on outboxes
 - fixed/changed: button-time no drag correctly
 - fixed: snap error with only one element
 - fixed: Neasted absolute position Vs auto relative in js
+
+- fixed/improved: Apple system Vs Snap centering
