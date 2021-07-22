@@ -316,7 +316,7 @@ ui.warning({
 
 &nbsp;
 
-### ░░  popover
+### ░░  popover (tooltips)
 
 Simple hover/click customizable tooltips [[✱ see it on tester](https://shapegroup.github.io/kimera-tester/tooltips.html)]<br>
 Up, left,right,down is the, oblivius, variants.
@@ -413,7 +413,7 @@ Layout exemple for direct tag mode:
 
 ```
 
-_NOTE: **".autoheight"** class is deprecated;_
+_NOTE: autoheight class is deprecated;_
 
 
 #### **grid-y**
@@ -512,9 +512,7 @@ forcedmaxheight forces min, max and height to 100%;
 
 
 ### ░░ .space- and pad-
-
-Create a basically inner padding via media-query (only number 05,10,15... to 100).
-
+Create a basically inner padding via media-query (only number 05,10,15... to 100), [[✱ see on tester](https://shapegroup.github.io/kimera-tester/spaces.html)].
 In proportional percentage:
 ```
 
@@ -562,8 +560,7 @@ in some cases space and grid squabbles. It is advisable to know that space has, 
 &nbsp;
 
 ### ░░ .scroll- & hide-bar-
-
-Create a scrollable elements.
+Create a scrollable elements [✱ see on tester](https://shapegroup.github.io/kimera-tester/tester.scrollers.html).
 Via mouse scroll these elements are self-managed for the horizontal scroll. When a box has scroll-x and scroll with the wheel, the framework will invert the mouse axis by scrolling horizontally as if it were vertical.
 
 ```
@@ -599,39 +596,47 @@ Via mouse scroll these elements are self-managed for the horizontal scroll. When
 &nbsp;
 
 ### ░░ .snap-
-Another method for scrolling content is the snap.<br>
+Another method for scrolling content is the snap [[✱ see more on tester](https://shapegroup.github.io/kimera-tester/snaps.html)].<br>
 Taken from the concept of the mode-app, these elements have everything you need to create a basic carousel, a google-style link list or any other system with draggable slide content.<br>
 <br>
 Snap-x and snap-y uses the same system that you can see in the galleries of many apps. All drag of the first element shakes the second one by its side and so on ... creating a chain of self-centering boxes.
 <br><br>
-Since 2.7 the system has been significantly enhanced and made more stable. Its new structure:
+
+Its new structure:
 
 ```
 
-    <div class="snap-x mask" style="height:xxxpx;"> // tips: remove mask class to create overflow slide
+<div class="snap-x">
 
-        <div class="snaplabels-top">
-            <a class="active">label-01</a>
-            <a>label-02</a>
-            <a>label-03</a>
-            <a>label-04</a>
-        </div>
+    <span class="snaplabels">
 
-        <div class="snaptype-wide">
-            <div class="snaps">
+        <span>[caption or title 01]</span>
+        ...
 
-                <div> ...contents... </div>
-                <div> ...contents... </div>
-                <div class="lock"> ...contents... </div>
-                <div class="lock"> ...contents... </div>
+    </span>
 
+    <div class="snaptype-wide"> //or block
+        <div class="snaps">
+
+            <div>
+               ...contents page 01
             </div>
+            
+            ...
+
+            <div class="lock">
+                    ...lock contents
+            </div>
+
         </div>
-
-        <div class="steps"></div> // optional
-        <div class="dots"></div> // optional
-
     </div>
+
+    <span class="dots"></span>
+
+    <a class="prev"><b> <- </b></a>
+    <a class="next"><b> -> </b></a>
+
+</div>
 
 ```
 
@@ -658,34 +663,33 @@ Dragging the cells corresponds to the sliding of each element in snaplabels but,
 it is possible to scroll the elements automatically after N milliseconds using the attribute class autosnap-[N]
 
 
-
 ```
 
  <div class="snap-x autosnap-[3000]"> ... </div>
 
 ```
 
-
 &nbsp;
 
 ---
 
 &nbsp;
 
-### ░░ .float- & .clear-fix
+### ░░ .float-
+
 Basically floating manager.
 
 ```
 
-    <div class="float-left">
-        ...
-    </div>
+    <div class="float-group">
+        <div class="float-left">
+            ...
+        </div>
 
-    <div class="float-right">
-        ...
+        <div class="float-right">
+            ...
+        </div>
     </div>
-
-    <div class="clear-fix"></div>
 
 ```
 &nbsp;
@@ -695,12 +699,12 @@ Basically floating manager.
 &nbsp;
 
 
-### ░░ .absolute-
-Simple way for position of element respect his father.
+### ░░ .absolute- and fixed-
+Simple way for position of element respect his father if absolute, and into page if fixed.
 
 ```
 
-    <div //if it isn't relative, it becomes after a check via js>
+    <div //in absolute, if it isn't relative, it becomes after a check via js>
 
         <div class="absolute-left"> ... </div>
         <div class="absolute-top"> ... </div>
