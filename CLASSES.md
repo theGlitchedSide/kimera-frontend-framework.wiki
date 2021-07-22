@@ -136,7 +136,7 @@ _Note:_
 
 ### ░░ .lazy & loader
 
-If the standard loader loads the basics of the document while keeping it hidden, the [[lazyload](https://shapegroup.github.io/kimera-tester/loader.html)] load and import all other parts of dom. That's not only acts as a magic cloth as things load (see images and videos) but can also load txt, html and more elements within the page.
+If the standard loader loads the basics of the document while keeping it hidden, the [[✱ lazyload](https://shapegroup.github.io/kimera-tester/loader.html)] load and import all other parts of dom. That's not only acts as a magic cloth as things load (see images and videos) but can also load txt, html and more elements within the page.
 
 Here's how to include a small file or data inside your page (with this same system we loaded the side menus and some small non-SEO clutter on this page) :
 
@@ -175,7 +175,7 @@ other exemple:
 
 &nbsp;
 
-### ░░  outbox type
+### ░░  outbox type (modal)
 The outboxes are pop-up panels, which can contain information, structures, menus and modal, applicable to the document.
 
 They are placed as last after the viewports and recalled via a link from the special target.
@@ -234,6 +234,84 @@ as it is easy to notice, the autboxes have a direction:
 - "outbox" is basically the overlay panel;<br />
 - "side-" is the modal that appears;<br />
 - the contents (any) were placed inside.
+
+
+---
+
+&nbsp;
+
+### ░░  dialog type (modal)
+
+Dialogs are native browser popups and html tags.
+Not being able to access the native or have a good backward compatibility for the tag, the only real solution was to create a specially designed function.
+
+In all, there are three methods: alert, prompt, confirm [[✱ see it on tester](https://shapegroup.github.io/kimera-tester/dialog.html)]
+
+The technique is always the same and consists of a start function with options and a simple return callback: 
+
+
+```
+ui.warning( null || optionobject, callback => { console.log("result is ", callback) })
+```
+
+To be more specific, therefore, there is a "warning" function within the framework that emulates, almost in all, the original versions.
+> Note: The system has been designed in such a way that if you tried to clear the warning panel, it would forcefully reappear. 
+See it into details:
+
+```
+ui.warning({
+
+    type:'alert',
+    content:'Hello dev!'
+
+}, result => {
+
+    console.log(result);
+
+    //continue/do...
+
+})
+```
+
+```
+ui.warning({
+
+   type:'confirm',
+   content:'Hello dev!',
+   accept:'yes',
+   decline:'no'
+
+}, result => {
+
+    console.log(result);
+
+    //continue/do...
+
+})
+
+```
+
+```
+ui.warning({
+
+   type:'prompt',
+   content:'Hello dev!',
+   placeholder:'write your test data here',
+   accept:'YES, I UNDERSTEND',
+   decline:'NO, DECLINE' 
+
+}, result => {
+
+    console.log(result);
+
+    if (!result) //continue/do for decline...
+    else         //continue/do for accept...
+
+})
+
+```
+
+
 
 &nbsp;
 
