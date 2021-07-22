@@ -185,49 +185,37 @@ first we set the meta-viewport:
 "target-densitydpi=150" It's a useful parameter for targeting dimensions if you use the framework for app development.
 If you don't set it you may see the textual and design elements very small. A common PC screen on which you will probably build your app has about 72/150 ppi so set something similar for the app too.
 
+<br>
 
-<br/><br/>
-░░ **via php using less php for theme** - [[ download less php ](http://leafo.net/lessphp/)]
+#### ░░ set all via standard html
 
+At this moment the installation of the framework does not require command lines.
+The basic style, from version 2.8, is provided directly in css-4-draft.
+
+However, even in this case, compilers such as [less](http://lesscss.org/), [sass](https://sass-lang.com/) (or other) can still be used. 
 
 ```
 <head>
-
-  <?
-
-	//less css compiler > https://git.io/Jv9ud
-
-	$lesspath = "/yourlibspath/lessc.inc.php";
-  	$inputFile =  "/k-theme/theme.less";
-  	$outputFile =  "/k-theme/theme.css";
-
-        require_once $lesspath;
-        $less = new lessc;
-        $less->setFormatter("compressed");
-        $less->compileFile($inputFile,$outputFile);
-
-  ?>
 
   <!-- K core :: wiki > https://git.io/Jv9u1 -->
   <link rel="stylesheet" href="./k-core/core.row.css"> <!-- or cdn -->
   <script type="text/javascript" src="./k-core/core.row.js"></script> <!-- or cdn -->
 
-  <!-- K theme :: core styling override -->
+  <!-- K theme :: core overriding n styling -->
   <link rel="stylesheet" href="./k-theme/theme.css"> 
 
-
 </head>
+
 ```
-> Tips: _be careful if you don't use php short tags ... use `<?php ...?>`_<br>
-> Tips: _if you use worpress use `get_parent_theme_file_path()."mypath"`_<br>
-> Tips: _remember that it is not mandatory to put the framework on www_<br>
-&nbsp;<br>
-> Note: _LESS is not mandatory. Only the basic theme is structured with less but you can use any compiler. <br >
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The basic theme is designed to be as compatible as possible with sass or others._
+> [Less tips](http://lesscss.org/usage/#command-line-usage-installing-for-node-development) from Node<br>
+> commandline: _npm install -g less_<br>
+> commandline: _lessc ./www/k-theme/theme.less ./www/k-theme/theme.css_<br>
+
+> cli & tips for [sass](https://stackoverflow.com/questions/8980398/sass-watch-with-automatic-minify).
 
 
 <br/><br/>
-░░ **via html standard using less js for theme**
+#### ░░ set all via standard using less js for theme
 
 ```
 <head>
@@ -261,16 +249,28 @@ Done.
 
 > *note: _the client-side version determines a probable flicker and delay of the framework loader. Using such client-side resources is highly discouraged!_
 
-
 <br/><br/>
-░░ **via nodejs and less npm** - [[less official doc](http://lesscss.org/)]
 
-Currently the framework is not installable from npm (to tell the truth, it is not even necessary because it is enough to copy it inside the root and / or link it in the head of the doc)
+#### ░░ set all via php using less php for theme - [[ download less php ](http://leafo.net/lessphp/)]
 
-However it is possible to use it whit [Less from Node](http://lesscss.org/usage/#command-line-usage-installing-for-node-development). 
 
 ```
 <head>
+
+  <?
+
+	//less css compiler > https://git.io/Jv9ud
+
+	$lesspath = "/yourlibspath/lessc.inc.php";
+  	$inputFile =  "/k-theme/theme.less";
+  	$outputFile =  "/k-theme/theme.css";
+
+        require_once $lesspath;
+        $less = new lessc;
+        $less->setFormatter("compressed");
+        $less->compileFile($inputFile,$outputFile);
+
+  ?>
 
   <!-- K core :: wiki > https://git.io/Jv9u1 -->
   <link rel="stylesheet" href="./k-core/core.row.css"> <!-- or cdn -->
@@ -279,27 +279,28 @@ However it is possible to use it whit [Less from Node](http://lesscss.org/usage/
   <!-- K theme :: core styling override -->
   <link rel="stylesheet" href="./k-theme/theme.css"> 
 
-</head>
-
-```
-> Tips-commandline: _npm install -g less_<br />
-> Tips-commandline: _lessc ./www/k-theme/theme.less ./www/k-theme/theme.css_
-
-
-
-<br/><br/>
-░░ **via electron** Undertesting
-
-```
-
-<head>
-
-  Coming soon!
 
 </head>
 ```
+> Tips: _be careful if you don't use php short tags ... use `<?php ...?>`_<br>
+> Tips: _if you use worpress use `get_parent_theme_file_path()."mypath"`_<br>
+> Tips: _remember that it is not mandatory to put the framework on www_<br>
 
-&nbsp;
+<br><br>
+
+#### ░░ And sass??
+
+Sass is supported by the theme but the core does not do any checks on it. We still recommend less.<br>
+There is not much difference, in the practical introduction, between less and sass.<br>
+We give you, for now, some references<br><br>
+
+Sass in js [here](https://sass-lang.com/installDownload)<br>
+Download Sass in php [here](https://scssphp.github.io/scssphp/)
+
+Remember: Sass is supported by the theme but the core does not do any checks on it. We still recommend simple css4 for now.
+
+<br><br>
+
 
 ***
 
