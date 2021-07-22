@@ -6,12 +6,12 @@ Before all:<br>
 
 ___
 How to:<br>
-&nbsp;&nbsp;[- INSTALL](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL)<br>
-&nbsp;&nbsp;[- VIEWS TYPES](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWS-TYPE)<br>
-&nbsp;&nbsp;[- CLASSES](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES)<br>
-&nbsp;&nbsp;[- UI ASSET](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-UI-ASSET)<br>
-&nbsp;&nbsp;[- EFFECTOR](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-EFFECTOR)<br>
-&nbsp;&nbsp;[- THEME](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/GL-::-THEME)<br>
+&nbsp;&nbsp;[- INSTALL](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/INSTALL)<br>
+&nbsp;&nbsp;[- VIEWS TYPES](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/VIEWS)<br>
+&nbsp;&nbsp;[- CLASSES](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/CLASSES)<br>
+&nbsp;&nbsp;[- UI ASSET](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/UI-ASSET)<br>
+&nbsp;&nbsp;[- EFFECTOR](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/EFFECTOR)<br>
+&nbsp;&nbsp;[- THEME](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/THEME)<br>
 ____
 addons:<br>
 &nbsp;&nbsp;[- Form validator model](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/%5B-ADD-ON-%5D-form-validator)
