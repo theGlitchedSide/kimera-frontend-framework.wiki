@@ -76,7 +76,7 @@ In this example we can better understand their phrasing:  [[✱ Wide&Parts](http
 
 Since version 2.7 it has replaced the viewport-x class with a new mechanism to the advantage of stability and portability between the various types of devices (web, android, apple, other).
 
-The topic was discussed in this section: [[✱ Viewport](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWPORTS)]
+The topic was discussed in this section: [[✱ Viewport](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/VIEWS)]
 
 
 &nbsp;
@@ -128,7 +128,25 @@ Into config.xml : `<preference name="BackgroundColor" value="#YOURCOLORPAGE&LOAD
 _Note:_
 > from v 2.5.3-5 ajaxstatus check is deprecated
 
+&nbsp;
 
+---
+
+&nbsp;
+
+### ░░ .lazy & loader
+
+If the standard loader loads the basics of the document while keeping it hidden, the [[lazyload](https://shapegroup.github.io/kimera-tester/loader.html)] load and import all other parts of dom. That's not only acts as a magic cloth as things load (see images and videos) but can also load txt, html and more elements within the page.
+
+Here's how to include a small file or data inside your page (with this same system we loaded the side menus and some small non-SEO clutter on this page) :
+
+```
+   <div class="lazy"><div data-src="./my-sub-element-of-page.html"></div></div>
+```
+
+To keep in mind: being a system designed for the document it is valid for small things but it is absolutely not to be compared to an include php side or a server side includeer.
+
+The lazy loading system is used in many cases... but the logic is in any case the same.
 
 &nbsp;
 
