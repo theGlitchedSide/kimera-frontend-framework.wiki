@@ -51,7 +51,7 @@ Limit: retrive start data // is it possibile?  Currently NO.<br>
 
 - custom confirm, prompt and alert via outbox design. On next can make a scriptable fake dialog inline of outbox panels style
 
-Limit: It's not real js module
+Limit: It's not real browser module, it's a js function.
 
 **➜ Paginantion preset**
 
