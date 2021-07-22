@@ -1221,48 +1221,15 @@ A little extra:
 
 ### ░░ .text-group & .period _(a text periods or text elements group)_
 
-> In the html there is a "p" (paragraph) but there is no "period" or a "group for text". Article and span are the only alternatives provided by the native code and, unfortunately, are extremely linked to layouts. What to do then? "let's create text groups!"
+> THIS SECTION IS DEPRECATED FROM 2.8.X<br>
+> ACUALLY textgroup CLASS IS ONLY EXTRA INTO THEME.CSS
 
-Period and text-group are equivalent. 2 names to do the same thing (choose yourself). They create a space and all sub-elements will follow text formatting.
+<s>In the html there is a "p" (paragraph) but there is no "period" or a "group for text". Article and span are the only alternatives provided by the native code and, unfortunately, are extremely linked to layouts. What to do then? "let's create text groups!"</s>
+<s>Period and text-group are equivalent. 2 names to do the same thing (choose yourself). They create a space and all sub-elements will follow text formatting.</s>
+<s><i>Be careful! To be clearer: text is managed by text groups or periods. Put a "ul" in a group it means to create a bullet point, put it out it means a block list, it's a layout!</i></s>
 
-_Be careful! To be clearer: text is managed by text groups or periods. Put a "ul" in a group it means to create a bullet point, put it out it means a block list, it's a layout!_
+`<article class="text-group><div class="period"><header><h1>LOREM</h1></header><p>....<p><p>....</p></div><div class="period"><img src="url" alt="" /><p>....</p></div> ... and other...</article>`
 
-```
-
-    <article class="text-group>
-
-        <div class="period"> // now this is a text perdiod and him whit children have a margin e css text format...
-
-           <header>
-               <h1>LOREM</h1>
-           </header>
-
-           <p>
-               Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sagittis lacus at vestibulum auctor.
-           <p>
-
-           <p>
-               Etiam sit amet faucibus massa. Sed eleifend eget nunc lobortis ullamcorper. <br />
-               Mauris ut ullamcorper arcu. Curabitur imperdiet varius lectus, quis sodales massa fermentum et. Integer laoreet bibendum turpis eu ultricies. Nam at eros sed metus finibus finibus. Proin commodo sem sit amet nisl fermentum, id semper mi blandit.
-           </p>
-
-        </div>
-
-        <div class="period">
-
-           <img src="url" alt="" />
-
-           <p>
-               In vitae imperdiet magna, vel consequat ipsum. Pellentesque dignissim est in suscipit lobortis. Aenean nisl turpis, tempus ut ante vitae, placerat faucibus nunc. Cras viverra libero id purus rhoncus placerat.
-           </p>
-
-         </div>
-
-        ... and other...
-
-    </article>
-
-```
 
 &nbsp;
 
