@@ -1246,57 +1246,72 @@ hide/show image elements via media-query.
 
 &nbsp;
 
-### ░░ video type \ .player \ .background \ .backscreen
-Classes dedicated to video type this css ratio options.
+### ░░ videobox
+Different types of classes dedicated to video type this css ratio options.
+You can see more pratical exemple on: [[✱ TEST OF HTML VIDEOS](https://shapegroup.github.io/kimera-tester/video.html)]
 
-Compatibility: local video; youtube video; vimeo video;
+all ratio types in framework: [1:2],[1:1],[2:1],[21:9],[16:9],[9:16],[8:5],[3:2],[4:3]
 
-standard player:
+**standard html player**
+```
+<video playsinline="" muted="true" controls="true" type="video/mp4" src="https://shapegroup.github.io/kimera-tester/resources/media/exemple.mp4" poster="./resources/media/exemple.jpg"></video>
 ```
 
-    <div class="ratio-wide">
-      <video  class="player"
-             autoplay loop muted
-             src="url" >
+**customizable player:**
+```
+<div class="videobox-[custom] ratio-[16:9]">
 
-         <a href="gotovideourl" target="_blank">
-             <img src="url" alt="update your browser!" />
-         </a>
+    <video playsinline muted type="video/mp4" src="..." poster="..."></video>
 
-      </video>
+    <div class="display">
+
+        <div><p> Video Title </p></div>
+
+        <div>
+            <span class="maximized [status-off]"></span>
+            <span class="cinema [status-off]"></span>
+            <span class="loop [status-off]"></span>
+            <span class="play [status-off]"></span>
+            <span class="timeline">
+                <div class="progress-[00]"><!--buffer--></div>
+                <div class="progress-[00]"><!--loaded--></div>
+            </span>
+            <div class="duration">
+                <p>00:00:00 / 00:00:00</p>
+            </div>
+            <span class="volume [status-50] [status-off]"><div class="progress-[100]"></div></span>
+        </div>
+
     </div>
 
-    ratio types:
-    -wide; -crt; -dsrl; -square;
-
+</div>
 ```
 
-background -> create a videobackground of div
-
+**background** -> create a videobackground of div
+```
+<div class="videobox-[background]">
+    <video preload playsinline autoplay muted loop type="video/mp4" src="..." poster="..."></video>
+</div>
 ```
 
-    <video  class="background"
-            src="url"
-            poster="url">
-
-        <img src="url" alt="url of aternative background image" />
-
-    </video>
-
+**backscreen** -> create a fullscreen page video
+```
+<div class="videobox-[backscreen]">
+    <video preload playsinline autoplay muted loop type="video/mp4" src="..." poster="..."></video>
+</div>
 ```
 
-backscreen -> create a fullscreen page video
-
+**social** -> an experimental a rapid way for include open social video (for mode exemple see the tester)
 ```
+<div class="videobox-[social] ratio-[16:9]">
+   <video src="...."></video>
+</div>
 
-    <video  class="backscreen"
-            src="url"
-            poster="url">
-
-        <img src="url" alt="url of aternative background image" />
-
-    </video>
-
+types of url accepted:
+- https://www.youtube.com/watch?v=NVb5GV6lntU
+- https://www.facebook.com/KimeraFramework/videos/2818375501782136
+- https://instagram.com/p/vNquyLpjaZ/
+- https://vimeo.com/169320822
 ```
 
 &nbsp;
