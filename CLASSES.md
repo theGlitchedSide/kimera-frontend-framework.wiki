@@ -235,6 +235,7 @@ as it is easy to notice, the autboxes have a direction:
 - "side-" is the modal that appears;<br />
 - the contents (any) were placed inside.
 
+&nbsp;
 
 ---
 
@@ -288,7 +289,6 @@ ui.warning({
     //continue/do...
 
 })
-
 ```
 
 ```
@@ -308,10 +308,36 @@ ui.warning({
     else         //continue/do for accept...
 
 })
-
 ```
 
+&nbsp;
 
+---
+
+&nbsp;
+
+### ░░  popover
+
+Simple hover/click customizable tooltips [[✱ see it on tester](https://shapegroup.github.io/kimera-tester/tooltips.html)]<br>
+Up, left,right,down is the, oblivius, variants.
+
+```
+<p>
+    .... <span class="popover-up" data-text="amet"> <i>this is a hover popover into text :D</i> </span> ....
+</p>
+```
+
+```
+<span class="popover-up">
+    <div>
+        <p>
+            This is a click and complex popover exemple
+            <a href="#">content</a>
+        </p>
+    </div>
+    <p>CLICK ME! THIS IS MY POP!</p>
+</span>
+```
 
 &nbsp;
 
