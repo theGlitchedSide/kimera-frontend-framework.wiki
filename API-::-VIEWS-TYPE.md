@@ -1,30 +1,18 @@
-***
-
-&nbsp;
-
-![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/smallban.views.jpg)
-
-
-<hr>
 
 [![](https://img.shields.io/badge/::::::WARNING!!::::::-orange.svg)]()
 <br><b>THIS REPOSITORY WILL BE UPDATED TO VERSION 2.8.X IN DAYS...
 PLEASE LEAVE THE MAXIMUM CONTENT POSSIBLE ON YOUR SITES AND DO NOT USE CDNs.
 THANK YOU </b>
 
-<hr>
-
-# API - VIEWPORTS MODELS
-
-**set the type of design you needed.**
-
-![](https://placehold.it/15/daa235/000000?text=+) `/!\ some link of the reference may not work. JsFiddle Playground is under costruciton ... be patient.`<br/>
-
-
+---
 
 &nbsp;
 
-___
+![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/smallban.views.jpg)
+
+&nbsp;
+
+---
 
 &nbsp;
 
@@ -67,7 +55,7 @@ The mode-web is born for the direct use of the _**vertical scroll**_ and conside
 
 ```
 
-The case of _**horizontal scrollers**_ is different. Although they are not actually native to the system, it is possible to construct them with slightly different structures ... of which we could advise:
+The case of _**horizontal scrollers[*](https://shapegroup.github.io/kimera-tester/tester.scrollers.webx.html)**_ is different. Although they are not actually native to the system, it is possible to construct them with slightly different structures ... of which we could advise:
 
 ```
 
@@ -83,16 +71,19 @@ The case of _**horizontal scrollers**_ is different. Although they are not actua
 
     <body class="mode-web scroll-x">
 
-        <span> .... </span>
-        <span> .... </span>
-        <span> .... </span>
+        <div> 100vw constents.... </div>
+        <div> 100vw constents.... </div>
+        <div> 100vw constents.... </div>
+
+
+        <span> contents.... </span>
+        <span> contents.... </span>
+        <span> contents.... </span>
 
         .... 
 
         // fixed position menu (it's an idea)
-
         // other outbox and modal
-
         // included loader
 
     </body>
@@ -121,7 +112,7 @@ It is always advisable to apply a background linked to the loader to the page, t
 
 ░░ **CORDOVA APP EXEMPLE**
 
-The mode-app generates a touch-friendly native-like slider.
+The mode-app[*](https://shapegroup.github.io/kimera-tester/tester.app.html) generates a touch-friendly native-like slider.
 It has two sub-sections:
 
 - The first: encloses the controllers (pointers and possible next-view and prev-view buttons)
@@ -204,23 +195,9 @@ In cordova you need to set some additional things to make sure that the app runs
 
 ```
 
-<br/>
+<br><br>
 
-░░ **ELECTOR VIEWPORT EXEMPLE** <br />
-
-```
-
-<head>
-
-  Coming soon!
-
-</head>
-
-```
-
-&nbsp;
-
-***
+---
 
 &nbsp;
 
