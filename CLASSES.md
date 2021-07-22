@@ -610,8 +610,7 @@ Simple way for position of element respect his father if absolute, into page if 
 [[✱ see more on tester](https://shapegroup.github.io/kimera-tester/positions.html)]
 
 ```
-// absolute
-
+    absolute:
     <div //in absolute, if it isn't relative, it becomes after a check via js>
 
         <div class="absolute-left"> ... </div>
@@ -631,13 +630,11 @@ Simple way for position of element respect his father if absolute, into page if 
 
     </div>
 
-// fixed 
+    fixed:
+    <div class="fixed-top"> Stiky 01 </div>
 
-<div class="fixed-top"> Stiky 01 </div>
-
-// stiky 
-
-<div class="sticky-top"> Stiky 01 </div>
+    stiky:
+    <div class="sticky-top"> Stiky 01 </div>
 ```
 
 &nbsp;
@@ -649,34 +646,26 @@ Simple way for position of element respect his father if absolute, into page if 
 fit-up : overlaps an elemente to the previous one.
 
 ```
-
     <div> ...main box </div>
     <div class="fit-up"> overlapped on the previous box </div>
-
 ```
 
 fit-height : overlaps an elemente with respect to his father.
 
 ```
-
-    <div> 
-       ...main box
-      <div class="fit-height">
-          overlapped on the father box
-       </div>
+    <div> // the base box
+        <div class="fit-height">
+            overlapped on the father box
+        </div>
     </div>
-
 ```
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ .checksize
 It is a simple js system that verifies if an element, in a lower resolution, bursts from the page.
-
 "table, code, pre, output" whit min-width native automatic checksize.
 
 _note: table, pre and code are already checksize_
@@ -684,37 +673,22 @@ _note: table, pre and code are already checksize_
 exemple:
 
 ```
-
-     <div>
-        <div class="checksize">
-            ...
-        </div>
-    </div>
-
-
+    <div class="checksize">...</div>
 ```
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ .gpuboost
 Class used by the framework to set fps and type of standard animation forcing the use of the gpu.
-
 If you are going to use it, remember that it will necessarily be deactivated (deleted by the html) when the css animation is finished.
-
 ```
-
-   <xxx class="gpuboost animationclassname"></xxx>
-
+   <x class="gpuboost animationclassname"></x>
 ```
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ .limiter-
@@ -729,43 +703,29 @@ The current state the cuts is:<br>
 beyond this we have made available a particular limit that only comes into operation if an unacceptable layout threshold is exceeded: "limiter-over2k". We advise you to use it to create a containment cage if the site becomes excessively wide.
 
 ```
-
     <div class="limiter-mobile">
-
         Cut on mobile resolution
-
     </div>
 
     <div class="limiter-desktop">
-
         Cut over 1366 desk resolution
-
     </div>
 
     <div class="limiter-bigscreen">
-
         Cut for 21" resolution
-
     </div>
 
     <div class="limiter-over2k">
-
         Cut over 2k resolution
-
     </div>
 
     <div class="limiter-all">
-
         Auto cut
-
     </div>
-
 ```
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ viewon-
@@ -773,30 +733,21 @@ beyond this we have made available a particular limit that only comes into opera
 > NOTE: .on- is deprecated, now is "viewon".
 
 from v 2.7, after several tests, the modal class "viewon- [xxx-xxx-xxx]" was introduced.<br>
-Its job is to display or hide an element based on the resolution cuts.
-
+Its job is to display or hide an element based on the resolution cuts.<br>
 An exemple:
-
 ```
-
     <div class="viewon-[off-off-on]"> ... </div>
-
 ```
-
 it is simply: displayThisElement-[bigscreen:off, desktop:off, mobile:on!]
 
-
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ .hide .show \ .hidden .visible
 Classes dedicated to the change of state hide/show of an element.
 
 ```
-
     hide/show elements:
     <div class="hide"> dsiplay:none; </div>
     <div class="show"> rendered </div>
@@ -804,7 +755,6 @@ Classes dedicated to the change of state hide/show of an element.
     visible/hidden elements:
     <div class="visible"> rendered  </div>
     <div class="hidden"> it exists, but not rendered </div>
-
 ```
 
 &nbsp;
