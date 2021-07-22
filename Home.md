@@ -24,7 +24,19 @@ If you like this project, we would like to have your appreciation: <b>click on t
 ---
 &nbsp;
 
-[WIKI](https://github.com/ShapeGroup/kimera-frontend-framework/wiki) | [DEPLOY](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed) | [RELEASE](https://github.com/ShapeGroup/kimera-frontend-framework/tags) | [INSTALL](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL) | [VIEWPORT](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWS-TYPE) | [CLASSES](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES) | [UI ASSET](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-UI-ASSET) | [EFFECTOR](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-EFFECTOR) | [THEME DEV](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/GL-::-THEME) | [BLUEPRINT](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/blueprint) | [ROADMAP](https://github.com/ShapeGroup/kimera-frontend-framework/projects) | [DEMO/TESTER](https://shapegroup.github.io/kimera-tester/)
+[WIKI](https://github.com/ShapeGroup/kimera-frontend-framework/wiki) &nbsp; 
+[DEPLOY](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed) &nbsp; 
+[RELEASE](https://github.com/ShapeGroup/kimera-frontend-framework/tags) &nbsp; 
+[INSTALL](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL) &nbsp; 
+[VIEWPORT](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWS-TYPE) &nbsp; 
+[CLASSES](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES) &nbsp; 
+[UI ASSET](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-UI-ASSET) &nbsp; 
+[EFFECTOR](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-EFFECTOR) &nbsp; 
+[THEME DEV](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/GL-::-THEME) &nbsp; 
+[BLUEPRINT](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/blueprint) &nbsp; 
+[ROADMAP](https://github.com/ShapeGroup/kimera-frontend-framework/projects) &nbsp; 
+[DEMO/TESTER](https://shapegroup.github.io/kimera-tester/)
+
 
 &nbsp;
 ---
