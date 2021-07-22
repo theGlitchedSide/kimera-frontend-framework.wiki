@@ -1254,7 +1254,7 @@ all ratio types in framework: [1:2],[1:1],[2:1],[21:9],[16:9],[9:16],[8:5],[3:2]
 
 **standard html player**
 ```
-<video playsinline="" muted="true" controls="true" type="video/mp4" src="https://shapegroup.github.io/kimera-tester/resources/media/exemple.mp4" poster="./resources/media/exemple.jpg"></video>
+<video playsinline muted controls type="video/mp4" src="..." poster="..."></video>
 ```
 
 **customizable player:**
