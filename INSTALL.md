@@ -302,4 +302,4 @@ Remember: Sass is supported by the theme but the core does not do any checks on 
 &nbsp;
 
 ## Next Step<br />
-Once installed the framework and set the head you will need to apply a viewport correct to your needs. The topic: [[from head to viewports types]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWS-TYPE)
+Once installed the framework and set the head you will need to apply a viewport correct to your needs. The topic: [[from head to viewports types]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/VIEWS)
