@@ -63,9 +63,7 @@ A practical example of their use is included in the basic theme tester downloada
 In this example we can better understand their phrasing:  [[✱ Wide&Parts](https://shapegroup.github.io/kimera-tester/concept.html)] &nbsp;&nbsp;_{use ctrl/⌘+click}_
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 
@@ -78,9 +76,7 @@ The topic was discussed in this section: [[✱ Viewport](https://github.com/Shap
 
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ .loader, .spinner-box, _self
@@ -88,37 +84,29 @@ The loader is a flow element of the page loading system.
 It activates a fadein on a specific color -> analyzes the link or action -> changes the page. When new page is ready the loader is the first element to activate the chosen color... Passed X seconds (decide you through the spinner) activates a loading icon. When the load is completed, it will fade out and show the viewports.
 
 ```
-
     <body>
 
         ...viewport & contents...
 
         <div class="loader active">
             <span class="spinner-box">
-
                 <div class="yourspinner">
                     // it is good practice to save your spinner in the theme folder
                     // remember to synchronize the color of the loader with that of the page
                 </div>
-
             </span>
         </div>
 
-
     </body>
-
 ```
 
 Another important setting is the _"loader-out"_. It is possible to activate the page out at each link using the **target="_self"** attribute. This particular creates a smooth transition between pages (in-out).
 
 ```
-
   <a target="_self" href="MyInnerPageUrl">MyInnerPage</a> 
-
 ```
 
 At the click the loader will reappear without the spinner and after 270ms will pass to the new page (where the new loader will be ready)
-
 
 _A cordova\phonegap tips_
 Into config.xml : `<preference name="BackgroundColor" value="#YOURCOLORPAGE&LOADER" />`
@@ -162,11 +150,8 @@ other exemple:
     </div>
 </div>
 ```
-
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░  outbox type (modal)
@@ -175,7 +160,6 @@ The outboxes are pop-up panels, which can contain information, structures, menus
 They are placed as last after the viewports and recalled via a link from the special target.
 
 ```
-
     ...everyware inside a viewport...
 
        <a target="outbox#NAMEOFOUTBOX">
@@ -187,13 +171,11 @@ They are placed as last after the viewports and recalled via a link from the spe
                Contents...
            </div>
        </div>
-
 ```
 
 as it is easy to notice, the autboxes have a direction:
 
 ```
-
        <div class="outbox" id="NAMEOFOUTBOX">
            <div class="side-center"> ... </div>
        </div>
@@ -213,27 +195,22 @@ as it is easy to notice, the autboxes have a direction:
        <div class="outbox" id="NAMEOFOUTBOX">
            <div class="side-top"> ... </div>
        </div>
-
 ```
 - "outbox" is basically the overlay panel;<br />
 - "side-" is the modal that appears;<br />
 - the contents (any) were placed inside.
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░  dialog type (modal)
-
 Dialogs are native browser popups and html tags.
 Not being able to access the native or have a good backward compatibility for the tag, the only real solution was to create a specially designed function.
 
 In all, there are three methods: alert, prompt, confirm [[✱ see it on tester](https://shapegroup.github.io/kimera-tester/dialog.html)]
 
 The technique is always the same and consists of a start function with options and a simple return callback: 
-
 
 ```
 ui.warning( null || optionobject, callback => { console.log("result is ", callback) })
@@ -295,9 +272,7 @@ ui.warning({
 ```
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░  popover (tooltips)
@@ -306,27 +281,19 @@ Simple hover/click customizable tooltips [[✱ see it on tester](https://shapegr
 Up, left,right,down is the, oblivius, variants.
 
 ```
-<p>
-    .... <span class="popover-up" data-text="amet"> <i>this is a hover popover into text :D</i> </span> ....
-</p>
+<p> .... <span class="popover-up" data-text="amet"> <i>this is a hover popover into text :D</i> </span> .... </p>
 ```
-
 ```
 <span class="popover-up">
     <div>
-        <p>
-            This is a click and complex popover exemple
-            <a href="#">content</a>
-        </p>
+        <p>  This is a click and complex popover exemple <a href="#">content</a> </p>
     </div>
     <p>CLICK ME! THIS IS MY POP!</p>
 </span>
 ```
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 
@@ -348,11 +315,9 @@ The "X" grids of the framework are a succession of boxes. There is no "row" here
 
 For example, if we set three boxes with `"box-[33-33-33]"` we would have 3 columns, all 3 large ones a third of the container. In the same way, if we set the box with `"box-[33-50-100]"` we would have 3 columns on the desktop devices, on the 2 column mid-devices, on the 1-column (monolithic boxes) smartphones.
 
-
 Exemple:
 
 ```
-
     <div class="grid-x gap-10"> //grid linear whit 10px of gap on cell
 
         <div class="box-[33-50-100]"> 
@@ -372,13 +337,10 @@ Exemple:
         </div>
 
     </div>
-
 ```
-
 Layout exemple for direct tag mode:
 
 ```
-
     <div class="grid-x gap-10">
 
         <aside class="box-[33-50-100]">
@@ -394,11 +356,9 @@ Layout exemple for direct tag mode:
         </footer>
 
     </div>
-
 ```
 
 _NOTE: autoheight class is deprecated;_
-
 
 #### **grid-y**
 
@@ -416,9 +376,7 @@ Here is an structure example:
         <div class="box"> ...  </div>
 
     </div>
-
 ```
-
 
 #### **grids to grids - vertical and split design**
 We often find ourselves having to split boxes vertically starting from classic layouts. For example, we might want a large box on the left and place others on the right side ... vertically.
@@ -467,8 +425,6 @@ autoset will try to center or justify the main content of a grid.
 
 > autoset is deprecated from 2.8
 
-
-
 &nbsp;
 
 ### ░░ .maxheight \ .forcedmaxheight
@@ -478,16 +434,12 @@ maxheight define the css at height: 100%.
 forcedmaxheight forces min, max and height to 100%;
 
 ```
-
    <div class="... forcedheight"></div>
    <div class="... maxheight"></div>
-
 ```
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 
@@ -495,7 +447,6 @@ forcedmaxheight forces min, max and height to 100%;
 Create a basically inner padding via media-query (only number 05,10,15... to 100), [[✱ see on tester](https://shapegroup.github.io/kimera-tester/spaces.html)].
 In proportional percentage:
 ```
-
     media-query call
     <div class="space-[xx-xx-xx]">
         ...
@@ -505,12 +456,10 @@ In proportional percentage:
     <div class="space-[xx]">
         ...
     </div>
-
 ```
 
 In fixed pixel:
 ```
-
     media-query call
     <div class="pad-[xx-xx-xx]">
         ...
@@ -520,7 +469,6 @@ In fixed pixel:
     <div class="pad-[xx]">
         ...
     </div>
-
 ```
 
 &nbsp;
@@ -528,15 +476,11 @@ In fixed pixel:
 in some cases space and grid squabbles. It is advisable to know that space has, as an alternative to 00, the none
 
 ```
-    <div class="space-[100-50-none]">
-        ...
-    </div>
+    <div class="space-[100-50-none]"> ... </div>
 ```
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ .scroll- & hide-bar-
@@ -544,7 +488,6 @@ Create a scrollable elements [✱ see on tester](https://shapegroup.github.io/ki
 Via mouse scroll these elements are self-managed for the horizontal scroll. When a box has scroll-x and scroll with the wheel, the framework will invert the mouse axis by scrolling horizontally as if it were vertical.
 
 ```
-
     <div class="scroll-y>
         ...
     </div>
@@ -566,13 +509,10 @@ Via mouse scroll these elements are self-managed for the horizontal scroll. When
             ...
         </div>
     </div>
-
 ```
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ .snap-
@@ -585,7 +525,6 @@ Snap-x and snap-y uses the same system that you can see in the galleries of many
 Its new structure:
 
 ```
-
 <div class="snap-x">
 
     <span class="snaplabels">
@@ -617,7 +556,6 @@ Its new structure:
     <a class="next"><b> -> </b></a>
 
 </div>
-
 ```
 
 Let's analyze its parts:
@@ -644,15 +582,11 @@ it is possible to scroll the elements automatically after N milliseconds using t
 
 
 ```
-
  <div class="snap-x autosnap-[3000]"> ... </div>
-
 ```
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ .float-
@@ -661,22 +595,13 @@ Basically floating manager.
 [[✱ see more on tester](https://shapegroup.github.io/kimera-tester/positions.html)]
 
 ```
-
     <div class="float-group">
-        <div class="float-left">
-            ...
-        </div>
-
-        <div class="float-right">
-            ...
-        </div>
+        <div class="float-left"> ... <div>
+        <div class="float-right"> ... </div>
     </div>
-
 ```
 &nbsp;
-
 ---
-
 &nbsp;
 
 
@@ -685,7 +610,6 @@ Simple way for position of element respect his father if absolute, into page if 
 [[✱ see more on tester](https://shapegroup.github.io/kimera-tester/positions.html)]
 
 ```
-
 // absolute
 
     <div //in absolute, if it isn't relative, it becomes after a check via js>
@@ -714,12 +638,10 @@ Simple way for position of element respect his father if absolute, into page if 
 // stiky 
 
 <div class="sticky-top"> Stiky 01 </div>
-
 ```
+
 &nbsp;
-
 ---
-
 &nbsp;
 
 
