@@ -148,6 +148,27 @@ To keep in mind: being a system designed for the document it is valid for small 
 
 The lazy loading system is used in many cases... but the logic is in any case the same.
 
+other exemple:
+
+```
+<div class="lazy autocrop ratio-[16:9]">
+    <img data-src="...">
+</div>
+
+<div class="lazy">
+    <div class="videobox-[player] ratio-[16:9] radius-medium">
+        <video src="...."></video>
+    </div>
+</div>
+
+//or with experimetal social inclusion:
+<div class="lazy">
+    <div class="videobox-[social] ratio-[16:9] radius-medium settings-[clearui,autostartstop]">
+        <video src="https://www.facebook.com/...."></video>
+    </div>
+</div>
+```
+
 &nbsp;
 
 ---
