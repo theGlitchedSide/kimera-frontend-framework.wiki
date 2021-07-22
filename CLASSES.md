@@ -1,34 +1,47 @@
-***
+---
+
+[![](https://img.shields.io/badge/_⚠_WARNING_!!_-orange.svg)]()
+
+<b>THIS REPOSITORY WILL BE UPDATED TO VERSION 2.8.X IN DAYS...
+PLEASE LEAVE THE MAXIMUM CONTENT POSSIBLE ON YOUR SITES AND DO NOT USE CDNs.
+THANK YOU </b>
+
+[![](https://img.shields.io/badge/_⚠_IMPORTANT!!_-gray.svg)]()
+
+Kimera CSS is approaching its peak. Over the next 4 months we will build the last parts and prepare the work for major changes and new projects combined. These steps towards the future will necessarily involve: change of name, development agency, and obsolescence of all the static urls currently in use.
+
+It will be a profound transformation.
+we invite everyone to download and update the packs used to avoid finding themselves with no references on their sites and apps. In summary "**don't rely on cdn! They will probably be lost**"
+
+thank you all.
+
+---
+
+If you like this project, you would like to click on the ★ above the [github page](https://github.com/ShapeGroup/kimera-frontend-framework) and follow us on the official fanpage: [kimera framework](https://www.facebook.com/KimeraFramework)
+
+---
 
 &nbsp;
 
 ![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/smallban.classes.jpg)
 
-<hr>
+&nbsp;
 
-[![](https://img.shields.io/badge/::::::WARNING!!::::::-orange.svg)]()
-<br><b>THIS REPOSITORY WILL BE UPDATED TO VERSION 2.8.X IN DAYS...
-PLEASE LEAVE THE MAXIMUM CONTENT POSSIBLE ON YOUR SITES AND DO NOT USE CDNs.
-THANK YOU </b>
-
-<hr>
-
+---
 
 &nbsp;
 
 # API - ALL CLASSES OF FRAMEWORK
 
-**(ctrl/⌘+F and find)** // **Find here the fastest help on the class you have doubts about.**
-
-![](https://placehold.it/15/daa235/000000?text=+) `/!\ some link of the reference may not work. JsFiddle Playground is under costruciton ... be patient.`<br/>
+**(⌘+F and find)** // **Find here the fastest help on the class you have doubts about.**
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
-### ░░  wide and partial elements
+### ░░  wide and partial elements 
 
 The framework is structured in such a way as to eliminate any potential margin or padding entered by the native browser that hosts it in a "fill object" optic (similar to that of adobe indesign, figma or sketch). Beyond this it is to be considered that the reset directly sets the elements for their final use.
 
@@ -49,11 +62,11 @@ Since v 2.7 the span has changed towards flex. This will ensure that you always 
 A practical example of their use is included in the basic theme tester downloadable here on github.
 
 
-In this example we can better understand their phrasing:  [✱ Wide&Parts](https://github.com/404) &nbsp;&nbsp;_{use ctrl/⌘+click}_ **Playground coming soon**
+In this example we can better understand their phrasing:  [[✱ Wide&Parts](https://shapegroup.github.io/kimera-tester/concept.html)] &nbsp;&nbsp;_{use ctrl/⌘+click}_
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -63,12 +76,12 @@ ___
 
 Since version 2.7 it has replaced the viewport-x class with a new mechanism to the advantage of stability and portability between the various types of devices (web, android, apple, other).
 
-The topic was discussed in this section: [[Viewport](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWPORTS)]
+The topic was discussed in this section: [[✱ Viewport](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWPORTS)]
 
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -119,7 +132,7 @@ _Note:_
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -185,7 +198,7 @@ as it is easy to notice, the autboxes have a direction:
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -313,14 +326,9 @@ Exemple:
   </div>
 ```
 
-
-
-
-
-
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -351,7 +359,7 @@ forcedmaxheight forces min, max and height to 100%;
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -384,7 +392,8 @@ in some cases space and grid squabbles. It is advisable to know that space has, 
 ```
 
 &nbsp;
-___
+
+---
 
 &nbsp;
 
@@ -421,7 +430,7 @@ Via mouse scroll these elements are self-managed for the horizontal scroll. When
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -494,7 +503,8 @@ it is possible to scroll the elements automatically after N milliseconds using t
 
 
 &nbsp;
-___
+
+---
 
 &nbsp;
 
@@ -516,7 +526,7 @@ Basically floating manager.
 ```
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -548,7 +558,7 @@ Simple way for position of element respect his father.
 ```
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -578,7 +588,7 @@ fit-height : overlaps an elemente with respect to his father.
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -604,7 +614,7 @@ exemple:
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -621,7 +631,7 @@ If you are going to use it, remember that it will necessarily be deactivated (de
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -672,7 +682,7 @@ beyond this we have made available a particular limit that only comes into opera
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -696,7 +706,7 @@ it is simply: displayThisElement-[bigscreen:off, desktop:off, mobile:on!]
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -717,7 +727,7 @@ Classes dedicated to the change of state hide/show of an element.
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -735,7 +745,7 @@ Make an element not usable.
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -760,7 +770,7 @@ Standard way to targetting a active (or not active) status of animation or eleme
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -870,7 +880,7 @@ However... it must be considered that, due to their particular animation (it is 
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -928,7 +938,7 @@ tabs-y: create a vertical tabs;
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -963,7 +973,7 @@ extra - an icon for switch...
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -1014,7 +1024,7 @@ _Be careful! To be clearer: text is managed by text groups or periods. Put a "ul
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -1041,7 +1051,7 @@ dynamically align via media-query.
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -1071,7 +1081,7 @@ ellipsis-child now has an attribute that allows you to truncate the text contain
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -1112,7 +1122,7 @@ In the same way if placed in a _text-group_ or _period_ they would become classi
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -1133,7 +1143,7 @@ Cropped & autocentered image in a wrap  _(now is pure css / no sub structs)_
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -1159,7 +1169,7 @@ hide/show image elements via media-query.
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -1218,7 +1228,7 @@ backscreen -> create a fullscreen page video
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -1238,7 +1248,7 @@ Standard (wide) audio player.
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -1272,7 +1282,7 @@ All anchor scrolls are animated automatically-
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -1332,7 +1342,7 @@ type-y = standard vertical autospaced menu asset.
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
@@ -1354,12 +1364,12 @@ The types of flanges are:
 
 &nbsp;
 
-***
+---
 
 &nbsp;
 
 ## Step by step from start<br />
-Install the files and set up the document. The topic: [[from start to...]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL)
+Install the files and set up the document. The topic: [[from start to...]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/INSTALL)
 
 ## Framework Ui Elements<br />
-List and use of all Ui of the framework. The topic: [[viewports Ui]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-UI-ASSET) 
+List and use of all Ui of the framework. The topic: [[viewports Ui]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/UI-ASSET) 
