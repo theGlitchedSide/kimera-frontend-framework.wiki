@@ -347,6 +347,9 @@ Up, left,right,down is the, oblivius, variants.
 
 
 ### ░░ .grid- \ .gap- \ .col- \ .box-
+
+You can see in action on [[✱ tester](https://shapegroup.github.io/kimera-tester/grids.html)] 
+
 grid-x: Create a linear grid;<br />
 grid-y: Create a masonry grid;<br />
 
@@ -440,7 +443,7 @@ How you do it?
 There are several framework approaches:
 
 *  We can create two 50% boxes with grid-x. Then, in the second box, create another grid-x with two 100% boxes.
-To equalize them, in this case, we will have to help ourselves with the classes forcedmaxheight, maxheight or autoset  and the result would not always be satisfactory.
+To equalize them, in this case, we will have to help ourselves with the classes forcedmaxheight, maxheight or autostretch  and the result would not always be satisfactory.
 
 *  use grid-y. These grids were created both to create unparalleled pinterest style (masonry) frames and to split box layouts, or inside grid-x boxes, verticalizing and parifying automatically.
 
@@ -475,15 +478,16 @@ Exemple:
 
 &nbsp;
 
-### ░░ .autoset
+### ░░ .autostretch
 autoset will try to center or justify the main content of a grid.
-_note: not working on grid-y_
 
 ```
-
-   <div class="grid-x autoset"></div>
-
+   <div class="grid-x autostretch"></div>
 ```
+
+> autoset is deprecated from 2.8
+
+
 
 &nbsp;
 
@@ -507,9 +511,11 @@ forcedmaxheight forces min, max and height to 100%;
 &nbsp;
 
 
-### ░░ .space-
+### ░░ .space- and pad-
+
 Create a basically inner padding via media-query (only number 05,10,15... to 100).
 
+In proportional percentage:
 ```
 
     media-query call
@@ -518,7 +524,22 @@ Create a basically inner padding via media-query (only number 05,10,15... to 100
     </div>
 
     static
-    <div class="space-xx">
+    <div class="space-[xx]">
+        ...
+    </div>
+
+```
+
+In fixed pixel:
+```
+
+    media-query call
+    <div class="pad-[xx-xx-xx]">
+        ...
+    </div>
+
+    static
+    <div class="pad-[xx]">
         ...
     </div>
 
