@@ -2,7 +2,7 @@
 
 [![](https://img.shields.io/badge/_⚠_WARNING_!!_-orange.svg)]()
 
-<b>THIS REPOSITORY WILL BE UPDATED TO VERSION 2.8.X IN DAYS...
+<b>THIS REPOSITORY WILL BE UPDATED TO VERSION 2.8.X IN  DAYS...
 PLEASE LEAVE THE MAXIMUM CONTENT POSSIBLE ON YOUR SITES AND DO NOT USE CDNs.
 THANK YOU </b>
 
@@ -127,10 +127,6 @@ Into config.xml : `<preference name="BackgroundColor" value="#YOURCOLORPAGE&LOAD
 
 _Note:_
 > from v 2.5.3-5 ajaxstatus check is deprecated
-
-&nbsp;
-
----
 
 &nbsp;
 
@@ -471,10 +467,6 @@ Exemple:
     </div>
   </div>
 ```
-
-&nbsp;
-
----
 
 &nbsp;
 
@@ -919,21 +911,21 @@ Make an element not usable.
 
 &nbsp;
 
-### ░░ .active & .off
+### ░░ .status-active,  .status-off and status---
 Standard way to targetting a active (or not active) status of animation or element.
 
 ```
 
-    <div class="view active">
+    <div class="view [status-active]">
        this element is in active status
     </div>
 
-    <div class="view off">
+    <div class="view [status-off]">
        this element is in off status
     </div>
 
-    <div class="view">
-       this element have inherit or not status
+    <div class="view [status---]">
+       this element have inherit, end or not status
     </div>
 
 ```
@@ -947,8 +939,9 @@ Standard way to targetting a active (or not active) status of animation or eleme
 ### ░░ .card
 Clickable box with link or expandable to full screen.
 
-
 In the clickable version the Card does nothing but check the link inside it. Clicking on the box is like clicking on the link.
+
+You can see it on [[✱ tester](https://shapegroup.github.io/kimera-tester/cards.html)]
 
 The structure:
 
@@ -960,7 +953,7 @@ The structure:
            your content
         </div>
 
-       <a class="hide" target="_top" href="linkurl"> go to... </a>
+       <a class="hide" target="_self" href="linkurl"> go to... </a>
 
     </div>
 
@@ -1004,22 +997,54 @@ The structure:
 
     <div class="card">
 
-        <div class="expansive auto-hide-show">
+       <div class="expander">
 
-          <div class="autocrop" style="height:300px;">
-             <img src="imageonbackground.jpg" alt="" />
-          </div>
+           <div class="mask">
 
-          <h3>My Expansive Card!</h3>
-          <p> The contents box will appear and disappear with the expansion of the card </p>
+                <!-- close button -->
+                <a style="width:25px; height:25px;" class="close absolute-top-right bkg-01 texttone-03">✖</a>
 
-          <div class="show">
-            <p>from show to hidden</p>
-          </div>
+                <!-- banner of box -->
+                <div class="autocrop" style="height:30vh;">
+                    <img src="..." alt=" " />
+                </div>
 
-          <div class="hidden">
-            <p>from hidden  to show</p>
-          </div>
+                <!-- contents group -->
+                <div>
+
+                    <h3 class="textsize-03">
+                        My Expansive Card!
+                    </h3>
+
+                    <p class="card-summary">
+                        The contents box will appear and disappear with the expansion of the card
+                    </p>
+
+                    <div class="card-content">
+
+
+                        <!-- full contnets -->
+                        <div class="pad-[05] border-02">
+                            <div class="hide-bar-y" style="max-height:50vh">
+                                <div class="scroll-y">
+                                    <div class="textgroup">
+
+                                        <p>from hidden to show</p>
+
+                                        <p> .... </p>
+                                        <p> .... </p>
+                                        <p> .... </p>
+                                        <p> .... </p>
+
+                                   </div>
+                               </div>
+                           </div>
+                       </div>
+
+
+                    </div>
+                </div>
+            </div>
 
         </div>
 
@@ -1032,13 +1057,16 @@ Remember that to animate at will you can use the [Effector](https://github.com/S
 However... it must be considered that, due to their particular animation (it is not possible to change from position: relative to posion: fixed with the classic css techniques) for the cards there are also "activation" and "deactivation". It may therefore be convenient to point to both in this way:
 
 ```
-.card>.active,
-.card>.activation
+
+_(attention: the css will soon be aligned with the standard. check out these nomenclatures later.)_
+
+.card>.[status-active],
+.card>.transition
 {
  property on opening
 }
 
-.card>.off,
+.card>.[status-off],
 .card>.deactivation
 {
  property on closing
@@ -1055,34 +1083,54 @@ However... it must be considered that, due to their particular animation (it is 
 &nbsp;
 
 ### ░░ .tabs-
-Dynamic tabbed elements.
-
+Dynamic tabbed elements. [[✱ see model on tester](https://shapegroup.github.io/kimera-tester/tabsnspoiler.html)]<br>
 tabs-x: create a linear tabs;
 
 ```
 
-    <div class="tabs-x">
+<div class="tabs-x">
 
-        <nav class="align-right">
+    <div class="title">
 
-           <p>TITLE</p>
-           <a> tab 1 </a>
-           <a> tab 2 </a>
-           <a> tab 3 </a>
+        <p>TAB NAME</p>
 
+        <nav>
+            <a> tab selector 1 </a>
+            <a> tab selector 2 </a>
+            <a> tab selector 3 </a>
+            <a class="close [status-active]">✖</a>
         </nav>
 
-        <div>
-          Content 1 ... 
+    </div>
+
+    <div class="mask">
+
+        <div class="mask">
+            <div class="wrap">
+                ....
+            </div>
         </div>
-        <div>
-          Content 2 ...  
+
+        <div class="mask">
+            <div class="wrap">
+                ....
+            </div>
         </div>
-        <div>
-          Content 3 ... 
+
+        <div class="mask">
+            <div class="wrap">
+                ....
+            </div>
+        </div>
+
+        <div class="mask">
+            <div class="wrap">
+            </div>
         </div>
 
     </div>
+
+</div>
 
 ```
 
@@ -1090,21 +1138,44 @@ tabs-y: create a vertical tabs;
 
 ```
 
-  <div class="tabs-y">
+<div class="tabs-y">
 
-     <div><p> tab 1 </p><a class="close"></a></div>
-     <div> Content 1 ... </div>
+    <div class="title">
+        <p> tab selector 1 </p>
+        <a class="close">✖</a>
+    </div>
 
-     <div><p> tab 2 </p><a class="close"></a></div>
-     <div> Content 2 ... </div>
+    <div class="mask">
+        <div class="wrap">
+           ....
+        </div>
+    </div>
 
-     <div><p> tab 3 </p><a class="close"></a></div>
-     <div> Content 3 ... </div>
+    <div class="title [status-active]">
+        <p> tab selector 2 </p>
+        <a class="close">✖</a>
+    </div>
 
-  </div>
+    <div class="mask">
+        <div class="wrap">
+           ....
+        </div>
+    </div>
+
+    <div class="title">
+        <p> tab selector 3 </p>
+        <a class="close">✖</a>
+    </div>
+
+    <div class="mask">
+        <div class="wrap">
+           ....
+        </div>
+    </div>
+
+</div>
 
 ```
-
 
 &nbsp;
 
@@ -1114,31 +1185,32 @@ tabs-y: create a vertical tabs;
 
 ### ░░ .spoiler
 Very similar to tabs, spoiler is a toggle (hide/show) collapser.
+[[✱ see model on tester](https://shapegroup.github.io/kimera-tester/tabsnspoiler.html)]<br>
 
 A little exemple:
 
 ```
+  //spoiler-line if you wont a single wide line (smoothed details alternative)
+  //spoiler-tree if you wont a neasted spolers (folders navigation style)
 
-  <div class="spoiler">
-    <div>
-      <a class="toggle space-15">
-        <!--icon--> &nbsp;&nbsp;my title.
-      </a>
+  <div class="spoiler-line">
+
+    <div class="title">
+        <p> <i class="icon"><svg ..."/></i> MY FOLDER </p>
     </div>
-    <div>
-        <div class="text-group space-15">
-          <p> - by Alberto Marà - Shape Digital Group: Italy - Rome. All Rights Reserved.</p>
-          <p> All content and graphics on this web site are the property of EVERYONE! :D </p>
-          <p> i'm joke... fremework is open and released under the GNU license </p>
+
+    <div class="mask">
+        <div class="wrap">
+            .....
         </div>
     </div>
-  </div>
 
+</div>
 ```
-extra - an icon for switch...
 
+A little extra:
 ```
-<img class="float-left" src="data:image/svg+xml;utf8;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iaXNvLTg4NTktMSI/Pgo8IS0tIEdlbmVyYXRvcjogQWRvYmUgSWxsdXN0cmF0b3IgMTYuMC4wLCBTVkcgRXhwb3J0IFBsdWctSW4gLiBTVkcgVmVyc2lvbjogNi4wMCBCdWlsZCAwKSAgLS0+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgdmVyc2lvbj0iMS4xIiBpZD0iQ2FwYV8xIiB4PSIwcHgiIHk9IjBweCIgd2lkdGg9IjE2cHgiIGhlaWdodD0iMTZweCIgdmlld0JveD0iMCAwIDQ1OSA0NTkiIHN0eWxlPSJlbmFibGUtYmFja2dyb3VuZDpuZXcgMCAwIDQ1OSA0NTk7IiB4bWw6c3BhY2U9InByZXNlcnZlIj4KPGc+Cgk8ZyBpZD0idW5mb2xkLW1vcmUiPgoJCTxwYXRoIGQ9Ik0yMjkuNSw3MS40bDgxLjYsODEuNmwzNS43LTM1LjdMMjI5LjUsMEwxMTIuMiwxMTcuM2wzNS43LDM1LjdMMjI5LjUsNzEuNHogTTIyOS41LDM4Ny42TDE0Ny45LDMwNmwtMzUuNywzNS43TDIyOS41LDQ1OSAgICBsMTE3LjMtMTE3LjNMMzExLjEsMzA2TDIyOS41LDM4Ny42eiIgZmlsbD0iI0ZGRkZGRiIvPgoJPC9nPgo8L2c+CjxnPgo8L2c+CjxnPgo8L2c+CjxnPgo8L2c+CjxnPgo8L2c+CjxnPgo8L2c+CjxnPgo8L2c+CjxnPgo8L2c+CjxnPgo8L2c+CjxnPgo8L2c+CjxnPgo8L2c+CjxnPgo8L2c+CjxnPgo8L2c+CjxnPgo8L2c+CjxnPgo8L2c+CjxnPgo8L2c+Cjwvc3ZnPgo=" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><g><path d="M256,0C114.618,0,0,114.618,0,256s114.618,256,256,256s256-114.618,256-256S397.382,0,256,0z M256,469.333 c-117.818,0-213.333-95.515-213.333-213.333S138.182,42.667,256,42.667S469.333,138.182,469.333,256S373.818,469.333,256,469.333 z"></path><path d="M228.418,134.248c-8.331-8.331-21.839-8.331-30.17,0c-8.331,8.331-8.331,21.839,0,30.17L289.83,256l-91.582,91.582 c-8.331,8.331-8.331,21.839,0,30.17c8.331,8.331,21.839,8.331,30.17,0l106.667-106.667c8.331-8.331,8.331-21.839,0-30.17 L228.418,134.248z"></path></g></svg>
 ```
 
 &nbsp;
