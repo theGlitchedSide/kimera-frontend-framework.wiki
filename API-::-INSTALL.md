@@ -1,31 +1,12 @@
-***
+---
 
-&nbsp;
+[![](https://img.shields.io/badge/_⚠_WARNING_!!_-orange.svg)]()
 
-![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/smallban.install.jpg)
-
-&nbsp;
-
-# API - HOW INSTALL \ BASIC SETTINGS
-**Where to find the files and how to set the head of the document.**
-
-&nbsp;
-
-___
-
-
-[![](https://img.shields.io/badge/::::::WARNING!!::::::-orange.svg)]()
-<br><b>THIS REPOSITORY WILL BE UPDATED TO VERSION 2.8.X IN DAYS...
+<b>THIS REPOSITORY WILL BE UPDATED TO VERSION 2.8.X IN DAYS...
 PLEASE LEAVE THE MAXIMUM CONTENT POSSIBLE ON YOUR SITES AND DO NOT USE CDNs.
 THANK YOU </b>
 
-<hr>
-
-
-&nbsp;
-
-![](https://placehold.it/18/FF0000/FF0000?text=+) `/!\ IMPORTANT /!\`
-
+[![](https://img.shields.io/badge/_⚠_IMPORTANT!!_-gray.svg)]()
 
 Kimera CSS is approaching its peak. Over the next 4 months we will build the last parts and prepare the work for major changes and new projects combined. These steps towards the future will necessarily involve: change of name, development agency, and obsolescence of all the static urls currently in use.
 
@@ -34,9 +15,20 @@ we invite everyone to download and update the packs used to avoid finding themse
 
 thank you all.
 
+---
+
 &nbsp;
 
-___
+![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/smallban.install.jpg)
+
+&nbsp;
+
+# HOW INSTALL \ BASIC SETTINGS
+**Where to find the files and how to set the head of the document.**
+
+&nbsp;
+
+---
 
 &nbsp;
 
@@ -299,10 +291,9 @@ Download Sass in php [here](https://scssphp.github.io/scssphp/)
 
 Remember: Sass is supported by the theme but the core does not do any checks on it. We still recommend simple css4 for now.
 
-<br><br>
+&nbsp;
 
-
-***
+---
 
 &nbsp;
 
