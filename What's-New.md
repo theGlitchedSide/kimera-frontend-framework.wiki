@@ -21,8 +21,6 @@ Let's try to make a list of what represents a passage from 2.7 to 2.8 taken from
 &nbsp;
 &nbsp;
 
----
-
 ### ADDONS / FEATURE:
 
 
@@ -45,8 +43,9 @@ A system with different styles for multiple file type reading before server uplo
 - audio[1] + preview
 - mex and fails on errors
 
-Limit: It's unable to convert & compress; (only binary chunks);
-Limit: retrive start data // is it possibile?  Currently NO.
+Limit: Big data depends on the client's memory in use;<br>
+Limit: It's unable to convert & compress; (only binary chunks);<br>
+Limit: retrive start data // is it possibile?  Currently NO.<br>
 
 **➜ Fake dialog**
 
@@ -83,7 +82,7 @@ Limit: It's not real js module
   - tabs-x (updated)
   - tabs-y (updated)
 
----
+&nbsp;
 
 ### Ui:
 
@@ -107,7 +106,7 @@ Limit: It's not real js module
 - [whatwg](https://wiki.whatwg.org/wiki/Presentational_elements_and_attributes) standard alignment 
 - other little improvements ... 
 
----
+&nbsp;
 
 ### CORE IMPROVEMENTS (js/css)
 
@@ -148,7 +147,7 @@ Limit:
 >99% of framework passed w3c testers but HTML <span> Tag have conflict from 2021.
 >In version 3.0 the framework will approach the custom tags and MVC patterns and the shortcomings for alignments to w3c.
 
----
+&nbsp;
 
 ### FIXED
 
