@@ -48,21 +48,15 @@ A system with different styles for multiple file type reading before server uplo
 Limit: It's unable to convert & compress; (only binary chunks);
 Limit: retrive start data // is it possibile?  Currently NO.
 
-&nbsp;
-
 **➜ Fake dialog**
 
 - custom confirm, prompt and alert via outbox design. On next can make a scriptable fake dialog inline of outbox panels style
 
 Limit: It's not real js module
 
-&nbsp;
-
 **➜ Paginantion preset**
 
 - Simple js paginator model
-
-&nbsp;
 
 **➜ Drag and drop system : Box Grabs**
 
@@ -70,22 +64,16 @@ Limit: It's not real js module
 - .grabbox (is the main draggable wrap)
 - return data result (object)
 
-&nbsp;
-
 **➜ Popover system**
 
 - popovers (tooltips) in onhover (inline text)
 - popovers (tooltips) onclick (or out of text)
-
-&nbsp;
 
 **➜ Video/Audio players system**
 
 - Ui audio player kit
 - Ui Video player kit
 - automatic video by social (partially supported/experimental)
-
-&nbsp;
 
 **➜ Collapsable system**
 
@@ -94,8 +82,6 @@ Limit: It's not real js module
   - three (new!)
   - tabs-x (updated)
   - tabs-y (updated)
-
-&nbsp;
 
 ---
 
@@ -121,11 +107,67 @@ Limit: It's not real js module
 - [whatwg](https://wiki.whatwg.org/wiki/Presentational_elements_and_attributes) standard alignment 
 - other little improvements ... 
 
+---
+
+### CORE IMPROVEMENTS (js/css)
+
+- upgrade debug: from now on the framework will try to warn the developer as much as possible of any errors related to structures and other.
+- Introduced reload system for main functions (ex: kimera.reload("tabs");)
+- Improvements and stability for snap sliders
+- new video assets with new options system
+- new loader system with integrated advanced Lazy loader:
+  - lazy preload:
+      images, pictures, html contents (linear, no mvc prerender)
+  - auto load, hide/show, play/stop/pause
+     - youtube: iframe full supported
+     - vimeo: iframe full supported
+     - instagram: iframe full supported
+     - facebook: iframe partial
+     - twitch: not supported
+     - twitter: not supported
+
+
+- class "autoset", is now "autostretch"
+- br and hr make newline into layout core and flex system
+- figure is now autocrop
+- introduced float-group
+  - introduced float auto stop
+  - deprecated clearfix
+- introduced space-XX (in %)
+- reconcept of pad-XX  (in px) (ex space)
+- introduced loaderbars : .progress-[NN]
+- follow elastic  concept... introduce smoothed automatic basic animation (fonts, space, ecc)
+- new css status flags:
+  - introduced: All flags is now [xxxx] class. Exemple: [status-on][status-off][status---] (it's active) (it's downing) (fulloff)
+  - deprecated "active" "off" "none".... other.
+- Improved stability of layout concepts
+- better backward compatibility and cross navigation (Unfortunately, the work is currently out of reach) 
+- Various improvements such as writing and small fixes
+
 Limit: 
 >99% of framework passed w3c testers but HTML <span> Tag have conflict from 2021.
 >In version 3.0 the framework will approach the custom tags and MVC patterns and the shortcomings for alignments to w3c.
 
 ---
 
-**➜ All Core improvements**
+### FIXED
 
+- fixed: VievportEvent.target.tagName not is a function error on click.
+- fixed: multiple grid-y auto alignment not working.
+- fix/up:  errors on undefined outbox or outboxname.
+- fixed: select-box width adjustment, now it works.
+- fixed:  unselectable textarea;
+- fixed:  css and script tag appear on view. Now is hidden.
+- fixed: multiple grid-y auto alignment not working.
+
+- fixed:  interpretation of links (to tags) if in a text (inline / baseline) or outside a text (partial element block)
+- changed: "period, textgroup" are deprecated, class is moved to direct article tag inside theme whit smooted and elastic font system. From now on, article will take the place, directly, of all the properties of the textgroup class
+- improved: small fixing and changes to css reset and tag formats
+- tt, big, font and time tag  is removed for low compatibility
+- improved: correct image and picture alignment on article
+- fixed: scroll-x not recognized
+
+- fixed/changed: button-range not working on outboxes
+- fixed/changed: button-time no drag correctly
+- fixed: snap error with only one element
+- fixed: Neasted absolute position Vs auto relative in js
