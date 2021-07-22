@@ -1,6 +1,8 @@
-[Home](https://github.com/ShapeGroup/kimera-frontend-framework/wiki)<br>
-[Introduction](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/Introduction)<br>
-[What's new](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/What's-New)<br>
+
+Before all:<br>
+&nbsp;&nbsp;[Home](https://github.com/ShapeGroup/kimera-frontend-framework/wiki)<br>
+&nbsp;&nbsp;[Introduction](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/Introduction)<br>
+&nbsp;&nbsp;[What's new](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/What's-New)<br>
 
 ___
 How to:<br>
