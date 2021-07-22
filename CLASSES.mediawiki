@@ -692,11 +692,13 @@ Basically floating manager.
 &nbsp;
 
 
-### ░░ .absolute- and fixed-
-Simple way for position of element respect his father if absolute, and into page if fixed.
+### ░░ .absolute- , fixed- and sticky- positions
+Simple way for position of element respect his father if absolute, into page if it fixed or in stiky style if depened of scroll.
 [[✱ see more on tester](https://shapegroup.github.io/kimera-tester/positions.html)]
 
 ```
+
+// absolute
 
     <div //in absolute, if it isn't relative, it becomes after a check via js>
 
@@ -716,6 +718,14 @@ Simple way for position of element respect his father if absolute, and into page
         <div class="absolute-bottom-right"> ... </div>
 
     </div>
+
+// fixed 
+
+<div class="fixed-top"> Stiky 01 </div>
+
+// stiky 
+
+<div class="sticky-top"> Stiky 01 </div>
 
 ```
 &nbsp;
@@ -1237,22 +1247,33 @@ A little extra:
 
 &nbsp;
 
-### ░░ .align-
+### ░░ .align- & text-
 dynamically align via media-query.
+
+1 - align move boxes around a space.
+2 - text move text align.
 
 ```
 
-    <div class="align-[left-center-justify]">
+    <div class="align-[left-right-center]">
 
-        <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sagittis lacus at vestibulum auctor. </p>
+        <p> this tag is moved on left-right-center</p>
 
     </div>
 
-    or static:
+    or single:
 
-    <div class="align-center">
+    <div class="align-[center]">
 
-        <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sagittis lacus at vestibulum auctor. </p>
+        <p> this tag is moved on center </p>
+
+    </div>
+
+    or for text alignment:
+
+    <div class="text-[center]">
+
+        <p> this text is align on center </p>
 
     </div>
 
