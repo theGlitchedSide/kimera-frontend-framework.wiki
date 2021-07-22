@@ -2,16 +2,14 @@
 
 [![](https://img.shields.io/badge/_⚠_WARNING_!!_-orange.svg)]()
 
-<b>THIS REPOSITORY WILL BE UPDATED TO VERSION 2.8.X IN  DAYS...
-PLEASE LEAVE THE MAXIMUM CONTENT POSSIBLE ON YOUR SITES AND DO NOT USE CDNs.
+<b>THIS REPOSITORY WILL BE UPDATED TO VERSION 2.8.X IN  DAYS... PLEASE LEAVE THE MAXIMUM CONTENT POSSIBLE ON YOUR SITES AND DO NOT USE CDNs.
 THANK YOU </b>
 
 [![](https://img.shields.io/badge/_⚠_IMPORTANT!!_-gray.svg)]()
 
-Kimera CSS is approaching its peak. Over the next 4 months we will build the last parts and prepare the work for major changes and new projects combined. These steps towards the future will necessarily involve: change of name, development agency, and obsolescence of all the static urls currently in use.
+Kimera CSS is approaching its peak. Over the next 4 months we will build the last parts and prepare the work for major changes and new projects combined. These steps towards the future will necessarily involve: change of name, development agency, and obsolescence of all the static urls currently in use. It will be a profound transformation.
 
-It will be a profound transformation.
-we invite everyone to download and update the packs used to avoid finding themselves with no references on their sites and apps. In summary "**don't rely on cdn! They will probably be lost**"
+We invite everyone to download and update the packs used to avoid finding themselves with no references on their sites and apps. In summary "**don't rely on cdn! They will probably be lost**"
 
 thank you all.
 
@@ -197,33 +195,23 @@ as it is easy to notice, the autboxes have a direction:
 ```
 
        <div class="outbox" id="NAMEOFOUTBOX">
-           <div class="side-center">
-               Contents...
-           </div>
+           <div class="side-center"> ... </div>
        </div>
 
        <div class="outbox" id="NAMEOFOUTBOX">
-           <div class="side-right">
-               Contents...
-           </div>
+           <div class="side-right"> ... </div>
        </div>
 
        <div class="outbox" id="NAMEOFOUTBOX">
-           <div class="side-left">
-               Contents...
-           </div>
+           <div class="side-left"> ... </div>
        </div>
 
        <div class="outbox" id="NAMEOFOUTBOX">
-           <div class="side-bottom">
-               Contents...
-           </div>
+           <div class="side-bottom"> ... </div>
        </div>
 
        <div class="outbox" id="NAMEOFOUTBOX">
-           <div class="side-top">
-               Contents...
-           </div>
+           <div class="side-top"> ... </div>
        </div>
 
 ```
@@ -1230,16 +1218,7 @@ A little extra:
 &nbsp;
 
 ### ░░ .text-group & .period _(a text periods or text elements group)_
-
-> THIS SECTION IS DEPRECATED FROM 2.8.X<br>
-> ACUALLY textgroup CLASS IS ONLY EXTRA INTO THEME.CSS
-
-<s>In the html there is a "p" (paragraph) but there is no "period" or a "group for text". Article and span are the only alternatives provided by the native code and, unfortunately, are extremely linked to layouts. What to do then? "let's create text groups!"</s>
-<s>Period and text-group are equivalent. 2 names to do the same thing (choose yourself). They create a space and all sub-elements will follow text formatting.</s>
-<s><i>Be careful! To be clearer: text is managed by text groups or periods. Put a "ul" in a group it means to create a bullet point, put it out it means a block list, it's a layout!</i></s>
-
-`<article class="text-group><div class="period"><header><h1>LOREM</h1></header><p>....<p><p>....</p></div><div class="period"><img src="url" alt="" /><p>....</p></div> ... and other...</article>`
-
+> THIS SECTION IS DEPRECATED FROM 2.8.X, ACUALLY textgroup CLASS IS ONLY EXTRA INTO THEME.CSS
 
 &nbsp;
 
@@ -1250,31 +1229,23 @@ A little extra:
 ### ░░ .align- & text-
 dynamically align via media-query.
 
-1 - align move boxes around a space.
-2 - text move text align.
+A align move boxes around a space.
+B text move text align.
 
 ```
 
     <div class="align-[left-right-center]">
-
         <p> this tag is moved on left-right-center</p>
-
     </div>
 
-    or single:
-
+    // or single:
     <div class="align-[center]">
-
         <p> this tag is moved on center </p>
-
     </div>
 
-    or for text alignment:
-
+    // or for text alignment:
     <div class="text-[center]">
-
         <p> this text is align on center </p>
-
     </div>
 
 ```
@@ -1582,14 +1553,9 @@ Flange is a sub-member of the "<a href="https://github.com/ShapeGroup/kimera-fro
 The types of flanges are:
 
 ```
-     div = wide flange
-     span = partial flange
-
-     <XXX class="flange-top"> Content... </XXX>
-     <XXX class="flange-right"> Content... </XXX>
-     <XXX class="flange-bottom"> Content... </XXX>
-     <XXX class="flange-left"> Content... </XXX>
-
+  // div = wide flange, span = partial flange
+  // -top -right -bottom -left
+  <xxx class="flange-top"> Content... </xxx> 
 ```
 
 &nbsp;
