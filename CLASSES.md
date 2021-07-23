@@ -67,7 +67,7 @@ In this example we can better understand their phrasing:  [[✱ Wide&Parts](http
 &nbsp;
 
 
-### ░░ text amd articles management
+### ░░ text and articles management
 Another important issue to keep in mind is the management of texts and articles.
 
 Remember that for this framework "text and layout" are two different things.
@@ -76,13 +76,9 @@ If you place a list in a text element (article) it will be in one way, vice vers
 
 To understand better and in a practical way, look at the [[✱ online tester](https://shapegroup.github.io/kimera-tester/text.html)].
 
-
-
-
 &nbsp;
 ---
 &nbsp;
-
 
 ### ░░ .mode-web & mode-app
 "mode-x" is the system with which the framework determines if the layout of  viewports main will be oriented to the app. software or the native web
@@ -167,6 +163,60 @@ other exemple:
     </div>
 </div>
 ```
+
+&nbsp;
+---
+&nbsp;
+
+### ░░ .paginator (js basic pagination preset)
+
+This release is a pager prototype under development. Although it works, there are plans and room for improvement that will soon be applied.
+View exemple into [[✱ tester](https://shapegroup.github.io/kimera-tester/paginator.html)]
+
+The code:
+```
+
+<!--your products wrapper-->
+<div>
+
+     <div class="align-[center] sticky-top">
+
+        <!--paginator controller-->
+        <span class="paginator" data-settings="[ target:paginationtest, perpage:24 ]">
+
+            <a class="first">⬖</a>
+            <a class="prev">❮❮</a>
+            <span class="list">
+                <!--auto-poulated-->
+            </span>
+            <a class="next">❯❯</a>
+            <a class="last total"> ⬗</a>
+
+        </span>
+
+    </div>
+
+    <!--paginator target grid-->
+    <div id="paginationtest" class="grid-x">
+
+            
+        <!-- 
+            print your data here
+            exemple:
+
+            <div class="box-[33-33-50] border-02">00</div>
+            <div class="box-[33-33-50] border-02">01</div>
+            <div class="box-[33-33-50] border-02">02</div>
+            <div class="box-[33-33-50] border-02">03</div>
+            <div class="box-[33-33-50] border-02">04</div>
+            ....
+
+        -->
+
+    </div>
+</div>
+```
+
 &nbsp;
 ---
 &nbsp;
