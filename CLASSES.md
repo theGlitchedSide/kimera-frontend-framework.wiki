@@ -1320,19 +1320,35 @@ types of url accepted:
 
 &nbsp;
 
-### ░░ .audio 
-Standard (wide) audio player.
+### ░░ .audiobox 
+
+From v 2.8.x there is the possibility to manage the audio players in a customizable way [[✱ Check the tester](https://shapegroup.github.io/kimera-tester/audio.html)] . This is the most complex structure you can currently reference (but you can do better):
 
 ```
+<span class="audiobox">
 
-    <audio controls>
-        <source src="url.ogg" type="audio/ogg">
-        <source src="url.mp3" type="audio/mpeg">
-        <p> Sorry, your browser doesn't support audio elements. </p>
-    </audio> 
+    <audio type="audio/mpeg" preload muted src="..."></audio>
 
+    <figure><img src="..."/></figure>
+
+    <div class="display">
+
+        <hx class="title">Title of audio</hx>
+        <p class="descrition">This is a description of records</p>
+        <div class="controls">
+            <div class="loop"></div>
+            <div class="play"></div>
+            <div class="timeline"></div>
+            <div class="volume"></div>
+        </div>
+        <div class="duration">
+            <p>00:00:00 / 00:00:00</p>
+        </div>
+
+    </div>
+
+</span>
 ```
-
 
 &nbsp;
 
@@ -1340,31 +1356,25 @@ Standard (wide) audio player.
 
 &nbsp;
 
-### ░░ anchors type & .top
-All anchor scrolls are animated automatically-
+### ░░ inner anchorsx
+All anchor scrolls are animated automatically.
 
 ```
-
-    <a href="#my_section_name"></a> //anchor in a page
-    <div name="my_section_name"> //smooth scroll on target
+<a href="#my_section_name"></a> //anchor in a page
+<div name="my_section_name"> //smooth scroll on target
        ....
-    </div> 
-
+</div> 
 ```
 
-"top" remains the anchor to go back to the top of the page automatically calculating how much time it will take based on what has already scrolled.
+"top" _(undercheck on 2.8)_ remains the anchor to go back to the top of the page automatically calculating how much time it will take based on what has already scrolled.
 
 ```
-    <body>
-
-        .../viewport...
-
-        <div class="top">
-            <img src="icon" alt="on top now" />
-        <div>
-
-    </body>
-
+<body>
+    .../viewport...
+    <div class="top">
+        <img src="icon" alt="on top now" />
+    <div>
+</body>
 ```
 
 
