@@ -1236,6 +1236,34 @@ read more on [[image management on tester ✱](https://shapegroup.github.io/kime
 ---
 &nbsp;
 
+### ░░ icons
+The framework handles icons in several ways: as text, as an image and as an animation.
+
+A useful model of the result obtained can be found in the [[tester ✱](https://shapegroup.github.io/kimera-tester/icons.html)]
+
+An exemple of icon management:
+
+```
+// static exemple
+<i class="icon">
+    <img src=.... />
+</i>
+
+// or if you wont animate or svg
+<i class="icon myanimation">
+    <svg viewBox="0 0 25 25" xmlns="http://www.w3.org/2000/svg"><path ....></path></svg>
+</i>
+```
+
+It is to be made known that:
+A) the framework does not natively manage third-party animations
+B) even if this is already applicable, buttons have a more specific icon system
+
+
+&nbsp;
+---
+&nbsp;
+
 ### ░░ videobox
 Different types of classes dedicated to video type this css ratio options.
 You can see more pratical exemple on: [[✱ TEST OF HTML VIDEOS](https://shapegroup.github.io/kimera-tester/video.html)]
