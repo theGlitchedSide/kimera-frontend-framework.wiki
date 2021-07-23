@@ -1341,7 +1341,7 @@ From v 2.8.x there is the possibility to manage the audio players in a customiza
 ---
 &nbsp;
 
-### ░░ inner anchorsx
+### ░░ inner anchors
 All anchor scrolls are animated automatically.
 
 ```
@@ -1361,7 +1361,6 @@ All anchor scrolls are animated automatically.
     <div>
 </body>
 ```
-
 
 &nbsp;
 ---
@@ -1419,14 +1418,6 @@ type-y = standard vertical autospaced menu asset.
 
 ```
 
-
-
-&nbsp;
-
----
-
-&nbsp;
-
 ### ░░ flange-
 Flange is a sub-member of the "<a href="https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES#-navtype-">nav type</a>". It is used to generate a flying box that is positioned relative to the link that activates it.
 
@@ -1435,13 +1426,11 @@ The types of flanges are:
 ```
   // div = wide flange, span = partial flange
   // -top -right -bottom -left
-  <xxx class="flange-top"> Content... </xxx> 
+  <x class="flange-top"> Content... </x> 
 ```
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ## Step by step from start<br />
