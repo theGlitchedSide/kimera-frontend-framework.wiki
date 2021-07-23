@@ -11,7 +11,7 @@ How to:<br>
 &nbsp;&nbsp;[- CLASSES](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/CLASSES)<br>
 &nbsp;&nbsp;[- UI ASSET](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/UI-ASSET)<br>
 &nbsp;&nbsp;[- UPLOADER](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/UPLOADER)<br>
-&nbsp;&nbsp;[- DRAG&DROP](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/DRAGNDROP)<br>
+&nbsp;&nbsp;[- DRAG & DROP](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/DRAGNDROP)<br>
 &nbsp;&nbsp;[- EFFECTOR](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/EFFECTOR)<br>
 &nbsp;&nbsp;[- THEME](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/THEME)<br>
 ____
