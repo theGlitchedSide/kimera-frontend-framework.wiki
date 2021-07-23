@@ -67,6 +67,23 @@ In this example we can better understand their phrasing:  [[✱ Wide&Parts](http
 &nbsp;
 
 
+### ░░ text amd articles management
+Another important issue to keep in mind is the management of texts and articles.
+
+Remember that for this framework "text and layout" are two different things.
+
+If you place a list in a text element (article) it will be in one way, vice versa in a layout element it will be in another.
+
+To understand better and in a practical way, look at the [[✱ online tester](https://shapegroup.github.io/kimera-tester/text.html)].
+
+
+
+
+&nbsp;
+---
+&nbsp;
+
+
 ### ░░ .mode-web & mode-app
 "mode-x" is the system with which the framework determines if the layout of  viewports main will be oriented to the app. software or the native web
 
