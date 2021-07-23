@@ -1090,6 +1090,7 @@ A little extra:
 &nbsp;
 
 ### ░░ .text-group & .period _(a text periods or text elements group)_
+read more on  [[text management on tester ✱](https://shapegroup.github.io/kimera-tester/text.html)]
 > THIS SECTION IS DEPRECATED FROM 2.8.X, ACUALLY textgroup CLASS IS ONLY EXTRA INTO THEME.CSS
 
 &nbsp;
@@ -1131,6 +1132,7 @@ B text move text align.
 ### ░░ .ellipsis , ellipsis-child-[N]
 
 Simple truncator of sentences "for that singular line".
+read more on  [[text management on tester ✱](https://shapegroup.github.io/kimera-tester/text.html)]
 
 ```
     <p class="ellipsis"> Lorem ipsum dolor sit amet ... <p>
@@ -1160,6 +1162,8 @@ ellipsis-child now has an attribute that allows you to truncate the text contain
 
 ### ░░ List type
 In the framework, everything that is not inserted in a "text" context (text-group or period or p or native text elements) is layout. In fact the "ul" and "ol" can change appearance from a simple bullet-based list to different types of menus / lists.
+
+read more on  [[text management on tester ✱](https://shapegroup.github.io/kimera-tester/text.html)]
 
 Exemple:
 
@@ -1194,37 +1198,25 @@ In the same way if placed in a _text-group_ or _period_ they would become classi
 > note: In any case, to create a good menu, test the example available on the basic theme.
 
 &nbsp;
-
 ---
-
 &nbsp;
 
-### ░░ .autocrop
-Cropped & autocentered image in a wrap  _(now is pure css / no sub structs)_
+### ░░ image, picture, crop resolutions & .autocrop
+read more on [[image management on tester ✱](https://shapegroup.github.io/kimera-tester/images.html)]
+
 ```
 
+    // centering and crop images
     <div class="autocrop" style="heigth:XXXpx;">
         <img src="url" alt="" />
     </div>
 
-    or better:
+    / or better:
     <picture class="autocrop" style="heigth:XXXpx;">
         <img src="url" alt="" />
     </picture >
 
-```
-
-&nbsp;
-
----
-
-&nbsp;
-
-### ░░ image & crop resolutions
-hide/show image elements via media-query.
-
-```
-
+    // hide/show image elements via media-query
     <picture>
         <img class="max-resolution" src="url" alt="" />
         <img class="medium-resolution" src="url" alt="" />
@@ -1241,9 +1233,7 @@ hide/show image elements via media-query.
 ```
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ videobox
@@ -1315,13 +1305,10 @@ types of url accepted:
 ```
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ .audiobox 
-
 From v 2.8.x there is the possibility to manage the audio players in a customizable way [[✱ Check the tester](https://shapegroup.github.io/kimera-tester/audio.html)] . This is the most complex structure you can currently reference (but you can do better):
 
 ```
@@ -1351,9 +1338,7 @@ From v 2.8.x there is the possibility to manage the audio players in a customiza
 ```
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ inner anchorsx
@@ -1379,9 +1364,7 @@ All anchor scrolls are animated automatically.
 
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ nav.type- 
