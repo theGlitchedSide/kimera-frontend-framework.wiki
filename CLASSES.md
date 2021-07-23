@@ -1366,8 +1366,10 @@ All anchor scrolls are animated automatically.
 ---
 &nbsp;
 
-### ░░ nav.type- 
+### ░░ navs .type- 
 The nav types are excellent systems to create "top menu" for the web, software or "tools & option menu" in style photoshop. It only depends on how you love to manage them via custom css
+
+You can see in action on [✱ tester]
 
 all this thanks to the native formatting provided by the framework that automatically equalizes the "slots" (in the example the links) and the "<a href="https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES#-flange-">flanges</a>" that activate (if you have them)
 
