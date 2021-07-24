@@ -8,6 +8,8 @@ ___
 How to:<br>
 &nbsp;&nbsp;[- INSTALL](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/INSTALL)<br>
 &nbsp;&nbsp;[- VIEWS TYPES](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/VIEWS)<br>
+&nbsp;&nbsp;[- BASIC CONCEPTS](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/BASIC)<br>
+&nbsp;&nbsp;[- LOADER & LAZY](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/LOADER&LAZY)<br>
 &nbsp;&nbsp;[- CLASSES](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/CLASSES)<br>
 &nbsp;&nbsp;[- UI ASSET](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/UI-ASSET)<br>
 &nbsp;&nbsp;[- FILE LOADER](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/FILELOADER)<br>
