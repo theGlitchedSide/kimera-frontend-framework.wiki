@@ -97,11 +97,63 @@ Since the system will try to fix things based on the preset or, alternatively, s
 
 All the practical examples that we will present from now on can be found on: [online tests](https://shapegroup.github.io/kimera-tester/fileloader.html) - [html tester page](https://github.com/ShapeGroup/kimera-tester/blob/main/fileloader.html)
 
+This is a tipical one row structure for upload a single image:
+```
+<div class = "fileloader MY_LAYOUT_CLASS"
+     data-settings = "[type:single, preview:true, converter:true]"
+     data-compressor = "[image-quality:35, image-resolution:50x50]">
 
-....................
+    <div class="display"><!--auto-populated--></div>
 
+    <div class="button-file">
+        <input type="file" size="0.5" maxsize="1.5" minlength="1" maxlength="1" accept="png, jpeg, jpg, webp"/>
+        <label>Upload an image</label>
+    </div>
 
-You may be wondering how the system divides files, which ones are accepted and with which mimes.
+</div>
+```
+
+This is a simple a super basic exemple for upload an element. Obviously it is not always so simple ... as the files are multiple things, in fact, need automatisms that simplify the process.
+
+Another exemple but with multiple files an display result in a list:
+
+```
+<div class="fileloader"
+     data-settings="[type:listed, sortable:true, converter:true, preview:true, titlelabel:true, metalabel:true, linked:true, deleter:true, grabber:true]"
+     data-compressor="[image-quality:75, image-resolution:300x300]">
+
+    <div class="display" style="height:50vw; max-height:25vh;">
+    </div>
+
+    <hr/>
+
+    <div class="grid-x gap-10">
+
+        <div class="box-[70-70-100]">
+
+            <div class="button-file">
+                <input type="file" multiple size="5120" maxsize="5120" minlength="1" maxlength="25" />
+                <label>upload and refresh all files</label>
+            </div>
+
+        </div>
+
+        <div class="box-[30-30-100]">
+
+            <div class="button-sendnow">
+                <a rel="nofollow">UPLOAD NOW</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+```
+
+The logic is the same for wall and grid ... with the only difference that you have to say how many columns or which cut the boxes will have.
+
+Having said how much you may be wondering how the system divides files, which ones are accepted and with which mimes.
 
 Remember that, first of all, you decide the quantity, weights and types of extensions in the button-file, then, the system will divide things following this list ... or the binary ... or it will return an incompatible one.
 
