@@ -98,23 +98,23 @@ Another example of basic buttons:
       <input type="text" placeholder="your text" />
    </div>
 
-   <div class="button-text">
+   <div class="button">
       <input type="email" placeholder="your@email.com" />
    </div>
 
-   <div class="button-text">
+   <div class="button">
       <input type="search" placeholder="search now" />
    </div>
 
-   <div class="button-text">
+   <div class="button">
       <input type="url" placeholder="www.yoursite.com" />
    </div>
 
-   <div class="button-text">
+   <div class="button">
       <input type="tel" placeholder="+39 000 00 00 0000" pattern="[0-9]{10}" />
    </div>
 
-   <div class="button-text">
+   <div class="button">
       <textarea> .. </textarea>
    </div>
 
@@ -126,7 +126,7 @@ After interacting with a button, the framework returns the value chosen by the u
 
 a) value of the text in a P tag inside the <br /> button
 b) value in the original input (where possible).
-c) wherever possible, as for future versions, within the ui object (example: ui.selectbox [2] ....).
+c) wherever possible, as for future versions, within the ui object (example: ui.selectbox[2] ....).
 
 &nbsp;
 
@@ -136,12 +136,12 @@ A simple label format
 
 ```
 
-   <div class="button disabled">
+   <div class="button">
       <label> Label </label>
    </div>
 
    another complex exemple...
-   <div class="button-text clearized disabled">
+   <div class="button clearized disabled">
       <label> Label </label>
    </div>
 
@@ -154,14 +154,13 @@ A simple label format
 icon tries to position any image in the correct way on a button
 
 ```
-
-   <button class="button-action">
-      <img class="before" src="data:image/svg+xml;utf8;base64, --- " />
-      <img src="data:image/svg+xml;utf8;base64, --- " />
-      <img class="after" src="data:image/svg+xml;utf8;base64, --- " />
-   </button>
-
+<div class="button">
+   <img class="before" src="data:image/...">
+   <img class="center" src="data:image/...">
+   <img class="after" src="data:image/...">
+</div>
 ```
+alternatively you can always use the [[standard icons](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/CLASSES#-icons)]
 
 &nbsp;
 
