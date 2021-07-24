@@ -55,3 +55,16 @@ Let's start from the basics:
 
 Being a superstructure it has no real constraints but presets ( You can find the practical behavior and examples of the various presets on the online [[tester](https://shapegroup.github.io/kimera-tester/fileloader.html)] ).
 
+The system will automatically load everything that a javascript fileReader can read ... whether it looks like an image format or an unknown file... loaded in binary chunks. Remember, however, it will do all of this via client and not all devices hold large objects, especially if you have multiple files.
+
+Speaking of single files or multiples ... this is the basis on which everything is divided ... let's analyze the types, you have a preset for...
+
+Single File load:
+- type:single
+
+Multiple Files loads:
+- type:listed
+- type:grid
+- type:wall
+
+As you can already guess, the type will tell the system how to build the output inside the "display"
