@@ -291,18 +291,32 @@ The last thing to know. From 2.8 on, it is possible to drag and drop the months 
 
 &nbsp;
 
-### ░░ .button-time
+### ░░ .button-clock (ex button-time)
 
-A simply a method to select the time of a potential appointment.
-_Note: In the current version, customizable time bands are not yet available_
+A simply a method to select the time of a potential appointment via clock.
+You can set in hidden input a value, min and max range of hours.
+an exemple:
 
 ```
+<div class="button-clock">
+    <input type="hidden" name="" value="09:30" min="06:00" max="16:00">
+    <label>Hours:Minutes</label>
+</div>
+```
 
-   <div class="button-time">
-      <p>Hours:Minutes</p>
-      <input type="time">
-   </div>
+&nbsp;
 
+### ░░ .button-chronos
+
+Progressive count, or countdown, of time.
+
+an exemple:
+
+```
+<div class="button-chronos -reversed">
+    <input type="hidden" name value>
+    <label>HOURS:MINUTES:SECONDS</label>
+</div>
 ```
 
 &nbsp;
@@ -312,14 +326,11 @@ _Note: In the current version, customizable time bands are not yet available_
 Number slider with + and - button to select a value in a defined range
 
 ```
-
-   <div class="button-number">
-      <span> <p>-</p> <span> // an icon is more recommended ...
-      <span> <p>+</p> <span>
-      <div><!--automatic displayed numbers--></div>
-      <input type="number" min="-100" max="100" value="0" readonly />
-   </div>
-
+<div class="button-number">
+    <input type="number" min="-20" max="20" value="0" readonly />
+    <span>+</span>
+    <span>-</span>
+</div>
 ```
 
 &nbsp;
@@ -341,81 +352,84 @@ __step = "n%"__ the value, in the sliding direction of the cursor<br />
 
 
 ```
-
-   <div class="button-range">
-
-      <div class="labels">
-         <span>min</span>
-         <span>max</span>
-      </div>
-
-      <div class="sliders">
-
-         <span class="monitor"><p>0</p></span>
-
-         <input type="range" value="-90" min="-100" max="100" /><span></span><b></b>
-
-         ....
-
-         it is possible to color the reference bar through the appropriate span:
-
-         <input type="range" value="-90" min="-100" max="100" step="20%" />
-         <span tyle="background:violet;"></span><b></b>
-
-
-      </div>
-
+<div class="button-range">
+   <label><small>min</small><small>max</small></label>
+   <div class="sliders">
+      <span class="monitor"><small>0</small></span>
+      <input type="range" value="-10" min="-10" max="10"/><span></span><b></b>
+      <input type="range" value="-0" min="-10" max="10"/><span></span><b></b>
+      <input type="range" value="10" min="-10" max="10"/><span></span><b></b>
    </div>
-
-   // Note: Not raccomended. Not good compatibility (Updates are in progress)
-
+</div>
 ```
 
 &nbsp;
 
+### ░░ .button-rating
+
+simple stars rating system
+
+```
+<div class="button-rating">
+    <input type="hidden" value="3" readonly />
+    <span class="stars"></span>
+</div>
+```
+
+
+&nbsp;
+
+### ░░ .button-password
+
+simple password hide/show system
+
+```
+<div class="button-password">
+   <input type="text" value="" placeholder="Write your pass"/>
+   <input type="password" value="" placeholder="Write your pass"/>
+   <img alt="hide/show" title="show your password" src="...." />
+   <img alt="hide/show" title="hide your password" src="..." />
+</div>
+```
+see [html exemple](https://github.com/ShapeGroup/kimera-tester/blob/7976af7026fedae148523c5524a88b3a386944c7/buttonskit.html#L426) for have an svg icons equal of [demo](https://shapegroup.github.io/kimera-tester/buttonskit.html)
+
+&nbsp;
 
 ### ░░ .button-checkbox & .button-radio
 
 ```
 
-   <div class="button-checkbox">
-      <p class="before">mini label &nbsp;&nbsp;</p>
-      <input type="checkbox" name="checkbox" />
-      <span></span>
-      <p class="after"> &nbsp;&nbsp; mini label</p>
-   </div>
+<div class="button-checkbox">
+    <input type="checkbox" name value="1" />
+    <label>mylabel</label>
+</div>
 
-   and...
- 
-   <div class="button-radio">
-      <p class="before">mini label &nbsp;&nbsp;</p>
-      <input type="radio" name="radio" />
-      <span></span>
-      <p class="after"> &nbsp;&nbsp; mini label</p>
-   </div>
-
-   note: before & after can be used on each button
+<div class="button-radio">
+    <input type="radio" name="namelayer" value="1" />
+    <label>mylabel</label>
+</div>
 
 ```
 
 Since version 2.7, if you use a div instead of the spans, the div replaces the icon and creates a selection border occupying the entire area.
+Since version 2.8, the inputs are checked and at the change of state of: checked the value will become true / false 1/0.
 
 You can then build selective actions (yes / not) through a group and radios:
 
 ```
-  <div class="button-group">
-    <div class="button-text">
-      <label>I accept privacy</label>
+<div class="button-group">
+    <div class="button align-[left]">
+        <label>Do you accept?</label>
     </div>
-    <div class="button-radio">
-      <input type="radio" name="" />
-      <div><p>YES</p></div>
+    <div class="button-radio" style="width:150px;">
+        <input type="radio" name="selection"  value="1" checked="true" />
+        <p>YES</p>
     </div>
-    <div class="button-radio">
-      <input type="radio" name="privacy" />
-      <div><p>NOT</p></div>
+    <div class="button-radio" style="width:150px;">
+        <input type="radio" name="selection" />
+        <p>NO</p>
     </div>
-  </div>
+</div>
 
 ```
 
