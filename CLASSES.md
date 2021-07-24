@@ -1106,9 +1106,7 @@ tabs-y: create a vertical tabs;
 ```
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ .spoiler
