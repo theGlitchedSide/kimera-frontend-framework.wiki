@@ -212,3 +212,19 @@ _Note: inside parallax you do not necessarily need the autocrop to create backgr
    fx under costruction
 
 ```
+
+
+<br><br>
+
+---
+
+&nbsp;
+
+## Step by step from start<br />
+Install the files and set up the document. The topic: [[from start to...]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/INSTALL)
+
+## Back: All Ui <br />
+List and use of all buttons of the framework. The topic: [[Ui Assets]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/UI-ASSET) 
+
+## Next: The theme<br />
+How make a theme for the framework. The topic: [[Theme]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/THEME) 
