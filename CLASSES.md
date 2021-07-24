@@ -667,6 +667,7 @@ Basically floating manager.
         <div class="float-right"> ... </div>
     </div>
 ```
+
 &nbsp;
 ---
 &nbsp;
@@ -707,7 +708,6 @@ Simple way for position of element respect his father if absolute, into page if 
 &nbsp;
 ---
 &nbsp;
-
 
 ### ░░ .fit-
 fit-up : overlaps an elemente to the previous one.
@@ -825,9 +825,7 @@ Classes dedicated to the change of state hide/show of an element.
 ```
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ .disabled \ disabled
@@ -843,10 +841,9 @@ Make an element not usable.
 
 
 &nbsp;
-
 ---
-
 &nbsp;
+
 
 ### ░░ .status-active,  .status-off and status---
 Standard way to targetting a active (or not active) status of animation or element.
@@ -868,9 +865,7 @@ Standard way to targetting a active (or not active) status of animation or eleme
 ```
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ .card
@@ -1011,12 +1006,8 @@ _(attention: the css will soon be aligned with the standard. check out these nom
 
 ```
 
-
-
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ .tabs-
