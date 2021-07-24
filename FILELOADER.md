@@ -70,10 +70,23 @@ Multiple Files loads:
 As you can already guess, the type will tell the system how to build the output inside the "display".
 other settings to be combined will be:
 
-- preview:bool (have this file a preview box?)
-- converter:bool (do you wont convert in mimetype?)
-- deleter:bool (do you wont a delete icon for erese it?)
-- titlelabel:bool (do you wont print/change the title of file?)
-- metalabel:bool (do you wont print the weight and type of file?)
-- linked:bool (do you wont print the blob of preview?)
-- grabber:bool (do you it draggable -read more on [drag n drop](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/DRAGNDROP) )
+| settings | value | ... |
+| :---        |    :----:   |:---        |
+| preview     | bool | have this file a preview box? | 
+| converter   | bool | do you wont convert in mimetype? |
+| deleter     | bool | do you wont a delete icon for erese it? |
+| titlelabel  | bool | do you wont print/change the title of file? |
+| metalabel   | bool | do you wont print the weight and type of file? |
+| linked      | bool | do you wont print the blob of preview? |
+| grabber     | bool | do you wont print the drag icon? |
+| sortable    | bool | do you change order of files via drag |
+| boxgap      | Int  | gap of box if grid |
+| boxcut      | 00-00-00 | cut of grid, if grid |
+| wallcols    | 00-00-00 | columns if is vertical grid |
+
+Another settings is the integrated compression of images:
+"image-quality: 0 to 100%" and "image-resolution:NxN"
+
+These two settings will ensure that the image will be calculated optimized both for quality and for maximum size H x W (example max-possibile-height: 300px per max-possibile-witdh: 300px)
+
+All the practical examples that we will present from now on can be found on: [online tests](https://shapegroup.github.io/kimera-tester/fileloader.html) - [html tester page](https://github.com/ShapeGroup/kimera-tester/blob/main/fileloader.html)
