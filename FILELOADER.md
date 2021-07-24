@@ -67,4 +67,13 @@ Multiple Files loads:
 - type:grid
 - type:wall
 
-As you can already guess, the type will tell the system how to build the output inside the "display"
+As you can already guess, the type will tell the system how to build the output inside the "display".
+other settings to be combined will be:
+
+- preview:bool (have this file a preview box?)
+- converter:bool (do you wont convert in mimetype?)
+- deleter:bool (do you wont a delete icon for erese it?)
+- titlelabel:bool (do you wont print/change the title of file?)
+- metalabel:bool (do you wont print the weight and type of file?)
+- linked:bool (do you wont print the blob of preview?)
+- grabber:bool (do you it draggable -read more on [drag n drop](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/DRAGNDROP) )
