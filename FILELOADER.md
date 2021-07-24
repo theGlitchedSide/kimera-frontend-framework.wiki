@@ -96,3 +96,43 @@ These two settings will ensure that the image will be calculated optimized both 
 Since the system will try to fix things based on the preset or, alternatively, send you the mistake you made in the console, it is better to go straight to practice.
 
 All the practical examples that we will present from now on can be found on: [online tests](https://shapegroup.github.io/kimera-tester/fileloader.html) - [html tester page](https://github.com/ShapeGroup/kimera-tester/blob/main/fileloader.html)
+
+
+....................
+
+
+You may be wondering how the system divides files, which ones are accepted and with which mimes.
+
+Remember that, first of all, you decide the quantity, weights and types of extensions in the button-file, then, the system will divide things following this list ... or the binary ... or it will return an incompatible one.
+
+Here is an excerpt from the script:
+
+```
+web gettable:
+'svg' 
+'gif'
+'mjpeg','bmp','jpg','jpeg','png','ico','webp','cur','jpe','jps','jfif'
+'amb','aac','flac','m4a','m4r','mp3','oga','ogg','opus','wav'
+'mp4','f4v','mpeg','m4v','mov','webm','ogv'
+
+binary sound: '8svx','ac3','aiff','au','avr','caf','cdda','cvs','cvsd','cvu','dts','dvms','fap','fssd','gsrt','hcom','htk','ima','ircam','maud','mp2','nist','paf','prc','pvf','ra','sd2','sln','smp','snd','sndr','sndt','sou','sph','spx','tta','txw','vms','voc','vox','w64','wma','wv','wve',
+
+binary media : 'ai','dds','eps','exr','fts','hdr','mng','pam','pbm','pcd','pcx','pfm','pgm','picon','pict','pnm','ppm','psd','ras','sfw','sgi','tga','tiff','tif','wbmp','wpg','x3f','xbm','xdf','xwd','xcf','xpm','cr2','dng','erf','heic','heif','jp2','nef','nrw','orf','pef','pes','raf','rw2'
+
+binary video : '3gp','asf','avi','flv','hevc','m2ts','m2v','mkv','mpg','mts','mxf','swf','ts','vob','wmv','wtv'
+
+
+//compatibility return:
+
+if(!fileextension)      { typed = 'binary-file';   mime = 'not-web-compatible'; }
+else if (issvg)         { typed = 'web-xmlsvg';    mime = 'image/svg+xml'; }
+else if (isgif)         { typed = 'web-gif';       mime = 'image/gif'; }
+else if (isimage)       { typed = 'web-image';     mime = (fileextension=='image/ico') ? 'x-icon' : 'image/png'; }
+else if (issound)       { typed = 'web-audio';     mime = 'audio/mpeg'; }
+else if (isvideo)       { typed = 'web-video';     mime = 'video/mp4'; }
+else if (isbinaryimage) { typed = 'not-web-image'; mime = 'not-web-compatible'; }
+else if (isbinarysound) { typed = 'not-web-audio'; mime = 'not-web-compatible'; }
+else if (isbinaryvideo) { typed = 'not-web-video'; mime = 'not-web-compatible'; }
+else  /*(isfiles)*/     { typed = 'binary-file';   mime = 'not-web-compatible'; }
+```
+
