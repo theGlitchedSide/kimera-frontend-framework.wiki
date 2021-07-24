@@ -1151,9 +1151,19 @@ A little extra:
 ```
 
 &nbsp;
-
 ---
+&nbsp;
 
+### ░░ .progress-
+
+Basic css presentage progress bar.
+
+```
+<div class="progress-[00]"><!--bar upgrade--></div>
+```
+
+&nbsp;
+---
 &nbsp;
 
 ### ░░ .text-group & .period _(a text periods or text elements group)_
@@ -1161,9 +1171,7 @@ read more on  [[text management on tester ✱](https://shapegroup.github.io/kime
 > THIS SECTION IS DEPRECATED FROM 2.8.X, ACUALLY textgroup CLASS IS ONLY EXTRA INTO THEME.CSS
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ .align- & text-
@@ -1191,9 +1199,7 @@ B text move text align.
 ```
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ .ellipsis , ellipsis-child-[N]
@@ -1222,9 +1228,7 @@ ellipsis-child now has an attribute that allows you to truncate the text contain
 > _Note: compared to all the others, it does not have the rule of writing the numbers in 01,02,03._
 
 &nbsp;
-
 ---
-
 &nbsp;
 
 ### ░░ List type
