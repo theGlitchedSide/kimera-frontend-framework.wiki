@@ -188,12 +188,13 @@ If everything is ok, a visa will appear and, if multiple files, the box to open 
 
 &nbsp;
 
-### ░░ .button-select
+### ░░ .button-select & .button-dropdown
 
-At the click automatically generates an outbox (to be stylized via theme) for the selection of elements.
+Select, at click, generates an outbox (to be stylized via theme) for the selection of elements.
+Dropdown, at click,  generates a relative panel.
 
 ```
-<div class="button-select">
+<div class="button-select"> // or dropdown
 
     <input type="hidden" name value>
     <input type="search" placeholder="Search start with..." value>
@@ -228,40 +229,65 @@ At the click automatically generates an outbox datepicker (to be stylized via th
 The datepicker is one of the most complex ui present.
 This is because there are many variations of reading and date format all over the world. Not being able to know where you will publish your work we have provided the button of different options:
 
-table format:<br />
+- *set a table format:*<br />
 _table types built month by month_<br />
 __UTC__: The count of the days and the week starts from Sunday<br />
 __EUR__: The counting of the days and the week starts from Monday<br />
 
-date format :<br />
-_in short is the "Day Month Year" type output for users (in the P tag)_<br />
+- *set a date format*<br />
+_in short is the "Day Month Year" type output for users (in the output label)_<br />
 __DMY DYM MYD MDY YDM YMD__
 
-_-compact_<br />
+- *set a -compact design*<br />
 _attribute class that allows you to delete the extra rows of the days table_
+
+<br />
+from 2.8:<br />
+<br />
+
+- *recuve a start value*
+_exemple: value="10-12-2019"_
+
+- *set date range available*
+_exemple: min="2015" max="2015"_
+
+- *set if multiple date (not raccomented)*
 
 &nbsp;
 
 exemple:
 
 ```
+// classic compact
+<div class="button-date UTC MDY -compact">
+   <input type="hidden" value name />
+   <label>Select a date...</label>
+</div>
 
-   <div class="button-date UTC MDY -compact">
-      <p>calendar...</p>
-      <input type="text" value="Select a calendar date" />
-   </div>
+// typically European format:
+<div class="button-date EUR DMY">
+   <input type="hidden" value name />
+   <label>Select a date...</label>
+</div>
 
-   typically European format:
+// classic whit start date, min and max
+<div class="button-date EUR DMY">
+   <input type="hidden" value="10-12-2019" name="" min="2015" max="2015"/>
+   <label>10-12-2019</label>
+</div>
 
-   <div class="button-date EUR DMY">
-      <p>calendar...</p>
-      <input type="text" value="Select a calendar date" />
-   </div>
-
+// checkin/out dates:
+<div class="button-date EUR DMY">
+    <input type="hidden" name value/>
+    <input type="hidden" name value/>
+    <label>Select a date...</label>
+</div>
 ```
 
-An important note: It is advisable to retrieve the data of the user choice through the input and not the P tag.
+An important note: It is advisable to retrieve the data of the user choice through the input and not the label tag.
 This is because the input will always express in international terms (YMD) the value chosen regardless of the settings on the user into the Ui.
+
+The last thing to know. From 2.8 on, it is possible to drag and drop the months and years to facilitate use on the mobile.
 
 &nbsp;
 
