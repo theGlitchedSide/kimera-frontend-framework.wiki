@@ -31,3 +31,14 @@ If you like this project, you would like to click on the ★ above the [github p
 
 # FILE LOADER SYSTEM
 
+The file loader is an expansion of the system. Precisely a logical superstructure ui/js of button-files with drag and drop and file reader. Its purpose is to upload files to ui before uploading. The uploaded files are returned in object form and ready to pieces.
+
+Being a superstructure it has no real constraints but presets.
+
+But let's start from the basics:
+
+```
+
+
+
+```
