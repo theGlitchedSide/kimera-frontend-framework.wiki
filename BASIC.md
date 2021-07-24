@@ -31,7 +31,6 @@ If you like this project, you would like to click on the ★ above the [github p
 
 # BASIC CONCEPTS TO KNOW
 
-
 &nbsp;
 
 ---
@@ -86,3 +85,17 @@ Since version 2.7 it has replaced the viewport-x class with a new mechanism to t
 
 The topic was discussed in this section: [[✱ Viewport](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/VIEWS)]
 
+
+&nbsp;
+
+<br><br>
+
+---
+
+&nbsp;
+
+## Prev Step<br />
+The views types. The topic: [[views]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/VIEWS)
+
+## Framework basic concepts<br />
+The document loader or lazy an element. The topic: [[loader & lazy]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/LOADER&LAZY) 
