@@ -77,16 +77,22 @@ other settings to be combined will be:
 | deleter     | bool | do you wont a delete icon for erese it? |
 | titlelabel  | bool | do you wont print/change the title of file? |
 | metalabel   | bool | do you wont print the weight and type of file? |
+| previewicons| bool | do you wont print the preview icon? |
 | linked      | bool | do you wont print the blob of preview? |
 | grabber     | bool | do you wont print the drag icon? |
 | sortable    | bool | do you change order of files via drag |
+| filters     | bool | do you wont print an extra icon? (exemple, an icon for filter style intagram) |
 | boxgap      | Int  | gap of box if grid |
 | boxcut      | 00-00-00 | cut of grid, if grid |
 | wallcols    | 00-00-00 | columns if is vertical grid |
+| chunksize   | 00000000 | quantity of bit for chunks (stay easy, it's not required) |
+| customized  | bool | do it have got customized buttons? | 
 
 Another settings is the integrated compression of images:
 "image-quality: 0 to 100%" and "image-resolution:NxN"
 
 These two settings will ensure that the image will be calculated optimized both for quality and for maximum size H x W (example max-possibile-height: 300px per max-possibile-witdh: 300px)
+
+Since the system will try to fix things based on the preset or, alternatively, send you the mistake you made in the console, it is better to go straight to practice.
 
 All the practical examples that we will present from now on can be found on: [online tests](https://shapegroup.github.io/kimera-tester/fileloader.html) - [html tester page](https://github.com/ShapeGroup/kimera-tester/blob/main/fileloader.html)
