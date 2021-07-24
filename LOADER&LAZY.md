@@ -108,3 +108,17 @@ other exemple:
     </div>
 </div>
 ```
+
+&nbsp;
+
+<br><br>
+
+---
+
+&nbsp;
+
+## Prev Step<br />
+The basic concepts of framework. The topic: [[views]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/BASIC)
+
+## Framework basic concepts<br />
+All classes and main elements of framework. The topic: [[classes]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/CLASSES) 
