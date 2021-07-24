@@ -33,12 +33,25 @@ If you like this project, you would like to click on the ★ above the [github p
 
 The file loader is an expansion of the system. Precisely a logical superstructure ui/js of button-files with drag and drop and file reader. Its purpose is to upload files to ui before uploading. The uploaded files are returned in object form and ready to pieces.
 
-Being a superstructure it has no real constraints but presets.
-
-But let's start from the basics:
+Let's start from the basics:
 
 ```
+<div class = "fileloader"
+     data-settings = "[ my settings option ]"
+     data-compressor = "[ compression option ]">
 
+    <div class="display">
+        <!--visual ui output (ex: grid of image loaded) -->
+    <div>
 
+    <!-- the button file of framework-->     
+    <div class="button-file">
+        <input type="file" options... />
+        <label>Load a file</label>
+    </div>
 
+</div>
 ```
+
+Being a superstructure it has no real constraints but presets ( You can find the practical behavior and examples of the various presets on the online [[tester](https://shapegroup.github.io/kimera-tester/fileloader.html)] ).
+
