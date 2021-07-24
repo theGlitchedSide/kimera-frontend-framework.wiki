@@ -1,18 +1,33 @@
-***
+---
+
+[![](https://img.shields.io/badge/_⚠_WARNING_!!_-orange.svg)]()
+
+<b>THIS REPOSITORY WILL BE UPDATED TO VERSION 2.8.X IN DAYS...
+PLEASE LEAVE THE MAXIMUM CONTENT POSSIBLE ON YOUR SITES AND DO NOT USE CDNs.
+THANK YOU </b>
+
+[![](https://img.shields.io/badge/_⚠_IMPORTANT!!_-gray.svg)]()
+
+Kimera CSS is approaching its peak. Over the next 4 months we will build the last parts and prepare the work for major changes and new projects combined. These steps towards the future will necessarily involve: change of name, development agency, and obsolescence of all the static urls currently in use.
+
+It will be a profound transformation.
+we invite everyone to download and update the packs used to avoid finding themselves with no references on their sites and apps. In summary "**don't rely on cdn! They will probably be lost**"
+
+thank you all.
+
+---
+
+If you like this project, you would like to click on the ★ above the [github page](https://github.com/ShapeGroup/kimera-frontend-framework) and follow us on the official fanpage: [kimera framework](https://www.facebook.com/KimeraFramework)
+
+---
 
 &nbsp;
 
 ![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/smallban.theme.jpg)
 
-<hr>
+&nbsp;
 
-[![](https://img.shields.io/badge/::::::WARNING!!::::::-orange.svg)]()
-<br><b>THIS REPOSITORY WILL BE UPDATED TO VERSION 2.8.X IN DAYS...
-PLEASE LEAVE THE MAXIMUM CONTENT POSSIBLE ON YOUR SITES AND DO NOT USE CDNs.
-THANK YOU </b>
-
-<hr>
-
+---
 
 &nbsp;
 
@@ -22,11 +37,13 @@ THANK YOU </b>
 
 &nbsp;
 
-___
+---
 
 &nbsp;
 
 ## CORE CSS Vs THEME COMPILED
+
+
 Unlike other frameworks, this divides what is necessary and immutable from everything that is a stylistic issue. The task of the Core is precisely that of "setting each element in the correct way", that of the Theme is "making it user friendly ... beautiful".
 
 This answers one of the oldest questions on the framework: "why the core is in css and the theme is in less?"
@@ -35,31 +52,19 @@ The Core system is pure css because it is compatible with every type of compiler
 
 Once loaded the k-core folder (or however included via cdn) it is the turn of the theme. Then copy the k-theme folder inside your root.
 
-Open the folder you will find these files:
+`/k-theme/theme.css -> It's the basic file of theme.`
 
-| path | file | |
-|:---:|:---:|:---|
-| k-theme/ |  | folder contains everything (remember to save any loader and spinner in).
-| k-theme/ | theme.css | It's the final result that will go to your site / app / software | 
-| k-theme/ | theme.less | It contains all the files to be compiled |
-| k-theme/ | --stylist.less | It contains the whole theme with its variables and components |
-| k-theme/ | --web.less | for web <i>suggestion</i> |
-| k-theme/ | --app.less | for app <i>suggestion</i> |
-| k-theme/ | --desk.less | for desktop software <i>suggestion</i> (electron is under costruction) |
-
-Since it is impossible, even if each part is perfectly connected, that the theme can manage every single element of a site, an app and even a software, we suggest there are "**--app**" for the typical elements of the app design, "**--web** "for the site,"**--desk**"for the software. In these three files
-
+we suggest to create a "**app.css**" ,"**web.css**,**desk.cc**" for the software for all types of custimez details.
 
 &nbsp;
-
 ___
-
 &nbsp;
 
-## INTO THE STYLIST.LESS
+## INTO THE THEME LOGIC
 &nbsp;
 
 > We state that the stylist could be modified and structured in a thousand different ways (it depends on you) but, to maintain maximum compatibility, it is advisable to maintain a scheme like the one provided in the demo provided.
+
 > To this end, we advise you to think in terms of "_params and properties of the theme_", ie recyclable nomenclature between a site and another (or app or software)
 
 &nbsp;
