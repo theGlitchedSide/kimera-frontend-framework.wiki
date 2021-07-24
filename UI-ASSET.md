@@ -29,81 +29,52 @@ If you like this project, you would like to click on the ★ above the [github p
 
 &nbsp;
 
-# API - ALL BUTTON & UI ASSETS
+# ALL BUTTONS & UI ASSETS
 
-**(ctrl/⌘+F and find)** // **Find here the fastest help on the class you have doubts about.**
-
-
-![](https://placehold.it/15/daa235/000000?text=+) `/!\ some link of the reference may not work. JsFiddle Playground is under costruciton ... be patient.`<br/>
-
-&nbsp;
-
-___
+---
 
 &nbsp;
 
 ### ░░ PREMISE
 
-In this section we will describe all the current "ui", the stylized buttons and everything that surrounds them. The native theme manages these elements with three classes: "button", "button-action" and "button-text". In practice: standard, the clickable version and the version with text input.
+In this section we will describe all the current "ui", the stylized buttons and everything around them.
 
-Some things to know before you start:
+Why did we build all this? Simple ... Most of the web UI is not directly editable via CSS. It was therefore necessary to generate constructs capable of emulating them. HTML superstructures that, to clarify the idea, serve to make what is normally a gray interface with few possibilities user friendly. These "special structures" make the cross-browser user interface more usable and certainly more interesting for the user. Most of these structures are enclosed in simple outboxes (or modals, or offboxes, maybe you know them that way) pre-generated and editable in style thanks to the theme.
 
-Most of the web user interface is not directly editable via CSS. It was therefore necessary to generate constructs capable of emulating them. HTML superstructures that, to clarify the idea, serve to make user friendly what is normally a gray interface with few possibilities. These "special structures" make the cross-browser user interface more usable and certainly more interesting for the user. Most of these structures are enclosed in simple outboxes (or modals, so to speak) pre-generated and modifiable in style by theme.
+Since version 2.8 the system has been optimized in various aspects, including usability, stability and the implementation of some new buttons.
+From now on, just use the button class to set its size and normalize everything. It will then be via theme that you will manage the appearance of the latter or the modals that derive from it.
 
-The system prefers a "concept wrap". To simplify, although in some cases the classes work if applied directly to an input:
+Remember that the system prefers a "concept wrap".
+To simplify, although in some cases the classes work when applied directly to an input: 
 
 ```
+// Exemple 1: in many cases this is an excellent solution for usability.
 
-   exemple 1: in many cases this is an excellent solution for usability.
+<a class="button"> my button link </a>
+<button class="button"> ... </button>
 
-   <a class="button"> my button link </a>
-   <button class="button"> ... </button>
+//Exemple 2:
 
-   exemple 2:
-
-   <a class="button" target="_self" href=" ... ">
-      <img class="before" src="data:image/svg+xml;base64, PHN2ZyB ... " />
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-      MY WHATSAPP
-   </a>
-
+<a class="button" target="_self" href=" ... ">
+   <img class="before" src="data:image/svg+xml;base64, PHN2ZyB ... " />
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+   MY WHATSAPP
+</a>
 ```
 
 However, the appropriate standard remains a winding in the div / span
 (_ so ... it's not mandatory but now it can be done_). Trust ... it has its advantages.
 
 ```
+<div class="button"> ... </div>
+<span class="button"> ... </span>
+```
 
-   <div class="button"> ... </div>
-   <span class="button"> ... </span>
+Another example of basic buttons: 
 
 ```
 
-You can keep the format of the ui and modify or create new ones simply by extending the nomencrature as an example.
-
-```
-
-   <div class="button-mycustomclass">
-     ...
-   </div>
-
-```
-
-After interacting with a button, the framework returns the value chosen by the user in two different formats:
-
-a) text value in a P tag inside the button<br />
-b) value in the original input (whenever possible).
-
-Below is a list of the button elements available ...
-
-&nbsp;
-___
-
-&nbsp;
-
-### ░░ generic .button \ .button-action
-
-```
+   // or for actions
 
    <div class="button">
       <a>link</a>
@@ -117,24 +88,13 @@ ___
       <input type="submit" value="SUBMIT" />
    </div>
 
-
    <div class="button">
       <input type="reset" value="RESET" />
    </div>
 
+   // or for text
 
-  note: in these cases it is possible to directly use the button class on the native elements, but we do not recommend it.
-
-
-```
-
-&nbsp;
-
-### ░░ all .button-text
-
-```
-
-   <div class="button-text">
+   <div class="button">
       <input type="text" placeholder="your text" />
    </div>
 
@@ -158,9 +118,9 @@ ___
       <textarea> .. </textarea>
    </div>
 
-  note: in these cases it is possible to directly use the button class on the native elements, but we do not recommend it.
-
 ```
+
+all buttons can be found in the [[online tester](https://shapegroup.github.io/kimera-tester/buttonskit.html)]
 
 &nbsp;
 
