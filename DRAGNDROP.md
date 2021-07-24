@@ -104,4 +104,20 @@ window.onload = () =>
 ```
 You can see [[✱ here](https://shapegroup.github.io/kimera-tester/dragandrop.html)] an example of the system in a practical way.
 
-In the end... Pay attention to what you store in the containers. Remember that the framework will store the contents of the latter. Not all clients have enough potential for large json's.
+In the end... Pay attention to what you store in the containers. Remember that the framework will store the contents of the latter. Not all clients have enough potential for large json.
+
+
+<br><br>
+
+---
+
+&nbsp;
+
+## Step by step from start<br />
+Install the files and set up the document. The topic: [[from start to...]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/INSTALL)
+
+## Back: All Ui <br />
+List and use of all buttons of the framework. The topic: [[Ui Assets]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/UI-ASSET) 
+
+## Next: The Effector add-on<br />
+How make an interaction effect direct via framework. The topic: [[Effector]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/EFFECTOR) 
