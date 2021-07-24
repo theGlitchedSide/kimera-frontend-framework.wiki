@@ -91,6 +91,19 @@ The code:
 ---
 &nbsp;
 
+### ░░ .screenmode
+
+The simplest class in the framework.
+Applied to a link it makes the structure full screen or not.
+
+```
+<a class="screenmode">fullscreen on/off</a>
+```
+
+&nbsp;
+---
+&nbsp;
+
 ### ░░  outbox type (modal)
 The outboxes are pop-up panels, which can contain information, structures, menus and modal, applicable to the document.
 
