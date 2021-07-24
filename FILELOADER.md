@@ -136,3 +136,31 @@ else if (isbinaryvideo) { typed = 'not-web-video'; mime = 'not-web-compatible'; 
 else  /*(isfiles)*/     { typed = 'binary-file';   mime = 'not-web-compatible'; }
 ```
 
+All this can be found by extrapolating the data from the UI object.
+
+Here is an example of how to do this from the online demo:
+
+```
+window.onload = () =>
+{
+
+    document.getElementById('testvalues').onclick  = () => print_ui();
+    document.getElementById('testvaluesvialog').onclick  = () => logvalue();
+
+    function logvalue()
+    {
+        console.log("ui.loaderslist : ",ui.loaderslist);
+    }
+
+    function print_ui()
+    {
+        let printer = document.querySelectorAll('#printer')[0];
+        printer.innerHTML = 'Wait/Refresh....';
+        setTimeout(()=>{
+            printer.innerText = JSON.stringify(ui.loaderslist,null,2);
+        },500)
+    }
+}
+```
+ui.loaderslist is list of all file loader in the page.
+
