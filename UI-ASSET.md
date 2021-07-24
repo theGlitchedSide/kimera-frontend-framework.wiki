@@ -529,15 +529,15 @@ in the framework they are directly defined on the theme through suggested classe
 
 &nbsp;
 
-***
+---
 
 &nbsp;
 
 ## Step by step from start<br />
 Install the files and set up the document. The topic: [[from start to...]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL)
 
-## Framework Classes<br />
+## Back: Framework Classes<br />
 List and use of all class of the framework. The topic: [[API - Classes]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES) 
 
-## How to create a theme<br />
-Guideline for make a good theme in kimera framework. The topic: [[GL - Theme]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/GL-::-THEME) 
+## Next: from button-file to load the files<br />
+The file loader, an add-on for read ad upload files via web. The topic: [[GL - Theme]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/FILELOADER) 
