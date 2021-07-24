@@ -122,6 +122,12 @@ Another example of basic buttons:
 
 all buttons can be found in the [[online tester](https://shapegroup.github.io/kimera-tester/buttonskit.html)]
 
+After interacting with a button, the framework returns the value chosen by the user in two different formats:
+
+a) value of the text in a P tag inside the <br /> button
+b) value in the original input (where possible).
+c) wherever possible, as for future versions, within the ui object (example: ui.selectbox [2] ....).
+
 &nbsp;
 
 ### ░░ Labels
