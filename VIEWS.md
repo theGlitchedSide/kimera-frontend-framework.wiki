@@ -220,4 +220,4 @@ In cordova you need to set some additional things to make sure that the app runs
 Install the files and set up the document. The topic: [[from head to viewports]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/INSTALL#head-of-document)
 
 ## Framework basic concepts<br />
-List and use of all the classes of the framework. The topic: [[viewports classes]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/BASIC) 
+List and use of all the classes of the framework. The topic: [[the basic concepts]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/BASIC) 
