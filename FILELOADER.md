@@ -226,7 +226,7 @@ ui.loaderslist is list of all file loader in the page.
 Install the files and set up the document. The topic: [[from start to...]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/INSTALL)
 
 ## Back: All Ui <br />
-List and use of all buttons of the framework. The topic: [[Classes]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/UI-ASSET) 
+List and use of all buttons of the framework. The topic: [[Ui Assets]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/UI-ASSET) 
 
 ## Next: drag elements and buttons<br />
 The drag and drop system of framework. The topic: [[Drag and drop]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/DRAGNDROP) 
