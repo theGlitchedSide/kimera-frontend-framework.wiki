@@ -193,24 +193,31 @@ If everything is ok, a visa will appear and, if multiple files, the box to open 
 At the click automatically generates an outbox (to be stylized via theme) for the selection of elements.
 
 ```
+<div class="button-select">
 
-   <div class="button-select">
+    <input type="hidden" name value>
+    <input type="search" placeholder="Search start with..." value>
 
-      <p>select an option...</p>
+    <label> select an option... </label>
 
-      <select value="select an option...">
-         <optgroup label="type of coding">
-               <option value="CSS">CSS</option>
-               <option value="JAVSCRIPT">JAVSCRIPT</option>
-               <option value="HTML">HTML</option>
-               <option value="PHP">PHP</option>
-         </optgroup>
-         ...
-      </select>
+    <select value="select an option...">
+        <optgroup label="Coding:">
+            <option value="1">VALUELABEL</option>
+            ....
+        </optgroup>
+        ....
+    </select>
 
-   </div>
-
+</div>
 ```
+
+from 2.8 we have some additional details.
+- the system now provides a hidden input as direct output
+- the system now distinguishes value from label inside the select (value = "1" and VALUELABEL)
+- the system will keep track of the values if they are already in the hidden field
+- the system accept multiple values into hidden (value="3,5,10" multiple)
+- As you can see, it will be possible to integrate an internal search (it is optional) to the simple entry of the search field. 
+
 
 &nbsp;
 
