@@ -534,10 +534,10 @@ in the framework they are directly defined on the theme through suggested classe
 &nbsp;
 
 ## Step by step from start<br />
-Install the files and set up the document. The topic: [[from start to...]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL)
+Install the files and set up the document. The topic: [[from start to...]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/INSTALL)
 
 ## Back: Framework Classes<br />
-List and use of all class of the framework. The topic: [[API - Classes]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES) 
+List and use of all class of the framework. The topic: [[Classes]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/CLASSES) 
 
 ## Next: from button-file to load the files<br />
-The file loader, an add-on for read ad upload files via web. The topic: [[GL - Theme]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/FILELOADER) 
+The file loader, an add-on for read ad upload files via web. The topic: [[File Loader system]](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/FILELOADER) 
