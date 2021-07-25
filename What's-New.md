@@ -94,6 +94,7 @@ Limit: It's not real browser module, it's a js function.
   - tabs-x (updated)
   - tabs-y (updated)
 
+
 &nbsp;
 
 ### Ui:
@@ -112,7 +113,7 @@ Limit: It's not real browser module, it's a js function.
 - button-select optimized + new: button-dropdown
   - add: hide/show items via search, multiple selections
   - now: &lt;option value = '1'&gt; mylabel &lt;/&gt; label will be displayed in the view,  the field saved the id;
-- button-file (in progress...)
+- button-file
 - button-time -> button-clock
     - new design + start time + check range
 - [whatwg](https://wiki.whatwg.org/wiki/Presentational_elements_and_attributes) standard alignment 
@@ -144,13 +145,12 @@ Limit: It's not real browser module, it's a js function.
 - introduced float-group
   - introduced float auto stop
   - deprecated clearfix
+- introduced progress-XX (in %)
 - introduced space-XX (in %)
 - reconcept of pad-XX  (in px) (ex space)
 - introduced loaderbars : .progress-[NN]
 - follow elastic  concept... introduce smoothed automatic basic animation (fonts, space, ecc)
-- new css status flags:
-  - introduced: All flags is now [xxxx] class. Exemple: [status-on][status-off][status---] (it's active) (it's downing) (fulloff)
-  - deprecated "active" "off" "none".... other.
+- new css status flags. All flags is now with []. Exemple: [status-on][status-off][status---] (it's active) (it's downing) (fulloff)
 - Improved stability of layout concepts
 - better backward compatibility and cross navigation (Unfortunately, the work is currently out of reach) 
 - Various improvements such as writing and small fixes
