@@ -105,6 +105,38 @@ The current functions that can be restarted are:
 
 <b>condingtag</b> &nbsp;&nbsp; <b>absolute</b> &nbsp;&nbsp; <b>checksize</b> &nbsp;&nbsp; <b>scrollers</b> &nbsp;&nbsp; <b>snaps</b> &nbsp;&nbsp; <b>anchors</b> &nbsp;&nbsp; <b>cards</b> &nbsp;&nbsp; <b>paginations</b> &nbsp;&nbsp; <b>tab-x</b> &nbsp;&nbsp; <b>tab-y</b> &nbsp;&nbsp; <b>spoilers</b> &nbsp;&nbsp; <b>videobox</b> &nbsp;&nbsp; <b>audiobox</b> &nbsp;&nbsp; <b>grid-y</b> &nbsp;&nbsp; <b>buttons</b> &nbsp;&nbsp; <b>warning</b> &nbsp;&nbsp; <b>outbox</b> &nbsp;&nbsp; <b>parallax</b> &nbsp;&nbsp; <b>autocrop</b> &nbsp;&nbsp; <b>fitheight</b> &nbsp;&nbsp; <b>fitup</b> &nbsp;&nbsp; <b>flanges</b> &nbsp;&nbsp; <b>grabs</b> &nbsp;&nbsp; <b>effectors</b>
 
+&nbsp;
+---
+&nbsp;
+
+### ░░ Get values of framework
+
+
+The framework aims to manage practically all possible layouts and ui.
+Although it is at an early stage it is already possible to retrieve some of the values ​​directly from the framework object: "ui"
+here is a practical example:
+
+```
+ui.loaderslist[theindexinpageofbox]
+```
+
+At present it is possible to recover: *warning*, *loaderslist*, *draganddrop*
+
+&nbsp;
+---
+&nbsp;
+
+### ░░ Debug helper
+
+The framework will automatically return any anomalies trying to group them logically.
+
+The output is similar to this:
+```
+:: [⚠ ui alert]: Title of section
+    ⮑ the problem description and information
+    ⮑ Link on reference page if necessary
+    ⮑ html tag or object if necessary`
+```
 
 &nbsp;
 
