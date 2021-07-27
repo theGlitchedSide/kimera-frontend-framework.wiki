@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/khead.jpg)
+![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/imgs/bigbanner.jpg)
 
 # WELCOME TO KIMERA V.2.8.X
 
