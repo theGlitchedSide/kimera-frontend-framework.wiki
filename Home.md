@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/imgs/bigbanner.jpg)
+<img width="100%" src="https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/imgs/bigbanner.jpg" alt="KIMERA WEB LAYOUT FRAMEWORK AND UI KIT - OPEN - FREE - WEB BASED">
 
 # WELCOME TO KIMERA V.2.8.X
 
