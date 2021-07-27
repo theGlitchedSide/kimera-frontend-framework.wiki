@@ -87,6 +87,26 @@ The topic was discussed in this section: [[✱ Viewport](https://github.com/Shap
 
 
 &nbsp;
+---
+&nbsp;
+
+### ░░ recall a function of framework
+
+In some cases it will be necessary to restart some functions of the framework.
+
+At the current version there is a ready-to-use system to perform this action when needed: the reload.<br>
+Using the reload is extremely simple:
+
+```
+ui.reload("NameOfFunction")
+```
+
+The current functions that can be restarted are:
+
+<b>condingtag</b> &nbsp;&nbsp; <b>absolute</b> &nbsp;&nbsp; <b>checksize</b> &nbsp;&nbsp; <b>scrollers</b> &nbsp;&nbsp; <b>snaps</b> &nbsp;&nbsp; <b>anchors</b> &nbsp;&nbsp; <b>cards</b> &nbsp;&nbsp; <b>paginations</b> &nbsp;&nbsp; <b>tab-x</b> &nbsp;&nbsp; <b>tab-y</b> &nbsp;&nbsp; <b>spoilers</b> &nbsp;&nbsp; <b>videobox</b> &nbsp;&nbsp; <b>audiobox</b> &nbsp;&nbsp; <b>grid-y</b> &nbsp;&nbsp; <b>buttons</b> &nbsp;&nbsp; <b>warning</b> &nbsp;&nbsp; <b>outbox</b> &nbsp;&nbsp; <b>parallax</b> &nbsp;&nbsp; <b>autocrop</b> &nbsp;&nbsp; <b>fitheight</b> &nbsp;&nbsp; <b>fitup</b> &nbsp;&nbsp; <b>flanges</b> &nbsp;&nbsp; <b>grabs</b> &nbsp;&nbsp; <b>effectors</b>
+
+
+&nbsp;
 
 <br><br>
 
