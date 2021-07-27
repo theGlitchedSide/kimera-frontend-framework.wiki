@@ -107,7 +107,7 @@ These files only concern the latest version. All previous versions can be found 
 <table>
 <tr>
 <td>
-<a disabled target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/blueprint/themes/velvet-2.8/k-theme-htmlexemple.zip">[Velvet - Basic Theme HTML for test]</a>
+<a target:"_blank" href="https://github.com/ShapeGroup/kimera-tester/blob/main/resources/libraries/k-theme/theme.css">[Velvet - Basic Theme HTML for test]</a>
 </td>
 <td>
 <a target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/blueprint/themes">[ All themes deployed ]</a>
