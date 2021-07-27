@@ -219,7 +219,7 @@ However, even in this case, compilers such as [less](http://lesscss.org/), [sass
   <!-- less compiler :: wiki > https://git.io/Jv9ux -->
   <link rel="stylesheet/less" type="text/css" href="./k-theme/theme.less" />
   <script> less = { env: "production", compress: true, async: true } </script>
-  <script src="//cdnjs.cloudflare.com/ajax/libs/less.js/3.9.0/less.min.js"></script>
+  <script src="//cdnjs.cloudflare.com/ajax/libs/less.js/4.1.1/less.min.js"></script>
 
   <!-- K core :: wiki > https://git.io/Jv9u1 -->
   <link rel="stylesheet" href="./k-core/core.row.css">
