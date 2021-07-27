@@ -34,18 +34,19 @@ These files only concern the latest version. All previous versions can be found 
 
 <b>Local file installation:</b><br />
 
-> You can download the files and include them manually and permanently through the following links<br />
+> You can download the files and include them manually and permanently through the following links<br>
+> Consider to use and download the [dev mode](https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/deployed/%5B2.8.34c12%5D/dev-pack/k-core) for make secure minified custom branch<br>
 > `It is stable, but burdens on the system and you have to update everything manually`
 <br />
 
 <table>
 <tr>
 <td>
-  <a target="_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/deployed/%5B2.7.0%5D/dev-pack/k-core.zip">[Downloadable deployed dev pack]
+  <a target="_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/deployed/%5B2.8.34c12%5D/dev-pack/k-core.zip">[Downloadable deployed dev pack]
   </a>
 </td>
 <td>
-  <a target="_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/deployed/%5B2.7.0%5D/row-pack/k-core.zip">[Downloadable deployed row pack]
+  <a target="_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/deployed/%5B2.8.34c12%5D/row-pack/k-core.zip">[Downloadable deployed row pack]
   </a>
 </td>
 </tr>
@@ -62,8 +63,8 @@ These files only concern the latest version. All previous versions can be found 
 
 |   from      | css         | js          | flow        |
 |:-----------|:-----------:|:-----------:|-----------:| 
-| by Github | [⍫ core.row.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.7.0%5D/row-pack/k-core/core.row.css) | [⍫ core.row.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.7.0%5D/row-pack/k-core/core.row.js)  | ![](https://placehold.it/15/cccccc/000000?text=+)`for download only` |
-| by hack|[⍫ core.row.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/52ffb24c4ecb62e5becf856b2cd4071590bc811c/deployed/[2.7.0]/row-pack/k-core/core.row.css)|[⍫ core.row.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/52ffb24c4ecb62e5becf856b2cd4071590bc811c/deployed/[2.7.0]/row-pack/k-core/core.row.js)|![](https://placehold.it/15/b4e66f/000000?text=+)`locked cdn version` |
+| by Github | [⍫ core.row.css](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.8.34c12%5D/row-pack/k-core/core.row.css) | [⍫ core.row.js](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.8.34c12%5D/row-pack/k-core/core.row.js)  | ![](https://placehold.it/15/cccccc/000000?text=+)`for download only` |
+| by hack|[⍫ core.row.css](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/3e19d1400f0d721ba3c2d4bf00fafa5339544227/deployed/[2.8.34c12]/row-pack/k-core/core.row.css)|[⍫ core.row.js](https://rawcdn.githack.com/ShapeGroup/kimera-frontend-framework/3e19d1400f0d721ba3c2d4bf00fafa5339544227/deployed/[2.8.34c12]/row-pack/k-core/core.row.js)|![](https://placehold.it/15/b4e66f/000000?text=+)`locked cdn version` |
 
 &nbsp;
 
@@ -76,8 +77,8 @@ These files only concern the latest version. All previous versions can be found 
 
 |   from      | css         | js          | flow        |
 |:-----------|:-----------:|:-----------:|-----------:|
-| by Gitcdn | [⍫ core.row.css](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.7.0%5D/row-pack/k-core/core.row.css) | [⍫ core.row.js](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.7.0%5D/row-pack/k-core/core.row.js)  | ![](https://placehold.it/15/2F71E9/000000?text=+)`auto update`|
-| by Staticaly| [⍫ core.row.css](https://cdn.statically.io/gh/ShapeGroup/kimera-frontend-framework/master/deployed/latestupdate/core.row.css) | [⍫ core.row.js](https://cdn.statically.io/gh/ShapeGroup/kimera-frontend-framework/master/deployed/[2.7.0]/row-pack/k-core/core.row.js)|![](https://placehold.it/15/2F71E9/000000?text=+)`auto update`|
+| by Gitcdn | [⍫ core.row.css](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.8.34c12%5D/row-pack/k-core/core.row.css) | [⍫ core.row.js](https://gitcdn.xyz/repo/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.8.34c12%5D/row-pack/k-core/core.row.js)  | ![](https://placehold.it/15/2F71E9/000000?text=+)`auto update`|
+| by Staticaly| [⍫ core.row.css](https://cdn.statically.io/gh/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.8.34c12%5D/row-pack/k-core/core.row.css) | [⍫ core.row.js](https://cdn.statically.io/gh/ShapeGroup/kimera-frontend-framework/master/deployed/%5B2.8.34c12%5D/row-pack/k-core/core.row.js)|![](https://placehold.it/15/2F71E9/000000?text=+)`auto update`|
 
 
 
@@ -106,10 +107,7 @@ These files only concern the latest version. All previous versions can be found 
 <table>
 <tr>
 <td>
-<a target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/blueprint/themes/velvet-2.7/k-theme-phpexemple.zip">[Velvet - Basic Theme PHP Test]</a>
-</td>
-<td>
-<a target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/blueprint/themes/velvet-2.7/k-theme-htmlexemple.zip">[Velvet - Basic Theme HTML Test]</a>
+<a disabled target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/raw/master/blueprint/themes/velvet-2.8/k-theme-htmlexemple.zip">[Velvet - Basic Theme HTML for test]</a>
 </td>
 <td>
 <a target:"_blank" href="https://github.com/ShapeGroup/kimera-frontend-framework/tree/master/blueprint/themes">[ All themes deployed ]</a>
@@ -137,11 +135,11 @@ A set of valid examples in order to understand and build new things when you are
 
 Once you have the files, you will need 3 steps:
 
-A) creates a web based document (html or php) and sets the head as per passage: [LINK](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL#head-of-document)
+A) creates a web based document (html or php) and sets the head as per passage: [LINK](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/INSTALL#head-of-document)
 
-B) in the body sets a viewport according to your needs. More information here: [LINK](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWS-TYPE)
+B) in the body sets a viewport according to your needs. More information here: [LINK](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/VIEWS)
 
-C) The framework is useful but, without a theme, it is not understandable ... create or download a theme following the guidelines: [LINK](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/GL-::-THEME)
+C) The framework is useful but, without a theme, it is not understandable ... create or download a theme following the guidelines: [LINK](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/THEME)
 
 
 &nbsp;
