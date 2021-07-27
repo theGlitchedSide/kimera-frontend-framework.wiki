@@ -12,10 +12,6 @@ If you like this project, you would like to click on the ★ above the [github p
 
 &nbsp;
 
-![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/smallban.install.jpg)
-
-&nbsp;
-
 # HOW INSTALL \ BASIC SETTINGS
 **Where to find the files and how to set the head of the document.**
 
