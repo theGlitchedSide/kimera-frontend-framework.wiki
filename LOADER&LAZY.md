@@ -86,7 +86,7 @@ Here's how to include a small file or data inside your page (with this same syst
 
 To keep in mind: being a system designed for the document it is valid for small things but it is absolutely not to be compared to an include php side or a server side includeer.
 
-The lazy loading system is used in many cases... but the logic is in any case the same.
+Over div and span contents, the lazy loading system is used for: img, iframe and videobox
 
 other exemple:
 
