@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/imgs/smallbanner.jpg)
+
 ---
 
 [![](https://img.shields.io/badge/_⚠_WARNING_!!_-orange.svg)]()
