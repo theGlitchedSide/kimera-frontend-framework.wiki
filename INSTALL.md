@@ -1,4 +1,4 @@
-![KIMERA FRAMEWORK WIKI](https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/imgs/wikibanner.jpg)
+<img width="100%" src="https://raw.githubusercontent.com/ShapeGroup/kimera-frontend-framework/master/depot/imgs/wikibanner.jpg" alt="KIMERA FRAMEWORK WIKI">
 
 ---
 
