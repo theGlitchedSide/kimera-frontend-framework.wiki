@@ -145,11 +145,11 @@ From the 3.0 version to use npm and cli, however, for now... The whole system ar
 
 To have a more precise guide it is better to follow the steps:
 
-- [API :: INSTALL](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-INSTALL)
-- [API :: VIEWPORTS](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-VIEWPORTS)
-- [API :: CLASSES](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-CLASSES)
-- [API :: UI KIT](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/API-::-UI-ASSET)
-- [API :: THEME](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/GL-::-THEME)
+- [INSTALL](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/INSTALL)
+- [VIEWPORTS](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/VIEWS)
+- [CLASSES](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/CLASSES)
+- [UI KIT](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/UI-ASSET)
+- [THEME](https://github.com/ShapeGroup/kimera-frontend-framework/wiki/THEME)
 
 If you come from an old version you will find here the news
 
