@@ -412,6 +412,14 @@ in some cases space and grid squabbles. It is advisable to know that space has, 
     <div class="space-[100-50-none]"> ... </div>
 ```
 
+in other cases is advisable to set a spacer in a one direction, you can use a limiter:
+
+```
+    <div class="space-[20]-[vertical]"> ... </div>
+    <div class="space-[20]-[horizontal]"> ... </div>
+```
+
+
 &nbsp;
 ---
 &nbsp;
