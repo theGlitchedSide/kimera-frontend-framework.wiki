@@ -13,9 +13,7 @@ If you like this project, you would like to click on the ★ above the [github p
 &nbsp;
 
 # ALL CLASSES OF FRAMEWORK
-
 **(⌘+F and find)** // **Find here the fastest help on the class you have doubts about.**
-
 
 &nbsp;
 ---
