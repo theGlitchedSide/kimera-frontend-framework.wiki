@@ -475,7 +475,7 @@ Its new structure:
 
     </span>
 
-    <div class="snaptype-wide"> //or block
+    <div class="snaptype-wide">
         <div class="snaps">
 
             <div>
@@ -493,11 +493,30 @@ Its new structure:
 
     <span class="dots"></span>
 
-    <a class="prev"><b> <- </b></a>
-    <a class="next"><b> -> </b></a>
+    <a class="prev"><b> prev </b></a>
+    <a class="next"><b> next </b></a>
 
 </div>
 ```
+
+the another sample:
+
+```
+    <div class="snaptype-bloks">
+        <div class="snaps">
+
+            <span>
+               ...contents page 01 (we recommend setting the content size)
+            </span>
+            ...
+            ...
+            ...
+
+        </div>
+    </div>
+
+```
+
 
 Let's analyze its parts:
 
