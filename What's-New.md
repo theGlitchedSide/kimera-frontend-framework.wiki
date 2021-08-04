@@ -142,6 +142,7 @@ Limit: It's not real browser module, it's a js function.
 - new css status flags. All flags is now with []. Exemple: [status-on][status-off][status---] (it's active) (it's downing) (fulloff)
 - Improved stability of layout concepts
 - better backward compatibility and cross navigation (Unfortunately, the work is currently out of reach) 
+- Improvements on mobile scrolling system. Now only css.
 - Various improvements such as writing and small fixes
 
 Limit: 
@@ -181,7 +182,6 @@ other fixing on releasing...
 - dialog type not open for wrong status class name
 - Parallax not working after update
 - Modals open at start do not close on click
-- 
 
 ---
 
