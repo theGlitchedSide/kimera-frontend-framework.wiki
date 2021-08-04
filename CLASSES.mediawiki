@@ -502,14 +502,13 @@ Its new structure:
 the another sample:
 
 ```
-    <div class="snaptype-bloks">
+    <div class="snaptype-blocks">
         <div class="snaps">
 
             <span>
                ...contents page 01 (we recommend setting the content size)
             </span>
-            ...
-            ...
+
             ...
 
         </div>
