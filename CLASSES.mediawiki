@@ -28,7 +28,6 @@ View exemple into [[✱ tester](https://shapegroup.github.io/kimera-tester/pagin
 
 The code:
 ```
-
 <!--your products wrapper-->
 <div>
 
@@ -51,19 +50,13 @@ The code:
 
     <!--paginator target grid-->
     <div id="paginationtest" class="grid-x">
-
             
         <!-- 
             print your data here
             exemple:
-
             <div class="box-[33-33-50] border-02">00</div>
             <div class="box-[33-33-50] border-02">01</div>
-            <div class="box-[33-33-50] border-02">02</div>
-            <div class="box-[33-33-50] border-02">03</div>
-            <div class="box-[33-33-50] border-02">04</div>
             ....
-
         -->
 
     </div>
@@ -89,7 +82,6 @@ Applied to a link it makes the structure full screen or not.
 
 ### ░░  outbox type (modal)
 The outboxes are pop-up panels, which can contain information, structures, menus and modal, applicable to the document.
-
 They are placed as last after the viewports and recalled via a link from the special target.
 
 ```
@@ -162,7 +154,6 @@ ui.warning({
 }, result => {
 
     console.log(result);
-
     //continue/do...
 
 })
@@ -179,7 +170,6 @@ ui.warning({
 }, result => {
 
     console.log(result);
-
     //continue/do...
 
 })
@@ -229,7 +219,6 @@ Up, left,right,down is the, oblivius, variants.
 ---
 &nbsp;
 
-
 ### ░░ .grid- \ .gap- \ .col- \ .box-
 
 You can see in action on [[✱ tester](https://shapegroup.github.io/kimera-tester/grids.html)] 
@@ -254,15 +243,15 @@ Exemple:
     <div class="grid-x gap-10"> //grid linear whit 10px of gap on cell
 
         <div class="box-[33-50-100]"> 
-            // 33% on monitors, 50% on 4:3, 100% on mobile
+            33% on monitors, 50% on 4:3, 100% on mobile
         </div>
 
         <div class="box-[auto-50-100]">
-            // auto size on monitors, 50% on 4:3, 100% on mobile
+            auto size on monitors, 50% on 4:3, 100% on mobile
         </div>
 
         <div class="box-[33-hide-hide]">
-            // 33% on monitors, hide on 4:3 and mobile
+            33% on monitors, hide on 4:3 and mobile
         </div>
 
         <div class="box-100">
@@ -375,7 +364,6 @@ forcedmaxheight forces min, max and height to 100%;
 ---
 &nbsp;
 
-
 ### ░░ .space- and pad-
 Create a basically inner padding via media-query (only number 05,10,15... to 100), [[✱ see on tester](https://shapegroup.github.io/kimera-tester/spaces.html)].
 In proportional percentage:
@@ -393,15 +381,15 @@ In proportional percentage:
 
 In fixed pixel:
 ```
-    media-query call
-    <div class="pad-[xx-xx-xx]">
-        ...
-    </div>
+media-query call
+<div class="pad-[xx-xx-xx]">
+   ...
+</div>
 
-    static
-    <div class="pad-[xx]">
-        ...
-    </div>
+static
+<div class="pad-[xx]">
+   ...
+</div>
 ```
 
 &nbsp;
@@ -409,16 +397,15 @@ In fixed pixel:
 in some cases space and grid squabbles. It is advisable to know that space has, as an alternative to 00, the none
 
 ```
-    <div class="space-[100-50-none]"> ... </div>
+<div class="space-[100-50-none]"> ... </div>
 ```
 
 in other cases is advisable to set a spacer in a one direction, you can use a limiter:
 
 ```
-    <div class="space-[20]-[vertical]"> ... </div>
-    <div class="space-[20]-[horizontal]"> ... </div>
+<div class="space-[20]-[vertical]"> ... </div>
+<div class="space-[20]-[horizontal]"> ... </div>
 ```
-
 
 &nbsp;
 ---
@@ -429,27 +416,17 @@ Create a scrollable elements [✱ see on tester](https://shapegroup.github.io/ki
 Via mouse scroll these elements are self-managed for the horizontal scroll. When a box has scroll-x and scroll with the wheel, the framework will invert the mouse axis by scrolling horizontally as if it were vertical.
 
 ```
-    <div class="scroll-y>
-        ...
-    </div>
+<div class="scroll-y> // or -x
+   ...
+</div>
 
-    <div class="scroll-x">
-        ...
-    </div>
+or:
 
-    or...
-
-    <div class="hide-bar-y">
-        <div class="scroll-y">
-            ...
-        </div>
-    </div>
-
-    <div class="hide-bar-x">
-        <div class="scroll-x">
-            ...
-        </div>
-    </div>
+<div class="hide-bar-y"> //or-x
+   <div class="scroll-y"> //or-x
+      ...
+   </div>
+</div>
 ```
 
 &nbsp;
@@ -1387,17 +1364,14 @@ type-x = standard linear autospaced menu asset.
       </ul>
 
     </nav>
-
 ```
 
 type-y = standard vertical autospaced menu asset. 
 
 ```
-
-    <nav class="type-y">
-      .... equal to previus exemple.
-    </nav>
-
+<nav class="type-y">
+    .... equal to previus exemple.
+</nav>
 ```
 
 ### ░░ flange-
@@ -1406,9 +1380,9 @@ Flange is a sub-member of the "<a href="https://github.com/ShapeGroup/kimera-fro
 The types of flanges are:
 
 ```
-  // div = wide flange, span = partial flange
-  // -top -right -bottom -left
-  <x class="flange-top"> Content... </x> 
+// div = wide flange, span = partial flange
+// -top -right -bottom -left
+<x class="flange-top"> Content... </x> 
 ```
 
 &nbsp;
