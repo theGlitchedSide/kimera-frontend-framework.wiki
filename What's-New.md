@@ -175,5 +175,13 @@ Limit:
 
 - fixed/improved: Apple system Vs Snap centering
 
+other fixing on releasing...
+
+- fixed: Wrong start / drag for snaps
+- dialog type not open for wrong status class name
+- Parallax not working after update
+- Modals open at start do not close on click
+- 
+
 ---
 
